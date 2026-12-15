@@ -3,7 +3,7 @@ title: "7 Awesome Live Performances by the Pretty Reckless ..."
 description: "\"Make Me Wanna Die\" (Acoustic); \"Just Tonight\" (Acoustic); \"Hit Me like a Man\"; \"Miss Nothing\"; \"My Medicine\""
 url: "https://music.allwomenstalk.com/awesome-live-performances-by-the-pretty-reckless/"
 category: "music"
-last_updated: "2026-11-09"
+last_updated: "2026-12-15"
 ---
 
 # 7 Awesome Live Performances by the Pretty Reckless ...
@@ -43,15 +43,15 @@ There you have it, seven awesome live performances by The Pretty Reckless. It wa
 ## Related Posts
 
 - [songs about husband cheating](https://music.allwomenstalk.com/songs-about-cheating-that-will-help-you-heal/)
-- [half moon lyrics](https://music.allwomenstalk.com/amazing-live-performances-by-half-moon-run/)
-- [switchfoot controversy](https://music.allwomenstalk.com/controversial-songs-that-are-worth-listening-to/)
-- [katy singles](https://music.allwomenstalk.com/hit-katy-perry-singles-to-rock-out-to/)
-- [uplifting songs](https://music.allwomenstalk.com/uplifting-songs-to-listen-to-when-you-are-in-a-bad-mood/)
-- [mumford and sons music](https://music.allwomenstalk.com/catchy-songs-by-mumford-sons-worth-checking-out/)
-- [band name crush](https://music.allwomenstalk.com/crush-worthy-bands-that-are-making-a-name-for-themselves/)
 - [songs about reaching goals](https://music.allwomenstalk.com/inspiring-beyonce-songs-for-when-youre-feeling-down/)
-- [empowering songs about life](https://music.allwomenstalk.com/songs-that-will-give-you-strength-to-change-your-life/)
+- [switchfoot controversy](https://music.allwomenstalk.com/controversial-songs-that-are-worth-listening-to/)
 - [vinka new song 2023 mp3 download](https://music.allwomenstalk.com/best-music-videos-to-watch-to-lift-your-mood/)
+- [empowering songs about life](https://music.allwomenstalk.com/songs-that-will-give-you-strength-to-change-your-life/)
+- [uplifting songs](https://music.allwomenstalk.com/uplifting-songs-to-listen-to-when-you-are-in-a-bad-mood/)
+- [half moon lyrics](https://music.allwomenstalk.com/amazing-live-performances-by-half-moon-run/)
+- [mumford and sons music](https://music.allwomenstalk.com/catchy-songs-by-mumford-sons-worth-checking-out/)
+- [katy singles](https://music.allwomenstalk.com/hit-katy-perry-singles-to-rock-out-to/)
+- [band name crush](https://music.allwomenstalk.com/crush-worthy-bands-that-are-making-a-name-for-themselves/)
 - [7 Music Videos You Will Love ...](https://lifestyle.allwomenstalk.com/music-videos-you-will-love/)
 - [8 Most Amazing Girl Bands ...](https://celebs.allwomenstalk.com/most-amazing-girl-bands/)
 

@@ -3,7 +3,7 @@ title: "Apple Music Replay ’26 Is Out: How to Find Yours (and the New All-Time
 description: "Find your Apple Music Replay and learn what the new All Time view shows, how to share your recap, and what to check if Replay is missing."
 url: "https://music.allwomenstalk.com/apple-music-replay-and-spotify-wrapped/"
 category: "music"
-last_updated: "2026-12-02"
+last_updated: "2026-12-15"
 ---
 
 # Apple Music Replay ’26 Is Out: How to Find Yours \(and the New All\-Time View\)

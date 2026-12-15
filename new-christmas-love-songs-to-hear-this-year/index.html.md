@@ -3,7 +3,7 @@ title: "New Christmas Love Songs to Hear This Year ..."
 description: "Celebrate Me Home by Leann Rimes Ft. Gavin DeGraw; Santa Baby by Clare Bowen; Christmas (Baby Please Come Home) by Chris Young"
 url: "https://music.allwomenstalk.com/new-christmas-love-songs-to-hear-this-year/"
 category: "music"
-last_updated: "2026-11-09"
+last_updated: "2026-12-15"
 ---
 
 # New Christmas Love Songs to Hear This Year ...
@@ -90,16 +90,16 @@ These are just a handful of the Christmas songs 🎄 that you should definitely 
 
 ## Related Posts
 
-- [summer jam songs](https://music.allwomenstalk.com/coolest-summer-songs-from-your-fave-shows-to-jam-out-to/)
-- [music for stress relief relaxing music for stress](https://music.allwomenstalk.com/relaxing-songs-to-listen-to-when-the-stressors-of-life-are-overwhelming/)
-- [my freshman year film](https://music.allwomenstalk.com/the-story-of-my-freshman-year-in-a-playlist/)
-- [mahogany song](https://music.allwomenstalk.com/songs-from-the-mahogany-sessions/)
 - [fz_pawpt9mo -site:youtube.com](https://music.allwomenstalk.com/summer-tracks-that-are-essentials-for-your-playlist/)
-- [songs to get down to](https://music.allwomenstalk.com/best-songs-for-hotter-sex/)
 - [when you've had a bad day song](https://music.allwomenstalk.com/uplifting-songs-to-listen-to-when-youre-having-a-bad-day/)
-- [ke$ha discography](https://music.allwomenstalk.com/review-of-keshas-new-album-rainbow/)
+- [music for stress relief relaxing music for stress](https://music.allwomenstalk.com/relaxing-songs-to-listen-to-when-the-stressors-of-life-are-overwhelming/)
 - [a song that gives you hope](https://music.allwomenstalk.com/songs-to-give-you-hope/)
+- [ke$ha discography](https://music.allwomenstalk.com/review-of-keshas-new-album-rainbow/)
+- [songs to get down to](https://music.allwomenstalk.com/best-songs-for-hotter-sex/)
 - [sad song songs](https://music.allwomenstalk.com/songs-for-when-youre-sad/)
+- [summer jam songs](https://music.allwomenstalk.com/coolest-summer-songs-from-your-fave-shows-to-jam-out-to/)
+- [mahogany song](https://music.allwomenstalk.com/songs-from-the-mahogany-sessions/)
+- [my freshman year film](https://music.allwomenstalk.com/the-story-of-my-freshman-year-in-a-playlist/)
 - [Christmas is Pink This Year ...](https://allwomenstalk.com/christmas-is-pink-this-year/)
 - [Young Love ...](https://allwomenstalk.com/young-love/)
 

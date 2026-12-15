@@ -3,7 +3,7 @@ title: "Bitch in Business: \"All about That Bass\" Parody is All about Girl Powe
 description: "Girls, are you ready for your new work anthem?! This \"All About That Bass\" parody showcases what it's like to be a BIB (Bitch in Business). Men might think…"
 url: "https://music.allwomenstalk.com/bitch-in-business-all-about-that-bass-parody-is-all-about-girl-power/"
 category: "music"
-last_updated: "2026-11-09"
+last_updated: "2026-12-15"
 ---
 
 # Bitch in Business: "All about That Bass" Parody is All about Girl Power ...
@@ -14,16 +14,16 @@ What'd you think of the video?
 
 ## Related Posts
 
-- [misconceptions about feminism](https://lifestyle.allwomenstalk.com/common-misconceptions-about-feminism/)
-- [levina teerlinc artwork](https://lifestyle.allwomenstalk.com/women-artists-who-deserve-more-acclaim/)
 - [marigay mckee powers](https://fashion.allwomenstalk.com/women-bosses-in-the-fashion-world-to-inspire-you/)
-- [feminist zines](https://lifestyle.allwomenstalk.com/feminst-zines-you-need-to-check-out/)
 - [inspirational fictional characters](https://inspiration.allwomenstalk.com/fictional-female-characters-to-gain-inspiration-from/)
-- [ashley buzzfeed](https://apps.allwomenstalk.com/funny-women-on-twitter-you-should-be-following/)
-- [who played the women’s parts in the theater?](https://movies.allwomenstalk.com/crossdressing-female-roles-played-by-male-actors/)
-- [funny female empowerment quotes](https://funny.allwomenstalk.com/funny-quotes-from-female-comedians-about-womanhood/)
 - [independent woman movie](https://movies.allwomenstalk.com/movies-about-independent-women-thatll-inspire-you/)
+- [misconceptions about feminism](https://lifestyle.allwomenstalk.com/common-misconceptions-about-feminism/)
+- [ashley buzzfeed](https://apps.allwomenstalk.com/funny-women-on-twitter-you-should-be-following/)
 - [turban trend](https://fashion.allwomenstalk.com/women-rocking-the-turban-trend/)
+- [funny female empowerment quotes](https://funny.allwomenstalk.com/funny-quotes-from-female-comedians-about-womanhood/)
+- [who played the women’s parts in the theater?](https://movies.allwomenstalk.com/crossdressing-female-roles-played-by-male-actors/)
+- [levina teerlinc artwork](https://lifestyle.allwomenstalk.com/women-artists-who-deserve-more-acclaim/)
+- [feminist zines](https://lifestyle.allwomenstalk.com/feminst-zines-you-need-to-check-out/)
 - [Britney Spears is "partying like a College Girl Lo...](https://allwomenstalk.com/britney-spears-is-partying-like-a-college-girl-looking-to-get-laid/)
 - [A Mom's View on Britney Spears ...](https://allwomenstalk.com/a-moms-view-on-britney-spears/)
 

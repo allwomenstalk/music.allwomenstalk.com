@@ -3,7 +3,7 @@ title: "Hottest Songs You Should Be Listening to Right Now ..."
 description: "Shape of You – Ed Sheeran; Drinkin Too Much –Sam Hunt; Name for You- the Shins; On Hold – the Xx; Distraction – Kehlani"
 url: "https://music.allwomenstalk.com/hottest-songs-you-should-be-listening-to-right-now/"
 category: "music"
-last_updated: "2026-11-09"
+last_updated: "2026-12-15"
 ---
 
 # Hottest Songs You Should Be Listening to Right Now ...
@@ -102,14 +102,14 @@ Adele is queen. And looks amazing in this video.
 
 - [awesome pop songs](https://music.allwomenstalk.com/the-best-list-of-pop-music-songs-for-your-next-playlist/)
 - [daddy dance with me krystal keith lyrics](https://wedding.allwomenstalk.com/you-need-to-hear-the-sweetest-dance-songs-for-fathers-and-daughters/)
-- [best pop love song](https://music.allwomenstalk.com/love-songs-from-the-early-00s-you-must-listen-to-now/)
-- [top selling christmas songs ever](https://music.allwomenstalk.com/the-biggest-selling-christmas-songs-ever/)
-- [sing in car](https://music.allwomenstalk.com/crank-up-the-volume-coz-singing-in-the-car-is-good-for-you/)
 - [love songs about november](https://music.allwomenstalk.com/songs-to-snuggle-up-and-listen-to-this-november/)
+- [top selling christmas songs ever](https://music.allwomenstalk.com/the-biggest-selling-christmas-songs-ever/)
 - [new album releases 2016](https://music.allwomenstalk.com/albums-were-already-eager-to-hear/)
 - [songs about bad love](https://music.allwomenstalk.com/sexy-songs-about-liking-bad-boys/)
-- [lyrics to confess to your crush](https://music.allwomenstalk.com/songs-to-send-your-crush-so-hell-get-the-hint/)
 - [breakup sad songs](https://music.allwomenstalk.com/songs-for-when-you-want-to-wallow-in-a-breakup/)
+- [best pop love song](https://music.allwomenstalk.com/love-songs-from-the-early-00s-you-must-listen-to-now/)
+- [lyrics to confess to your crush](https://music.allwomenstalk.com/songs-to-send-your-crush-so-hell-get-the-hint/)
+- [sing in car](https://music.allwomenstalk.com/crank-up-the-volume-coz-singing-in-the-car-is-good-for-you/)
 - [6 Hottest Celebrity Buzz ...](https://allwomenstalk.com/6-hottest-celebrity-buzz/)
 - [7 Things That Are Sexy Right Now ...](https://allwomenstalk.com/7-things-thats-sexy-right-now/)
 

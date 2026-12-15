@@ -3,7 +3,7 @@ title: "Gotye is suing Doechii over “Anxiety.” Here’s what the $10 million
 description: "The two artists’ songs share an instantly recognizable backing track. The lawsuit turns on what happened when the people handling the rights tried to agree on a deal."
 url: "https://music.allwomenstalk.com/gotye-doechii-anxiety-sample-lawsuit/"
 category: "music"
-last_updated: "2026-12-13"
+last_updated: "2026-12-15"
 ---
 
 # Gotye is suing Doechii over “Anxiety.” Here’s what the $10 million sample dispute is about
