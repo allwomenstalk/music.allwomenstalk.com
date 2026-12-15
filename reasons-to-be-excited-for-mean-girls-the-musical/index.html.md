@@ -1,12 +1,12 @@
 ---
-title: "4 Fab Reasons to Get Excited 🤗 for Mean Girls : the Musical ..."
+title: "4 Fab Reasons to Get Excited for Mean Girls : the Musical ..."
 description: "Tina Fey; Dancers; 2018 Updates; Music"
 url: "https://music.allwomenstalk.com/reasons-to-be-excited-for-mean-girls-the-musical/"
 category: "music"
 last_updated: "2026-12-15"
 ---
 
-# 4 Fab Reasons to Get Excited 🤗 for Mean Girls : the Musical ...
+# 4 Fab Reasons to Get Excited for Mean Girls : the Musical ...
 
 There are so many **reasons to be excited for Mean Girls: The Musical**. Performances begin March 12th for this soon to be hit on Broadway. Based on the hit movie that brought us phrases like "that’s so fetch," you go," "glen coco," and "she doesn’t even go here," Broadway has welcomed this musical into its arms and it will surely make you tell all your friends, "get in loser, we’re going to Broadway." Here are the top **reasons to be excited for Mean Girls: The Musical**.
 

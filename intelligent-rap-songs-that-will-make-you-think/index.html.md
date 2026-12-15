@@ -1,12 +1,12 @@
 ---
-title: "17 Intelligent 🤓 Rap Songs to Have You Dropping Beats and Deep Thoughts ..."
+title: "17 Intelligent Rap Songs to Have You Dropping Beats and Deep Thoughts ..."
 description: "“Lose Yourself” – Eminem; “Moment of Clarity” – Jay-Z; “N.Y. State of Mind” – Nas; “Poetic Justice” – Kendrick Lamar; “Superstar” – Lupe Fiasco"
 url: "https://music.allwomenstalk.com/intelligent-rap-songs-that-will-make-you-think/"
 category: "music"
 last_updated: "2026-12-15"
 ---
 
-# 17 Intelligent 🤓 Rap Songs to Have You Dropping Beats and Deep Thoughts ...
+# 17 Intelligent Rap Songs to Have You Dropping Beats and Deep Thoughts ...
 
 If you know me, you know I love rap and hip hop – really smart, intelligent rap, especially. That's not the only kind I like, but it's my favorite because I think smart, truly on point and poetic rap can send a great message. These are the songs that make me think – and yeah, there'll probably be a lot of Eminem on here, just to let you know. Some of them are lyrically clever and some of them come with a deep message. Share your favorite songs, too!
 

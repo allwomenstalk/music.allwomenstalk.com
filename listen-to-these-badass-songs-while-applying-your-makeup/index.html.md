@@ -1,12 +1,12 @@
 ---
-title: "Badass Songs 🤘 to Listen to when You're Getting Ready ..."
+title: "Badass Songs to Listen to when You're Getting Ready ..."
 description: "Florence + the Machine – Kiss with a Fist; Beyoncé – Who Run the World?; Prince Ft. Sheena Easton – U Got the Look; Fergie Ft. Ludacris – Glamorous"
 url: "https://music.allwomenstalk.com/listen-to-these-badass-songs-while-applying-your-makeup/"
 category: "music"
 last_updated: "2026-12-15"
 ---
 
-# Badass Songs 🤘 to Listen to when You're Getting Ready ...
+# Badass Songs to Listen to when You're Getting Ready ...
 
 Getting ready for the day – or the evening – can be … well, it depends, really. Sometimes it's fun, sometimes it's fast, and sometimes it's just tiresome. I feel that way occasionally when I'm getting ready to go out. There are days when I just need a little inspiration as I apply a fierce face and do something fabulous with my hair. You know how I give myself a boost? Music! These are the songs I listen to when I'm getting pretty. Add yours!
 

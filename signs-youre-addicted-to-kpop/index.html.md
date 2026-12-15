@@ -1,5 +1,5 @@
 ---
-title: "34 Signs You Might Be Addicted 🤤 to K-POP ..."
+title: "34 Signs You Might Be Addicted to K-POP ..."
 description: "You Have One Particular Idol Group That You Really like; You Probably Have a Favorite Entertainment Company; You Call Yourself by the Fan Club Name"
 url: "https://music.allwomenstalk.com/signs-youre-addicted-to-kpop/"
 category: "music"

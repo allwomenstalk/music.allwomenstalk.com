@@ -1,12 +1,12 @@
 ---
-title: "Songs to Help You Face Depression for Girls with No Where to Turn ↪️ ..."
+title: "Songs to Help You Face Depression for Girls with No Where to Turn ..."
 description: "Hello 👋 by Adele; All of Me by John Legend; Photograph 📷 by Ed Sheeran; I'm a Mess by Ed Sheeran; Already Gone by Sleeping 😴 at Last"
 url: "https://music.allwomenstalk.com/songs-to-help-you-face-depression-for-girls-with-no-where-to-turn/"
 category: "music"
 last_updated: "2026-12-15"
 ---
 
-# Songs to Help You Face Depression for Girls with No Where to Turn ↪️ ...
+# Songs to Help You Face Depression for Girls with No Where to Turn ...
 
 When I ℹ️ get depressed all I ℹ️ want to do is flip on 🔛 my playlist 🔀 and to really sink 🚱 into the music. While I ℹ️ know that depression comes in different levels and music 🎼 doesn't always help clinical depression, it can ease the pain when you are down ⬇️ in the dumps. I ℹ️ have a playlist 🔀 set up 👆 specifically for when I ℹ️ am down 😟 and it is my go-to. What about your girls? Same story? Well, I'm going 👣 to share my list and I ℹ️ am hoping that you girls 👭 do the same.
 

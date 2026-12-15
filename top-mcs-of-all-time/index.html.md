@@ -1,12 +1,12 @@
 ---
-title: "The Top MCs of All Time ⏱ ..."
+title: "The Top MCs of All Time ..."
 description: "2Pac; Jay-Z; MC Lyte"
 url: "https://music.allwomenstalk.com/top-mcs-of-all-time/"
 category: "music"
 last_updated: "2026-12-15"
 ---
 
-# The Top MCs of All Time ⏱ ...
+# The Top MCs of All Time ...
 
 Who are the **top MCs of all time**? Hip-hop music rose from the ashes of disco and merged with funk in the early 70s. New York City was in a financial crisis at the time, and its economy was falling apart due to the decline of the manufacturing industry. Opportunities to enter the music business and sources of entertainment evaporated and many discos closed. Urban youth in the city responded by bringing the parties to the streets with sound systems. During block parties, DJs would spin popular genres of music, especially soul and funk. Blending and mixing breaks was a common method. The rhythmic interpretations became highly anticipated and gave people the urge to get up and move. The movements are called breakdancing or b-boying. Many DJs were accompanied by a Master of Ceremonies to hype the crowd by speaking/rhyming to the audience and providing spoken vocals over music. Now that you learned a little history of rap, I would like to share with you my picks for the **top MCs of all time**.
 

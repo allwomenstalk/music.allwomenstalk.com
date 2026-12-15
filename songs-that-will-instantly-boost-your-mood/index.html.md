@@ -1,12 +1,12 @@
 ---
-title: "10 Songs That Will Instantly ⏱ Boost Your Mood ..."
+title: "10 Songs That Will Instantly Boost Your Mood ..."
 description: "Don’t Worry Be Happy by Bobby McFerrin; Walking on Sunshine by Karina and the Waves; Island in the Sun by Weezer"
 url: "https://music.allwomenstalk.com/songs-that-will-instantly-boost-your-mood/"
 category: "music"
 last_updated: "2026-12-15"
 ---
 
-# 10 Songs That Will Instantly ⏱ Boost Your Mood ...
+# 10 Songs That Will Instantly Boost Your Mood ...
 
 Most of the songs on the radio are depressing. They talk about heartbreak, death, and every other sad topic that you could think of. However, there are some songs out there that are bright and cheery. Since you probably won't hear them on the radio, it's up to you to look them up on your bad days in order to feel better about life. Here are a few songs that will instantly boost your mood:
 
