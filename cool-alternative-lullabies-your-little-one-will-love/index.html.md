@@ -3,7 +3,7 @@ title: "7 Cool Alternative Lullabies Your Little One Will Love ..."
 description: "Pure Imagination by the Rest; Rainbow Connection by Trespassers William; Inchworm by the Leisure Society; Dream a Little Dream of Me by Dala"
 url: "https://music.allwomenstalk.com/cool-alternative-lullabies-your-little-one-will-love/"
 category: "music"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Cool Alternative Lullabies Your Little One Will Love ...
@@ -56,15 +56,15 @@ I know that these songs help relax and soothe by little one to sleep and hopeful
 
 ## Related Posts
 
-- [best workout pump up songs](https://music.allwomenstalk.com/songs-to-pump-up-your-workout-playlist/)
-- [most popular indie bands](https://music.allwomenstalk.com/awesome-indie-bands-worth-listening-to-this-summer/)
-- [the saddest song](https://music.allwomenstalk.com/popular-and-beautiful-songs-that-touch-your-soul/)
-- [stylish music for video](https://music.allwomenstalk.com/super-cool-hipster-music-videos-thatll-brighten-your-day/)
-- [arab hot song](https://music.allwomenstalk.com/arabic-songs-to-rock-out-to-this-summer/)
-- [best rock songs 90s](https://music.allwomenstalk.com/amazing-rock-songs-of-the-90s/)
 - [songs to sing in birthday party](https://music.allwomenstalk.com/songs-to-play-at-your-next-birthday-party/)
-- [fire damce](https://music.allwomenstalk.com/simple-songs-anyone-can-dance-to-at-a-party/)
+- [most popular indie bands](https://music.allwomenstalk.com/awesome-indie-bands-worth-listening-to-this-summer/)
 - [the best of the 80's](https://music.allwomenstalk.com/best-one-hit-wonders-of-the-80s-that-you-will-never-forget/)
+- [best rock songs 90s](https://music.allwomenstalk.com/amazing-rock-songs-of-the-90s/)
+- [stylish music for video](https://music.allwomenstalk.com/super-cool-hipster-music-videos-thatll-brighten-your-day/)
+- [the saddest song](https://music.allwomenstalk.com/popular-and-beautiful-songs-that-touch-your-soul/)
+- [best workout pump up songs](https://music.allwomenstalk.com/songs-to-pump-up-your-workout-playlist/)
+- [fire damce](https://music.allwomenstalk.com/simple-songs-anyone-can-dance-to-at-a-party/)
+- [arab hot song](https://music.allwomenstalk.com/arabic-songs-to-rock-out-to-this-summer/)
 - [sad 90s rock songs](https://music.allwomenstalk.com/nostalgic-90s-college-rock-songs-that-take-you-back-in-time/)
 - [7 Fun Beds for Your Kids ...](https://parenting.allwomenstalk.com/fun-beds-for-your-kids/)
 - [7 Books for Your Child's Collection ...](https://parenting.allwomenstalk.com/books-for-your-childs-collection/)

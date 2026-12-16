@@ -3,7 +3,7 @@ title: "BTS Is Back in Bangkok, and Thai ARMY Is Showing What a Welcome Can Look
 description: "Food, shuttles and a city lit purple tell a bigger story about the Bangkok stop than the airport clips alone."
 url: "https://music.allwomenstalk.com/bts-bangkok-arirang-tour-thai-army/"
 category: "music"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # BTS Is Back in Bangkok, and Thai ARMY Is Showing What a Welcome Can Look Like

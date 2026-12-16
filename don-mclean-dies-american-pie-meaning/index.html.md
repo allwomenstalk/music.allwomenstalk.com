@@ -3,7 +3,7 @@ title: "Don McLean Dies at 81. How “American Pie” Turned a Real Loss Into an
 description: "The songwriter built an eight-minute hit from the memory of Buddy Holly’s death. A performance of another song inspired Lori Lieberman, whose recording of “Killing Me Softly” reached Roberta Flack and, a generation later, the Fugees."
 url: "https://music.allwomenstalk.com/don-mclean-dies-american-pie-meaning/"
 category: "music"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # Don McLean Dies at 81. How “American Pie” Turned a Real Loss Into an American Anthem

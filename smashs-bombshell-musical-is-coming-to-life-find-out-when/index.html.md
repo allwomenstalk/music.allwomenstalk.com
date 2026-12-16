@@ -3,7 +3,7 @@ title: "SMASH's \"Bombshell\" Musical is Coming to Life! Find out when! ..."
 description: "Smash is back! Well, sort of. The (sadly) short-lived NBC series that starred Katharine McPhee and Megan Hilty is bringing Bombshell, the Marilyn Monroe…"
 url: "https://music.allwomenstalk.com/smashs-bombshell-musical-is-coming-to-life-find-out-when/"
 category: "music"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # SMASH's "Bombshell" Musical is Coming to Life! Find out when! ...
@@ -18,16 +18,16 @@ Will you be buying tickets?!
 
 ## Related Posts
 
-- [stalker's greeting](https://lifestyle.allwomenstalk.com/christmas-greetings-to-all-our-wonderful-stalkers/)
-- [who hates christmas](https://lifestyle.allwomenstalk.com/everyone-who-hates-christmas-rejoice-today-is-humbug-day/)
-- [mysterious disappearances in history](https://lifestyle.allwomenstalk.com/unsolved-disappearances-that-still-creep-us-out-today/)
-- [brian littrell wedding ring](https://movies.allwomenstalk.com/the-backstreet-boys-documentary-trailer-is-here-its-everything/)
-- [christmas snippets](https://travel.allwomenstalk.com/snippets-about-the-rockefeller-center-christmas-tree-through-the-ages/)
-- [sia today](https://funny.allwomenstalk.com/the-holiday-version-of-sias-chandelier-is-the-funniest-thing-youll-watch-today/)
-- [everyone will remember that](https://lifestyle.allwomenstalk.com/things-everyone-will-remember-about/)
 - [when is december 25th](https://lifestyle.allwomenstalk.com/things-that-happened-on-december-25th/)
+- [christmas snippets](https://travel.allwomenstalk.com/snippets-about-the-rockefeller-center-christmas-tree-through-the-ages/)
+- [stalker's greeting](https://lifestyle.allwomenstalk.com/christmas-greetings-to-all-our-wonderful-stalkers/)
+- [mysterious disappearances in history](https://lifestyle.allwomenstalk.com/unsolved-disappearances-that-still-creep-us-out-today/)
+- [sia today](https://funny.allwomenstalk.com/the-holiday-version-of-sias-chandelier-is-the-funniest-thing-youll-watch-today/)
 - [stories about kings and queens](https://lifestyle.allwomenstalk.com/of-the-craziest-kings-and-queens-in-history/)
 - [unexplained artifacts](https://lifestyle.allwomenstalk.com/unexplained-ancient-artifacts-that-should-not-exist/)
+- [who hates christmas](https://lifestyle.allwomenstalk.com/everyone-who-hates-christmas-rejoice-today-is-humbug-day/)
+- [brian littrell wedding ring](https://movies.allwomenstalk.com/the-backstreet-boys-documentary-trailer-is-here-its-everything/)
+- [everyone will remember that](https://lifestyle.allwomenstalk.com/things-everyone-will-remember-about/)
 - [Bond Girls: the West Side Awaits!](https://allwomenstalk.com/bond-girls-the-west-side-awaits/)
 - [Bond Girls: the West Side Awaits!](https://allwomenstalk.com/bond-girls-the-west-side-awaits-3/)
 

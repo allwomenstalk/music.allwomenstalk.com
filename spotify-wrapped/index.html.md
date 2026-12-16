@@ -3,7 +3,7 @@ title: "When Does Spotify Wrapped 2026 Come Out?"
 description: "Spotify Wrapped 2026 is out. Find your listening recap, see what’s new, and check what to do if your stories don’t appear."
 url: "https://music.allwomenstalk.com/spotify-wrapped/"
 category: "music"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # When Does Spotify Wrapped 2026 Come Out?
