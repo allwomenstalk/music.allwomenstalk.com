@@ -42,16 +42,16 @@ Demi Lovato holds amazing concerts that you should definitely get yourself out t
 
 ## Related Posts
 
-- [lupita nyong'o ethnicity](https://celebs.allwomenstalk.com/reasons-why-we-love-lupita-nyongo/)
 - [is ghost adventures fake](https://movies.allwomenstalk.com/reasons-i-love-watching-ghost-adventures/)
 - [7 Awesome Reasons to Love Madelaine Hasson ...](https://celebs.allwomenstalk.com/awesome-reasons-to-love-madelaine-hasson/)
-- [who is your role model ?](https://celebs.allwomenstalk.com/reasons-marilyn-monroe-is-a-great-role-model/)
-- [blake lively best friend](https://celebs.allwomenstalk.com/reasons-why-blake-lively-would-make-the-perfect-bff/)
-- [francofest](https://movies.allwomenstalk.com/reasons-why-franco-fest-was-the-best-thing-to-have-happened-in-a-while/)
-- [willow summers actor](https://movies.allwomenstalk.com/reasons-why-buffy-summers-is-the-best-female-tv-character-of-all-time/)
-- [emo adam lambert](https://celebs.allwomenstalk.com/reasons-im-obsessed-with-adam-lambert/)
+- [lupita nyong'o ethnicity](https://celebs.allwomenstalk.com/reasons-why-we-love-lupita-nyongo/)
 - [fifth harmony better together lyrics](https://music.allwomenstalk.com/reasons-you-should-be-a-fifth-harmony-fan/)
+- [who is your role model ?](https://celebs.allwomenstalk.com/reasons-marilyn-monroe-is-a-great-role-model/)
+- [willow summers actor](https://movies.allwomenstalk.com/reasons-why-buffy-summers-is-the-best-female-tv-character-of-all-time/)
 - [what is a daemon in the golden compass](https://books.allwomenstalk.com/reasons-i-found-the-golden-compass-trilogy-fascinating/)
+- [emo adam lambert](https://celebs.allwomenstalk.com/reasons-im-obsessed-with-adam-lambert/)
+- [francofest](https://movies.allwomenstalk.com/reasons-why-franco-fest-was-the-best-thing-to-have-happened-in-a-while/)
+- [blake lively best friend](https://celebs.allwomenstalk.com/reasons-why-blake-lively-would-make-the-perfect-bff/)
 - [5 Reasons You'll like the Twilight Movie ...](https://twilight.allwomenstalk.com/5-reasons-youll-like-the-twilight-movie/)
 - [5 Reasons to Watch Breaking Dawn in Theatres ...](https://twilight.allwomenstalk.com/5-reasons-to-watch-breaking-dawn-in-theatres/)
 

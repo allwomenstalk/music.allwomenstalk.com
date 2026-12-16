@@ -56,16 +56,16 @@ Being compared to the likes of Mariah Carey can be hard to live up to! But Arian
 
 ## Related Posts
 
-- [contemporary artists to know](https://celebs.allwomenstalk.com/contemporary-artists-everyone-should-know/)
 - [best songs about nashville](https://music.allwomenstalk.com/awesome-songs-from-nashville-that-youre-going-to-love/)
+- [contemporary artists to know](https://celebs.allwomenstalk.com/contemporary-artists-everyone-should-know/)
+- [songs for life](https://music.allwomenstalk.com/inspiring-songs-to-help-you-through-every-stage-of-your-life/)
+- [call your girlfriend lennon and maisy](https://music.allwomenstalk.com/covers-by-lennon-and-maisy-stella-thatll-amaze-you/)
 - [the pretty reckless concert](https://music.allwomenstalk.com/awesome-live-performances-by-the-pretty-reckless/)
 - [christina agulaira](https://music.allwomenstalk.com/amazing-songs-that-defined/)
 - [what song made tori kelly famous](https://music.allwomenstalk.com/amazing-covers-by-tori-kelly-thatll-make-you-a-fan/)
-- [lovely tunes](https://music.allwomenstalk.com/lovely-tunes-that-are-perfect-for-valentines-day/)
-- [call your girlfriend lennon and maisy](https://music.allwomenstalk.com/covers-by-lennon-and-maisy-stella-thatll-amaze-you/)
-- [songs for life](https://music.allwomenstalk.com/inspiring-songs-to-help-you-through-every-stage-of-your-life/)
 - [bruno mars nails](https://music.allwomenstalk.com/performances-by-bruno-mars-that-amaze-me-every-time/)
 - [songs by cher lloyd](https://music.allwomenstalk.com/amazing-acoustic-performances-by-cher-lloyd/)
+- [lovely tunes](https://music.allwomenstalk.com/lovely-tunes-that-are-perfect-for-valentines-day/)
 - [7 Inspiring Celebrities of 2011 ...](https://celebs.allwomenstalk.com/inspiring-celebrities-of/)
 - [7 Fashionable Celebrities to Watch in 2012 ...](https://celebs.allwomenstalk.com/fashionable-celebrities-to-watch-in/)
 

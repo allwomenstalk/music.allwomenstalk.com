@@ -50,15 +50,15 @@ While there's a vast volume of songs that should remain inside the four walls of
 ## Related Posts
 
 - [little things to get your boyfriend](https://love.allwomenstalk.com/frustrating-little-things-you-do-that-your-boyfriend-hates/)
-- [what not to wear on a date](https://fashion.allwomenstalk.com/things-not-to-wear-on-a-first-date/)
-- [couples making out in public](https://love.allwomenstalk.com/things-couples-shouldnt-do-in-public/)
 - [meanest things to say to a guy](https://love.allwomenstalk.com/of-the-worst-things-your-guy-can-say/)
-- [what happens if you put nail polish on your skin](https://skincare.allwomenstalk.com/things-you-should-never-put-on-your-face/)
 - [diy pda](https://love.allwomenstalk.com/worst-places-for-pda/)
-- [things considered cheating](https://love.allwomenstalk.com/tiny-things-that-count-as-cheating/)
-- [things you should never say to your teenage daught...](https://parenting.allwomenstalk.com/things-you-shouldnt-say-to-your-daughter/)
+- [couples making out in public](https://love.allwomenstalk.com/things-couples-shouldnt-do-in-public/)
+- [what happens if you put nail polish on your skin](https://skincare.allwomenstalk.com/things-you-should-never-put-on-your-face/)
 - [7 Traits Cheaters Possess That You Should Watch ou...](https://love.allwomenstalk.com/traits-cheaters-possess-that-you-should-watch-out-for/)
+- [what not to wear on a date](https://fashion.allwomenstalk.com/things-not-to-wear-on-a-first-date/)
 - [unhygienic things](https://health.allwomenstalk.com/unhygienic-things-you-do-every-day/)
+- [things you should never say to your teenage daught...](https://parenting.allwomenstalk.com/things-you-shouldnt-say-to-your-daughter/)
+- [things considered cheating](https://love.allwomenstalk.com/tiny-things-that-count-as-cheating/)
 - [7 Things You Should Never Tell Your Kids ...](https://allwomenstalk.com/7-things-you-should-never-tell-your-kids/)
 - [7 Things Not to Say to Strangers ...](https://allwomenstalk.com/7-things-not-to-say-to-strangers/)
 

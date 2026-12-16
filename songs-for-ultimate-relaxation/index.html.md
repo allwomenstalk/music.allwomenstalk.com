@@ -40,16 +40,16 @@ Classical music has dependably been distinguished as unwinding and wonderful. In
 
 ## Related Posts
 
-- [motivation playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-3/)
-- [hot artists](https://music.allwomenstalk.com/hot-artists-you-should-be-listening-to-right-now/)
-- [heartbreaks song](https://music.allwomenstalk.com/rock-songs-for-every-stage-of-a-breakup/)
 - [lzzy hale high heels](https://music.allwomenstalk.com/goddesses-of-rock/)
-- [motivation music playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-4/)
 - [soft easy listening music](https://music.allwomenstalk.com/easy-listening-playlist/)
-- [less popular christmas songs](https://music.allwomenstalk.com/non-cheesy-christmas-playlist/)
 - [christmas songs nostalgic](https://music.allwomenstalk.com/christmas-songs-from-your-childhood/)
-- [red shoe lover](https://shoes.allwomenstalk.com/what-is-it-about-shoes/)
+- [motivation playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-3/)
+- [heartbreaks song](https://music.allwomenstalk.com/rock-songs-for-every-stage-of-a-breakup/)
+- [hot artists](https://music.allwomenstalk.com/hot-artists-you-should-be-listening-to-right-now/)
 - [disney songs list a to z](https://apps.allwomenstalk.com/disney-song-lyrics-to-use-as-instagram-captions/)
+- [less popular christmas songs](https://music.allwomenstalk.com/non-cheesy-christmas-playlist/)
+- [red shoe lover](https://shoes.allwomenstalk.com/what-is-it-about-shoes/)
+- [motivation music playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-4/)
 - [7 Excellent Motivational and up-Lifting Songs ...](https://lifestyle.allwomenstalk.com/motivational-up-lifting-songs/)
 - [7 Best Songs from Commercials ...](https://allwomenstalk.com/7-best-songs-from-commercials/)
 

@@ -134,16 +134,16 @@ Your turn now ladies. Pitch in with your favorites.
 
 ## Related Posts
 
-- [loreal le stylo smoky eye spark](https://love.allwomenstalk.com/rules-to-follow-when-getting-back-with-an-ex/)
-- [funny break up cakes](https://love.allwomenstalk.com/use-these-cakes-to-break-up-with-your-boyfriend/)
 - [how many breakups happen a day](https://love.allwomenstalk.com/how-to-keep-your-relationship-strong-during-the-season-of-breakups/)
-- [short story alcohol](https://love.allwomenstalk.com/short-story-exes-and-alcohol/)
-- [leave him alone he'll come back](https://love.allwomenstalk.com/how-to-handle-the-ex-that-wont-leave-your-bf-alone/)
-- [matures ex](https://love.allwomenstalk.com/how-to-be-a-mature-ex-girlfriend/)
-- [missing an ex](https://love.allwomenstalk.com/things-you-wont-miss-about-your-ex-once-hes-gone/)
-- [best breakup lines](https://love.allwomenstalk.com/what-cliche-breakup-lines-really-mean/)
 - [break up mantra](https://love.allwomenstalk.com/breakup-mantras-that-will-help-you-move-on/)
+- [short story alcohol](https://love.allwomenstalk.com/short-story-exes-and-alcohol/)
+- [matures ex](https://love.allwomenstalk.com/how-to-be-a-mature-ex-girlfriend/)
 - [message for a friend going through a breakup](https://lifestyle.allwomenstalk.com/dealing-with-the-devastation-of-a-friend-breakup/)
+- [missing an ex](https://love.allwomenstalk.com/things-you-wont-miss-about-your-ex-once-hes-gone/)
+- [loreal le stylo smoky eye spark](https://love.allwomenstalk.com/rules-to-follow-when-getting-back-with-an-ex/)
+- [best breakup lines](https://love.allwomenstalk.com/what-cliche-breakup-lines-really-mean/)
+- [funny break up cakes](https://love.allwomenstalk.com/use-these-cakes-to-break-up-with-your-boyfriend/)
+- [leave him alone he'll come back](https://love.allwomenstalk.com/how-to-handle-the-ex-that-wont-leave-your-bf-alone/)
 - [9 Ways to Get over Your Ex in a Week ...](https://love.allwomenstalk.com/ways-to-get-over-your-ex-in-a-week/)
 - [10 Songs to Get You through a Breakup ...](https://love.allwomenstalk.com/songs-to-get-you-through-a-breakup/)
 

@@ -90,6 +90,7 @@ What new songs do you love lately? Are you stealing any of these for your new pl
 
 ## Related Posts
 
+- [cool spotify hacks](https://music.allwomenstalk.com/spotify-tricks-that-every-music-lover-should-learn/)
 - [girls party songs](https://music.allwomenstalk.com/upbeat-party-songs-for-ladies-who-love-to-dance/)
 - [ballads from the 90s](https://music.allwomenstalk.com/powerful-love-songs-that-were-sung-back-in-the-90s/)
 - [jammin songs](https://music.allwomenstalk.com/summer-songs-to-get-you-groovin/)
@@ -99,7 +100,6 @@ What new songs do you love lately? Are you stealing any of these for your new pl
 - [new artist to listen to](https://music.allwomenstalk.com/amazing-artists-you-need-to-listen-to-right-now/)
 - [late night car rides](https://music.allwomenstalk.com/songs-to-listen-to-during-midnight-drives-with-your-man/)
 - [songs about the end of the world](https://music.allwomenstalk.com/songs-that-shocked-the-world/)
-- [cool spotify hacks](https://music.allwomenstalk.com/spotify-tricks-that-every-music-lover-should-learn/)
 - [7 Great Albums to Hear ...](https://allwomenstalk.com/7-great-albums-to-hear/)
 - [8 Modern Albums You Should Listen to ...](https://allwomenstalk.com/8-modern-albums-you-should-listen-to/)
 

@@ -42,16 +42,16 @@ What songs are on your November playlist? Are you listening to any of these song
 
 ## Related Posts
 
-- [😮🎄 christmas song](https://music.allwomenstalk.com/modern-covers-of-your-favorite-classic-christmas-songs/)
-- [best song for morning](https://music.allwomenstalk.com/songs-thatll-make-you-feel-pretty-as-you-get-ready-in-the-morning/)
-- [new album releases 2016](https://music.allwomenstalk.com/albums-were-already-eager-to-hear/)
 - [lyrics to confess to your crush](https://music.allwomenstalk.com/songs-to-send-your-crush-so-hell-get-the-hint/)
 - [songs about bad love](https://music.allwomenstalk.com/sexy-songs-about-liking-bad-boys/)
-- [top selling christmas songs ever](https://music.allwomenstalk.com/the-biggest-selling-christmas-songs-ever/)
 - [sing in car](https://music.allwomenstalk.com/crank-up-the-volume-coz-singing-in-the-car-is-good-for-you/)
+- [new album releases 2016](https://music.allwomenstalk.com/albums-were-already-eager-to-hear/)
+- [😮🎄 christmas song](https://music.allwomenstalk.com/modern-covers-of-your-favorite-classic-christmas-songs/)
 - [best pop love song](https://music.allwomenstalk.com/love-songs-from-the-early-00s-you-must-listen-to-now/)
-- [breakup sad songs](https://music.allwomenstalk.com/songs-for-when-you-want-to-wallow-in-a-breakup/)
+- [best song for morning](https://music.allwomenstalk.com/songs-thatll-make-you-feel-pretty-as-you-get-ready-in-the-morning/)
+- [top selling christmas songs ever](https://music.allwomenstalk.com/the-biggest-selling-christmas-songs-ever/)
 - [most viewed youtube video 2015](https://music.allwomenstalk.com/the-most-watched-music-videos-on-youtube-in/)
+- [breakup sad songs](https://music.allwomenstalk.com/songs-for-when-you-want-to-wallow-in-a-breakup/)
 - [7 Best Songs for Relaxing ...](https://allwomenstalk.com/7-best-songs-for-relaxing/)
 - [7 Awesome Christmas Songs ...](https://allwomenstalk.com/7-awesome-christmas-songs/)
 
