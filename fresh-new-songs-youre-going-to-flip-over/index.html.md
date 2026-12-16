@@ -90,16 +90,16 @@ What new songs do you love lately? Are you stealing any of these for your new pl
 
 ## Related Posts
 
-- [cool spotify hacks](https://music.allwomenstalk.com/spotify-tricks-that-every-music-lover-should-learn/)
-- [girls party songs](https://music.allwomenstalk.com/upbeat-party-songs-for-ladies-who-love-to-dance/)
-- [ballads from the 90s](https://music.allwomenstalk.com/powerful-love-songs-that-were-sung-back-in-the-90s/)
 - [jammin songs](https://music.allwomenstalk.com/summer-songs-to-get-you-groovin/)
+- [cool spotify hacks](https://music.allwomenstalk.com/spotify-tricks-that-every-music-lover-should-learn/)
+- [ballads from the 90s](https://music.allwomenstalk.com/powerful-love-songs-that-were-sung-back-in-the-90s/)
 - [songs for beautiful girl](https://music.allwomenstalk.com/flaunt-your-girl-power-with-these-empowering-songs/)
 - [cheer me up songs](https://music.allwomenstalk.com/feel-good-songs-to-listen-to-when-you-need-to-cheer-up/)
-- [chores of a song](https://music.allwomenstalk.com/be-inspired-to-do-your-chores-by-these-music-videos/)
+- [girls party songs](https://music.allwomenstalk.com/upbeat-party-songs-for-ladies-who-love-to-dance/)
+- [songs about the end of the world](https://music.allwomenstalk.com/songs-that-shocked-the-world/)
 - [new artist to listen to](https://music.allwomenstalk.com/amazing-artists-you-need-to-listen-to-right-now/)
 - [late night car rides](https://music.allwomenstalk.com/songs-to-listen-to-during-midnight-drives-with-your-man/)
-- [songs about the end of the world](https://music.allwomenstalk.com/songs-that-shocked-the-world/)
+- [chores of a song](https://music.allwomenstalk.com/be-inspired-to-do-your-chores-by-these-music-videos/)
 - [7 Great Albums to Hear ...](https://allwomenstalk.com/7-great-albums-to-hear/)
 - [8 Modern Albums You Should Listen to ...](https://allwomenstalk.com/8-modern-albums-you-should-listen-to/)
 

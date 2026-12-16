@@ -57,14 +57,14 @@ These songs can help you get through your alone time. For now, you're not with t
 ## Related Posts
 
 - [us boy bands 90s](https://music.allwomenstalk.com/90s-boy-bands-you-pretend-you-didnt-listen-to/)
-- [colbie caillat little things](https://music.allwomenstalk.com/songs-by-colbie-caillat-that-makes-you-feel-beautiful/)
 - [feel good indie rock](https://music.allwomenstalk.com/awesome-indie-bands-you-need-to-add-to-your-playlist/)
 - [matt hires](https://music.allwomenstalk.com/sweet-soulful-songs-by-matt-hires/)
 - [from the top radio](https://music.allwomenstalk.com/top-radio-stations-in-new-york-city/)
-- [rick astley optical illusion](https://music.allwomenstalk.com/one-hit-wonders-we-love/)
 - [we could have it all adele](https://music.allwomenstalk.com/songs-from-adele-that-make-you-see-the-power-of-great-lyrics/)
+- [rick astley optical illusion](https://music.allwomenstalk.com/one-hit-wonders-we-love/)
 - [soundtracks from the 90s](https://music.allwomenstalk.com/amazing-movie-soundtracks-from-the-90s/)
 - [songs about periods](https://funny.allwomenstalk.com/silly-songs-to-listen-to-while-on-your-period/)
+- [colbie caillat little things](https://music.allwomenstalk.com/songs-by-colbie-caillat-that-makes-you-feel-beautiful/)
 - [switchfoot songs](https://music.allwomenstalk.com/switchfoot-songs-that-are-sure-to-inspire/)
 - [8 Fun Kissing Games ...](https://love.allwomenstalk.com/fun-kissing-games/)
 - [7 Inspiring Romantic Date Ideas ...](https://allwomenstalk.com/7-inspiring-romantic-date-ideas/)

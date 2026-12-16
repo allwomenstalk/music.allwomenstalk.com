@@ -42,15 +42,15 @@ As a fan of the French novel, play and movie of the same name by Victor Hugo, th
 
 ## Related Posts
 
-- [songs for prank texting](https://music.allwomenstalk.com/famous-songs-that-send-a-bad-message/)
-- [funny parodies of popular songs](https://music.allwomenstalk.com/best-youtube-channels-with-parodies-of-popular-songs/)
+- [alternative dance artists](https://music.allwomenstalk.com/talented-alternative-artists-worth-checking-out/)
+- [dancetunes](https://music.allwomenstalk.com/of-my-all-time-favorite-dance-tunes/)
+- [inspirational song for students](https://music.allwomenstalk.com/amazing-music-videos-that-are-such-an-inspiration-for-all-of-us/)
 - [keanu reeves paula abdul movie](https://music.allwomenstalk.com/greatest-music-videos-inspired-by-movies-that-you-will-love/)
 - [somgs about eating](https://music.allwomenstalk.com/songs-with-food-in-the-title/)
-- [inspirational song for students](https://music.allwomenstalk.com/amazing-music-videos-that-are-such-an-inspiration-for-all-of-us/)
-- [dancetunes](https://music.allwomenstalk.com/of-my-all-time-favorite-dance-tunes/)
+- [funny parodies of popular songs](https://music.allwomenstalk.com/best-youtube-channels-with-parodies-of-popular-songs/)
 - [holding on song](https://music.allwomenstalk.com/songs-about-holding-on-when-life-gets-rough/)
+- [songs for prank texting](https://music.allwomenstalk.com/famous-songs-that-send-a-bad-message/)
 - [nanny songs](https://music.allwomenstalk.com/awesome-songs-to-listen-to-while-babysitting/)
-- [alternative dance artists](https://music.allwomenstalk.com/talented-alternative-artists-worth-checking-out/)
 - [good songs for a halloween playlist](https://music.allwomenstalk.com/songs-that-need-to-be-on-your-halloween-playlist/)
 - [7 Inspiring Celebrities of 2011 ...](https://celebs.allwomenstalk.com/inspiring-celebrities-of/)
 - [10 Broadway Shows of 2011 You Have to See ...](https://lifestyle.allwomenstalk.com/broadway-shows-of-you-have-to-see/)

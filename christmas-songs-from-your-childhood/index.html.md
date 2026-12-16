@@ -48,16 +48,16 @@ Please share some Christmas songs you enjoyed listening to from the past.
 
 ## Related Posts
 
-- [less popular christmas songs](https://music.allwomenstalk.com/non-cheesy-christmas-playlist/)
-- [cardi old teeth](https://music.allwomenstalk.com/lyrics-to-bodak-yellow-explained/)
-- [tied string](https://inspiration.allwomenstalk.com/hearts-tied-with-string-by-erin-hanson/)
-- [britney spears alle alben](https://music.allwomenstalk.com/my-ranking-of-britney-spears-albums/)
 - [ed sheeran outfit inspo](https://music.allwomenstalk.com/review-of-ed-sheeran-concert-in-mumbai/)
-- [exercise playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-5/)
 - [turning 20 songs](https://music.allwomenstalk.com/songs-turning-20-in-2018/)
-- [hot artists](https://music.allwomenstalk.com/hot-artists-you-should-be-listening-to-right-now/)
 - [delicate song by taylor swift](https://music.allwomenstalk.com/we-are-missing-the-whole-point-behind-taylor-swifts-delicate-music-video/)
+- [exercise playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-5/)
+- [hot artists](https://music.allwomenstalk.com/hot-artists-you-should-be-listening-to-right-now/)
+- [britney spears alle alben](https://music.allwomenstalk.com/my-ranking-of-britney-spears-albums/)
+- [tied string](https://inspiration.allwomenstalk.com/hearts-tied-with-string-by-erin-hanson/)
 - [side chick anthems](https://music.allwomenstalk.com/girl-power-anthems-2/)
+- [cardi old teeth](https://music.allwomenstalk.com/lyrics-to-bodak-yellow-explained/)
+- [less popular christmas songs](https://music.allwomenstalk.com/non-cheesy-christmas-playlist/)
 - [5 Christmas Songs to Play at Your Winter Wedding ....](https://wedding.allwomenstalk.com/5-christmas-songs-to-play-at-your-winter-wedding/)
 - [8 Things to Love about the Holiday Season ...](https://allwomenstalk.com/8-things-to-love-about-the-holiday-season/)
 

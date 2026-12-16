@@ -50,16 +50,16 @@ I’m not sure I could pick a favorite … different days, different moods and a
 
 ## Related Posts
 
-- [julia roberts life beliefs and lessons learned](https://movies.allwomenstalk.com/lessons-in-love-from-julia-roberts-movies/)
-- [art types of kisses](https://love.allwomenstalk.com/the-most-romantic-types-of-kisses/)
-- [couple. poses](https://love.allwomenstalk.com/the-cutest-couple-poses-to-use-on-instagram/)
 - [bf video news](https://love.allwomenstalk.com/videos-you-and-your-bf-should-make-as-mementos/)
-- [fun date ideas for guys](https://love.allwomenstalk.com/man-approved-date-ideas/)
-- [list of romantic gestures](https://love.allwomenstalk.com/romantic-gestures-to-put-on-your-to-do-list/)
-- [romantic fall date ideas](https://love.allwomenstalk.com/the-most-romantic-dates-you-could-go-on-during-fall/)
-- [proverb love](https://love.allwomenstalk.com/meaningful-love-proverbs-from-around-the-world/)
+- [art types of kisses](https://love.allwomenstalk.com/the-most-romantic-types-of-kisses/)
 - [popsicle stick date night ideas](https://love.allwomenstalk.com/date-night-ideas-for-crafty-couples/)
+- [list of romantic gestures](https://love.allwomenstalk.com/romantic-gestures-to-put-on-your-to-do-list/)
+- [proverb love](https://love.allwomenstalk.com/meaningful-love-proverbs-from-around-the-world/)
+- [julia roberts life beliefs and lessons learned](https://movies.allwomenstalk.com/lessons-in-love-from-julia-roberts-movies/)
+- [romantic fall date ideas](https://love.allwomenstalk.com/the-most-romantic-dates-you-could-go-on-during-fall/)
 - [the look of love in a man's eyes](https://love.allwomenstalk.com/things-you-should-feel-when-you-look-into-your-lovers-eyes/)
+- [fun date ideas for guys](https://love.allwomenstalk.com/man-approved-date-ideas/)
+- [couple. poses](https://love.allwomenstalk.com/the-cutest-couple-poses-to-use-on-instagram/)
 - [8 Romantic Slow-Dancing Songs ...](https://lifestyle.allwomenstalk.com/romantic-slow-dancing-songs/)
 - [Romantic Quotes That Say All My Love for You ...](https://allwomenstalk.com/20-inspiring-quotes-about-love/)
 

@@ -28,16 +28,16 @@ The magical concert was a sensational hit and we cannot wait to see him again in
 
 ## Related Posts
 
-- [britney spears alle alben](https://music.allwomenstalk.com/my-ranking-of-britney-spears-albums/)
 - [side chick anthems](https://music.allwomenstalk.com/girl-power-anthems-2/)
-- [tied string](https://inspiration.allwomenstalk.com/hearts-tied-with-string-by-erin-hanson/)
-- [fearless girls](https://music.allwomenstalk.com/fearless-songs-for-fearless-females/)
-- [turning 20 songs](https://music.allwomenstalk.com/songs-turning-20-in-2018/)
-- [all about a woman](https://music.allwomenstalk.com/songs-that-celebrate-being-a-woman/)
-- [exercise playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-5/)
-- [songs to motivate you to work](https://music.allwomenstalk.com/motivating-songs-to-add-to-your-gym-playlist/)
 - [delicate song by taylor swift](https://music.allwomenstalk.com/we-are-missing-the-whole-point-behind-taylor-swifts-delicate-music-video/)
+- [exercise playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-5/)
+- [all about a woman](https://music.allwomenstalk.com/songs-that-celebrate-being-a-woman/)
+- [tied string](https://inspiration.allwomenstalk.com/hearts-tied-with-string-by-erin-hanson/)
+- [turning 20 songs](https://music.allwomenstalk.com/songs-turning-20-in-2018/)
+- [fearless girls](https://music.allwomenstalk.com/fearless-songs-for-fearless-females/)
 - [cardi old teeth](https://music.allwomenstalk.com/lyrics-to-bodak-yellow-explained/)
+- [britney spears alle alben](https://music.allwomenstalk.com/my-ranking-of-britney-spears-albums/)
+- [songs to motivate you to work](https://music.allwomenstalk.com/motivating-songs-to-add-to-your-gym-playlist/)
 - [Vendor Spotlight: Soraya's Mid-East Dance and Musi...](https://wedding.allwomenstalk.com/vendor-spotlight-sorayas-mid-east-dance-and-music-productions/)
 - [REVIEW: CoverGirl Lash Exact Mascara ...](https://allwomenstalk.com/review-covergirl-lash-exact-mascara/)
 

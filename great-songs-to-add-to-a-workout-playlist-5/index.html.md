@@ -34,15 +34,15 @@ The playlist is now complete and now you can go ahead and enjoy some great music
 
 ## Related Posts
 
-- [fearless girls](https://music.allwomenstalk.com/fearless-songs-for-fearless-females/)
-- [songs to motivate you to work](https://music.allwomenstalk.com/motivating-songs-to-add-to-your-gym-playlist/)
-- [cardi old teeth](https://music.allwomenstalk.com/lyrics-to-bodak-yellow-explained/)
-- [korean pop music groups](https://music.allwomenstalk.com/k-pop-bands-you-should-know-about/)
-- [turning 20 songs](https://music.allwomenstalk.com/songs-turning-20-in-2018/)
-- [delicate song by taylor swift](https://music.allwomenstalk.com/we-are-missing-the-whole-point-behind-taylor-swifts-delicate-music-video/)
-- [britney spears alle alben](https://music.allwomenstalk.com/my-ranking-of-britney-spears-albums/)
-- [side chick anthems](https://music.allwomenstalk.com/girl-power-anthems-2/)
 - [tied string](https://inspiration.allwomenstalk.com/hearts-tied-with-string-by-erin-hanson/)
+- [turning 20 songs](https://music.allwomenstalk.com/songs-turning-20-in-2018/)
+- [korean pop music groups](https://music.allwomenstalk.com/k-pop-bands-you-should-know-about/)
+- [fearless girls](https://music.allwomenstalk.com/fearless-songs-for-fearless-females/)
+- [britney spears alle alben](https://music.allwomenstalk.com/my-ranking-of-britney-spears-albums/)
+- [cardi old teeth](https://music.allwomenstalk.com/lyrics-to-bodak-yellow-explained/)
+- [songs to motivate you to work](https://music.allwomenstalk.com/motivating-songs-to-add-to-your-gym-playlist/)
+- [side chick anthems](https://music.allwomenstalk.com/girl-power-anthems-2/)
+- [delicate song by taylor swift](https://music.allwomenstalk.com/we-are-missing-the-whole-point-behind-taylor-swifts-delicate-music-video/)
 - [all about a woman](https://music.allwomenstalk.com/songs-that-celebrate-being-a-woman/)
 - [8 Upbeat Songs to Work out to ...](https://weightloss.allwomenstalk.com/upbeat-songs-to-work-out-to/)
 - [8 Amazingly Effective Tricks to Motivate Yourself ...](https://weightloss.allwomenstalk.com/amazingly-effective-tricks-to-motivate-yourself-to-work-out/)

@@ -56,15 +56,15 @@ The dark humor here and the Minnesota-nice thing is kind of like sucking on one 
 
 ## Related Posts
 
-- [ke$ha discography](https://music.allwomenstalk.com/review-of-keshas-new-album-rainbow/)
-- [music for stress relief relaxing music for stress](https://music.allwomenstalk.com/relaxing-songs-to-listen-to-when-the-stressors-of-life-are-overwhelming/)
 - [mahogany song](https://music.allwomenstalk.com/songs-from-the-mahogany-sessions/)
-- [my freshman year film](https://music.allwomenstalk.com/the-story-of-my-freshman-year-in-a-playlist/)
+- [music for stress relief relaxing music for stress](https://music.allwomenstalk.com/relaxing-songs-to-listen-to-when-the-stressors-of-life-are-overwhelming/)
 - [a song that gives you hope](https://music.allwomenstalk.com/songs-to-give-you-hope/)
-- [sad song songs](https://music.allwomenstalk.com/songs-for-when-youre-sad/)
+- [ke$ha discography](https://music.allwomenstalk.com/review-of-keshas-new-album-rainbow/)
+- [when you've had a bad day song](https://music.allwomenstalk.com/uplifting-songs-to-listen-to-when-youre-having-a-bad-day/)
 - [fz_pawpt9mo -site:youtube.com](https://music.allwomenstalk.com/summer-tracks-that-are-essentials-for-your-playlist/)
 - [2 girls procrastinating](https://music.allwomenstalk.com/the-best-songs-to-boost-your-motivation/)
-- [when you've had a bad day song](https://music.allwomenstalk.com/uplifting-songs-to-listen-to-when-youre-having-a-bad-day/)
+- [sad song songs](https://music.allwomenstalk.com/songs-for-when-youre-sad/)
+- [my freshman year film](https://music.allwomenstalk.com/the-story-of-my-freshman-year-in-a-playlist/)
 - [songs to get down to](https://music.allwomenstalk.com/best-songs-for-hotter-sex/)
 - [Top 7 Hottest Summer Outfits ...](https://allwomenstalk.com/top-7-hottest-summer-outfits/)
 - [10 Sexy Shirts You Have to Have This Summer ...](https://allwomenstalk.com/10-sexy-shirts-you-have-to-have-this-summer/)
