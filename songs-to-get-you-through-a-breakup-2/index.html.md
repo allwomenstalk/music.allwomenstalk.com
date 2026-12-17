@@ -3,7 +3,7 @@ title: "10 Songs to Get You through a Breakup ..."
 description: "One Last Time by Ariana Grande; New Rules by Dua Lipa; Stop Crying Your Heart out by Oasis; Irreplaceable by Beyoncé; Sober up by AJR Feat. Rivers Cuomo"
 url: "https://music.allwomenstalk.com/songs-to-get-you-through-a-breakup-2/"
 category: "music"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 10 Songs to Get You through a Breakup ...
@@ -52,16 +52,16 @@ This song is the kind of song you sing when you’ve finally accepted the breaku
 
 ## Related Posts
 
-- [how to get over your ex when you see them everyday](https://love.allwomenstalk.com/how-to-get-over-an-ex-you-see-every-day/)
-- [letting your guard down meaning](https://love.allwomenstalk.com/how-to-love-again-after-being-hurt/)
-- [when they won't take the hint](https://love.allwomenstalk.com/ways-to-deal-with-an-ex-who-wont-take-a-hint/)
-- [2 weeks after breakup](https://love.allwomenstalk.com/how-to-get-over-a-breakup-in-two-weeks/)
 - [how to break up with your best friend](https://lifestyle.allwomenstalk.com/what-to-do-when-you-break-up-with-your-best-friend/)
 - [how to stop missing ex](https://love.allwomenstalk.com/brilliant-ways-to-stop-missing-your-ex/)
-- [how to handle a breakup](https://love.allwomenstalk.com/how-to-handle-a-breakup-like-a-pro/)
-- [Toxic Relationships - Hope and Renewal](https://allwomenstalk.com/toxic-relationships-hope-and-renewal/)
 - [how to end it peacefully](https://love.allwomenstalk.com/ways-to-end-a-relationship-peacefully/)
+- [2 weeks after breakup](https://love.allwomenstalk.com/how-to-get-over-a-breakup-in-two-weeks/)
+- [Toxic Relationships - Hope and Renewal](https://allwomenstalk.com/toxic-relationships-hope-and-renewal/)
+- [when they won't take the hint](https://love.allwomenstalk.com/ways-to-deal-with-an-ex-who-wont-take-a-hint/)
+- [how to handle a breakup](https://love.allwomenstalk.com/how-to-handle-a-breakup-like-a-pro/)
+- [letting your guard down meaning](https://love.allwomenstalk.com/how-to-love-again-after-being-hurt/)
 - [fender bender what to do](https://money.allwomenstalk.com/what-to-do-after-your-first-fender-bender/)
+- [how to get over your ex when you see them everyday](https://love.allwomenstalk.com/how-to-get-over-an-ex-you-see-every-day/)
 - [7 Tips on How to Get through a Break up ...](https://love.allwomenstalk.com/tips-on-how-to-get-through-a-break-up/)
 - [10 Songs to Get You through a Breakup ...](https://love.allwomenstalk.com/songs-to-get-you-through-a-breakup/)
 

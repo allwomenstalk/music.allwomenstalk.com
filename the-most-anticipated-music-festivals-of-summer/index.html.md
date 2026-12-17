@@ -3,7 +3,7 @@ title: "The Most Anticipated Music Festivals of Summer 2018 ..."
 description: "Coachella; Hangout; Electric Daisy Carnival; Sasquatch; Governors Ball"
 url: "https://music.allwomenstalk.com/the-most-anticipated-music-festivals-of-summer/"
 category: "music"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # The Most Anticipated Music Festivals of Summer 2018 ...

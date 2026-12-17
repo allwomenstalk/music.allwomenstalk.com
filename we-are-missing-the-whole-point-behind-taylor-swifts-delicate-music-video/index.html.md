@@ -3,7 +3,7 @@ title: "We Are Missing the whole point of Taylor Swift's \"Delicate\" Music Vide
 description: "I really think we are missing the whole point behind Taylor Swift's \"Delicate\" music video. By now, basically everybody and their dog has seen Taylor Swift’s…"
 url: "https://music.allwomenstalk.com/we-are-missing-the-whole-point-behind-taylor-swifts-delicate-music-video/"
 category: "music"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # We Are Missing the whole point of Taylor Swift's "Delicate" Music Video ...
@@ -30,16 +30,16 @@ Taylor Swift’s “Delicate” music video is not just about the loneliness and
 
 ## Related Posts
 
-- [hip hop diss songs](https://music.allwomenstalk.com/top-diss-tracks-in-hip-hop-history/)
-- [songs to motivate you to work](https://music.allwomenstalk.com/motivating-songs-to-add-to-your-gym-playlist/)
-- [all about a woman](https://music.allwomenstalk.com/songs-that-celebrate-being-a-woman/)
-- [Headbangin' Mario Tunes](https://allwomenstalk.com/headbangin-mario-tunes/)
-- [is christina aguilera single](https://music.allwomenstalk.com/the-best-christina-aguilera-singles/)
-- [Let's Make Love (and Listen to Junior Boys) ...](https://allwomenstalk.com/lets-make-love-and-listen-to-junior-boys/)
 - [funny, lip sync ideas for groups](https://music.allwomenstalk.com/best-lip-sync-songs-for-getting-your-jam-on/)
 - [Stop the World and Melt with You ...](https://allwomenstalk.com/stop-the-world-and-melt-with-you/)
+- [Headbangin' Mario Tunes](https://allwomenstalk.com/headbangin-mario-tunes/)
 - [korean pop music groups](https://music.allwomenstalk.com/k-pop-bands-you-should-know-about/)
+- [is christina aguilera single](https://music.allwomenstalk.com/the-best-christina-aguilera-singles/)
 - [fearless girls](https://music.allwomenstalk.com/fearless-songs-for-fearless-females/)
+- [songs to motivate you to work](https://music.allwomenstalk.com/motivating-songs-to-add-to-your-gym-playlist/)
+- [all about a woman](https://music.allwomenstalk.com/songs-that-celebrate-being-a-woman/)
+- [hip hop diss songs](https://music.allwomenstalk.com/top-diss-tracks-in-hip-hop-history/)
+- [Let's Make Love (and Listen to Junior Boys) ...](https://allwomenstalk.com/lets-make-love-and-listen-to-junior-boys/)
 - [Mariah’s Just Not There Yet…](https://celebs.allwomenstalk.com/mariahs-just-not-there-yet/)
 - [Britney's Lost the Plot ...](https://allwomenstalk.com/britneys-lost-the-plot/)
 

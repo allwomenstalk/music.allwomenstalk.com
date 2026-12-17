@@ -3,7 +3,7 @@ title: "Easy Listening Playlist to Soothe Your Soul ..."
 description: "\"Fly Away\" by Alison Krauss; \"I Need You\" by America; \"Don’t Worry\" by the Beach Boys; \"All I Can do\" by the Cars; \"in My Place\" by Coldplay"
 url: "https://music.allwomenstalk.com/easy-listening-playlist/"
 category: "music"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Easy Listening Playlist to Soothe Your Soul ...
@@ -68,13 +68,13 @@ Please tell me what songs are on your playlist in the comments. I hope you decid
 
 ## Related Posts
 
-- [exercise playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-5/)
-- [ed sheeran outfit inspo](https://music.allwomenstalk.com/review-of-ed-sheeran-concert-in-mumbai/)
 - [lzzy hale high heels](https://music.allwomenstalk.com/goddesses-of-rock/)
+- [exercise playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-5/)
+- [side chick anthems](https://music.allwomenstalk.com/girl-power-anthems-2/)
 - [hot artists](https://music.allwomenstalk.com/hot-artists-you-should-be-listening-to-right-now/)
 - [heartbreaks song](https://music.allwomenstalk.com/rock-songs-for-every-stage-of-a-breakup/)
 - [motivation playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-3/)
-- [side chick anthems](https://music.allwomenstalk.com/girl-power-anthems-2/)
+- [ed sheeran outfit inspo](https://music.allwomenstalk.com/review-of-ed-sheeran-concert-in-mumbai/)
 - [motivation music playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-4/)
 - [christmas songs nostalgic](https://music.allwomenstalk.com/christmas-songs-from-your-childhood/)
 - [less popular christmas songs](https://music.allwomenstalk.com/non-cheesy-christmas-playlist/)

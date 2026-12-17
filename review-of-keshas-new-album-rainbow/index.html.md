@@ -3,7 +3,7 @@ title: "A Personal Review of Ke$ha's New Album , Rainbow ..."
 description: "My review Of Ke$ha’s new album “Rainbow.” Let me just say that Ke$ha's new album \"Rainbow\" was nothing like what you would typically expect from her. In fact…"
 url: "https://music.allwomenstalk.com/review-of-keshas-new-album-rainbow/"
 category: "music"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # A Personal Review of Ke$ha's New Album , Rainbow ...
@@ -19,15 +19,15 @@ For me what matters most is if an album as a whole made me feel something or bet
 
 ## Related Posts
 
-- [my freshman year film](https://music.allwomenstalk.com/the-story-of-my-freshman-year-in-a-playlist/)
-- [2 girls procrastinating](https://music.allwomenstalk.com/the-best-songs-to-boost-your-motivation/)
-- [disney songs list a to z](https://apps.allwomenstalk.com/disney-song-lyrics-to-use-as-instagram-captions/)
-- [80s hair bands](https://music.allwomenstalk.com/best-80s-rock-songs-by-female-artists/)
-- [sad song songs](https://music.allwomenstalk.com/songs-for-when-youre-sad/)
-- [songs to get down to](https://music.allwomenstalk.com/best-songs-for-hotter-sex/)
-- [a song that gives you hope](https://music.allwomenstalk.com/songs-to-give-you-hope/)
 - [best song for relaxation](https://music.allwomenstalk.com/songs-for-ultimate-relaxation/)
+- [a song that gives you hope](https://music.allwomenstalk.com/songs-to-give-you-hope/)
 - [mahogany song](https://music.allwomenstalk.com/songs-from-the-mahogany-sessions/)
+- [80s hair bands](https://music.allwomenstalk.com/best-80s-rock-songs-by-female-artists/)
+- [disney songs list a to z](https://apps.allwomenstalk.com/disney-song-lyrics-to-use-as-instagram-captions/)
+- [sad song songs](https://music.allwomenstalk.com/songs-for-when-youre-sad/)
+- [2 girls procrastinating](https://music.allwomenstalk.com/the-best-songs-to-boost-your-motivation/)
+- [my freshman year film](https://music.allwomenstalk.com/the-story-of-my-freshman-year-in-a-playlist/)
+- [songs to get down to](https://music.allwomenstalk.com/best-songs-for-hotter-sex/)
 - [red shoe lover](https://shoes.allwomenstalk.com/what-is-it-about-shoes/)
 - [REVIEW: Loreal Sublime Glow ...](https://allwomenstalk.com/review-loreal-sublime-glow/)
 - [REVIEW: John Frieda . Starlit Waves ...](https://allwomenstalk.com/review-john-frieda-starlit-waves/)

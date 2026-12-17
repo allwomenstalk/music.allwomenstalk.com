@@ -3,7 +3,7 @@ title: "7 Phenomenal Performances Featuring Jimmy Fallon and the Roots ..."
 description: "Christina Aguilera - Your Body; Freestylin' with the Roots; Carly Rae Jepsen - Call Me Maybe; Mariah Carey - All I Want for Christmas is You"
 url: "https://music.allwomenstalk.com/phenomenal-performances-featuring-jimmy-fallon-and-the-roots/"
 category: "music"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 7 Phenomenal Performances Featuring Jimmy Fallon and the Roots ...
@@ -42,16 +42,16 @@ These performances are one of the biggest reasons why I watch this show. I love 
 
 ## Related Posts
 
-- [disney cartoons early 2000s](https://movies.allwomenstalk.com/disney-shows-from-the-early-2000s-that-we-cant-forget/)
-- [even stevens show](https://movies.allwomenstalk.com/all-time-favorite-disney-shows/)
-- [strangest addictions](https://lifestyle.allwomenstalk.com/most-horrifying-strange-addictions-that-will-make-you-cringe/)
-- [thor's evil brother](https://movies.allwomenstalk.com/not-so-evil-villains-that-we-just-cant-resist/)
-- [pokemon names turtle](https://lifestyle.allwomenstalk.com/original-pokemon-you-cant-help-but-love/)
 - [miley cyrus inappropriate](https://celebs.allwomenstalk.com/craziest-miley-cyrus-moments-that-never-cease-to-amuse-us/)
-- [tv best friends](https://movies.allwomenstalk.com/awesome-tv-best-friends-you-and-your-bestie-should-admire/)
-- [popular vine videos](https://lifestyle.allwomenstalk.com/hilarious-vine-videos-you-must-get-the-chance-to-see/)
-- [roll over laughing](https://apps.allwomenstalk.com/of-the-funniest-vines-to-have-you-rolling-on-the-floor-laughing/)
+- [disney cartoons early 2000s](https://movies.allwomenstalk.com/disney-shows-from-the-early-2000s-that-we-cant-forget/)
+- [strangest addictions](https://lifestyle.allwomenstalk.com/most-horrifying-strange-addictions-that-will-make-you-cringe/)
 - [day dreams about night things](https://lifestyle.allwomenstalk.com/common-daydreams-weve-all-had-when-bored/)
+- [even stevens show](https://movies.allwomenstalk.com/all-time-favorite-disney-shows/)
+- [thor's evil brother](https://movies.allwomenstalk.com/not-so-evil-villains-that-we-just-cant-resist/)
+- [roll over laughing](https://apps.allwomenstalk.com/of-the-funniest-vines-to-have-you-rolling-on-the-floor-laughing/)
+- [pokemon names turtle](https://lifestyle.allwomenstalk.com/original-pokemon-you-cant-help-but-love/)
+- [popular vine videos](https://lifestyle.allwomenstalk.com/hilarious-vine-videos-you-must-get-the-chance-to-see/)
+- [tv best friends](https://movies.allwomenstalk.com/awesome-tv-best-friends-you-and-your-bestie-should-admire/)
 - [7 Great Shows for Kids Who Love Music ...](https://allwomenstalk.com/7-great-shows-for-kids-who-love-music/)
 - [7 Fun Broadway Songs ...](https://lifestyle.allwomenstalk.com/fun-broadway-songs/)
 
