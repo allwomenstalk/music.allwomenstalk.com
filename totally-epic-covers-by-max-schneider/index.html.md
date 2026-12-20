@@ -3,7 +3,7 @@ title: "7 Totally Epic Covers by Max Schneider ..."
 description: "Hold on We're Going Home (Drake Cover); Hey There Delilah (Plain White T's Cover); Counting Stars (One Republic Cover)"
 url: "https://music.allwomenstalk.com/totally-epic-covers-by-max-schneider/"
 category: "music"
-last_updated: "2026-12-17"
+last_updated: "2026-12-20"
 ---
 
 # 7 Totally Epic Covers by Max Schneider ...
@@ -45,13 +45,13 @@ There you have it! These awesome covers by Max Schneider will turn you into a ma
 - [what spider is the most poisonous](https://lifestyle.allwomenstalk.com/of-the-worlds-most-poisonous-spiders/)
 - [scrubs sad moments](https://movies.allwomenstalk.com/sad-moments-from-scrubs-that-left-me-in-tears/)
 - [pysch season 4](https://movies.allwomenstalk.com/best-pysch-episodes-that-we-can-watch-over-and-over/)
-- [famous street magicians](https://celebs.allwomenstalk.com/best-magicians-who-will-boggle-your-mind/)
-- [disney series movies](https://movies.allwomenstalk.com/disney-movie-spin-off-shows-i-loved-as-a-kid/)
 - [spider man crimes](https://funny.allwomenstalk.com/weirdest-crimes-committed-you-wont-even-imagine/)
-- [2013 big events](https://lifestyle.allwomenstalk.com/most-memorable-things-about/)
 - [what episode do serena and nate get together in se...](https://movies.allwomenstalk.com/memorable-gossip-girl-moments-i-will-never-get-over/)
-- [crazy news headlines](https://funny.allwomenstalk.com/real-but-crazy-newspaper-headlines/)
+- [2013 big events](https://lifestyle.allwomenstalk.com/most-memorable-things-about/)
+- [disney series movies](https://movies.allwomenstalk.com/disney-movie-spin-off-shows-i-loved-as-a-kid/)
+- [famous street magicians](https://celebs.allwomenstalk.com/best-magicians-who-will-boggle-your-mind/)
 - [when the bad guy is actually talented](https://movies.allwomenstalk.com/bad-guys-we-love-even-though-we-shouldnt/)
+- [crazy news headlines](https://funny.allwomenstalk.com/real-but-crazy-newspaper-headlines/)
 - [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
 - [7 Songs I like ...](https://allwomenstalk.com/7-songs-i-like/)
 
