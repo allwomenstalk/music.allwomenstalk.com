@@ -1,12 +1,12 @@
 ---
-title: "15 Best 80s Rock Songs by Female Artists ..."
-description: "Walk like an Egyptian – the Bangles (1986); Heaven is a Place on Earth – Belinda Carlisle (1987); Alone – Heart (1987)"
+title: "15 Best 80s Rock Songs by Female Artists"
+description: "How do you even choose the best 80s rock songs by females?"
 url: "https://music.allwomenstalk.com/best-80s-rock-songs-by-female-artists/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2024-08-02"
 ---
 
-# 15 Best 80s Rock Songs by Female Artists ...
+# 15 Best 80s Rock Songs by Female Artists
 
 How do you even choose the best 80s rock songs by females?
 
@@ -48,16 +48,16 @@ Yes, Joan gets two entries because let’s face it, she rules.
 
 - [best song for relaxation](https://music.allwomenstalk.com/songs-for-ultimate-relaxation/)
 - [disney songs list a to z](https://apps.allwomenstalk.com/disney-song-lyrics-to-use-as-instagram-captions/)
-- [motivation music playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-4/)
-- [motivation playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-3/)
-- [lzzy hale high heels](https://music.allwomenstalk.com/goddesses-of-rock/)
 - [red shoe lover](https://shoes.allwomenstalk.com/what-is-it-about-shoes/)
+- [soft easy listening music](https://music.allwomenstalk.com/easy-listening-playlist/)
+- [lzzy hale high heels](https://music.allwomenstalk.com/goddesses-of-rock/)
+- [heartbreaks song](https://music.allwomenstalk.com/rock-songs-for-every-stage-of-a-breakup/)
+- [motivation playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-3/)
+- [motivation music playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-4/)
 - [christmas songs nostalgic](https://music.allwomenstalk.com/christmas-songs-from-your-childhood/)
 - [less popular christmas songs](https://music.allwomenstalk.com/non-cheesy-christmas-playlist/)
-- [soft easy listening music](https://music.allwomenstalk.com/easy-listening-playlist/)
-- [heartbreaks song](https://music.allwomenstalk.com/rock-songs-for-every-stage-of-a-breakup/)
-- [8 Amazing Serge Gainsbourg Songs ...](https://allwomenstalk.com/8-amazing-serge-gainsbourg-songs/)
-- [7 1980s Girl Rockers I Love ...](https://allwomenstalk.com/7-1980s-girl-rockers-i-love/)
+- [8 Amazing Serge Gainsbourg Songs](https://allwomenstalk.com/8-amazing-serge-gainsbourg-songs/)
+- [7 1980s Girl Rockers I Love](https://allwomenstalk.com/7-1980s-girl-rockers-i-love/)
 
 ## Site Information
 

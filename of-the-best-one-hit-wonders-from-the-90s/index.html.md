@@ -1,12 +1,12 @@
 ---
-title: "7 of the Best One Hit Wonders from the 90s ..."
-description: "Good Vibrations – Marky Mark & the Funky Bunch; Mambo #5 by Lou Bega; TubThumping – Chumbawamba; Jump around by House of Pain"
+title: "7 of the Best One Hit Wonders from the 90s"
+description: "I'd like to share with you some awesome one hit wonders from the 90s."
 url: "https://music.allwomenstalk.com/of-the-best-one-hit-wonders-from-the-90s/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2022-07-28"
 ---
 
-# 7 of the Best One Hit Wonders from the 90s ...
+# 7 of the Best One Hit Wonders from the 90s
 
 I'd like to share with you some awesome one hit wonders from the 90s. They are the songs that you heard everywhere and loved, but never heard any more of the artist. Some of these one hit wonders from the 90s are still famous today and some are more forgotten. But they will all have a special place in our heart when we reminisce about the great music of the 90s.
 
@@ -44,18 +44,18 @@ When I look back on the 90s, these are the songs that come to mind. They may not
 
 ## Related Posts
 
-- [taylor swift songs that aren't about breakups](https://music.allwomenstalk.com/taylor-swift-songs-to-help-you-get-over-heartbreak/)
 - [90 songs](https://music.allwomenstalk.com/romantic-90s-songs-that-will-make-you-feel-nostalgic/)
-- [songs confidence](https://music.allwomenstalk.com/songs-that-will-boost-your-confidence/)
-- [falling in love lyrics taylor swift](https://music.allwomenstalk.com/taylor-swift-songs-to-listen-to-when-youre-falling-in-love/)
-- [songs about being yourself](https://music.allwomenstalk.com/of-the-best-empowering-songs-for-when-you-need-a-pick-me-up/)
-- [songs by fifth harmony](https://music.allwomenstalk.com/amazing-covers-by-fifth-harmony-thatll-turn-you-into-a-fan/)
+- [songs with snow in the lyrics](https://music.allwomenstalk.com/romantic-songs-about-winter-for-a-cozy-night-in/)
+- [well known disney songs](https://music.allwomenstalk.com/favorite-fantastic-disney-songs/)
 - [listening movies](https://movies.allwomenstalk.com/movies-with-awesome-soundtracks-you-cant-stop-listening-to/)
 - [music festivals are overrated](https://music.allwomenstalk.com/amazing-music-festivals-everyone-should-try-and-attend/)
-- [well known disney songs](https://music.allwomenstalk.com/favorite-fantastic-disney-songs/)
-- [songs with snow in the lyrics](https://music.allwomenstalk.com/romantic-songs-about-winter-for-a-cozy-night-in/)
-- [7 Best Songs from Commercials ...](https://allwomenstalk.com/7-best-songs-from-commercials/)
-- [7 of My Favorite Love Songs ...](https://allwomenstalk.com/7-of-my-favorite-love-songs/)
+- [songs about being yourself](https://music.allwomenstalk.com/of-the-best-empowering-songs-for-when-you-need-a-pick-me-up/)
+- [taylor swift songs that aren't about breakups](https://music.allwomenstalk.com/taylor-swift-songs-to-help-you-get-over-heartbreak/)
+- [songs confidence](https://music.allwomenstalk.com/songs-that-will-boost-your-confidence/)
+- [songs by fifth harmony](https://music.allwomenstalk.com/amazing-covers-by-fifth-harmony-thatll-turn-you-into-a-fan/)
+- [falling in love lyrics taylor swift](https://music.allwomenstalk.com/taylor-swift-songs-to-listen-to-when-youre-falling-in-love/)
+- [7 Best Songs from Commercials](https://allwomenstalk.com/7-best-songs-from-commercials/)
+- [7 of My Favorite Love Songs](https://allwomenstalk.com/7-of-my-favorite-love-songs/)
 
 ## Site Information
 

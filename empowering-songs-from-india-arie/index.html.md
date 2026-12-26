@@ -1,12 +1,12 @@
 ---
-title: "7 Empowering Songs from India Arie ..."
-description: "Beautiful Flower; The Heart of the Matter; I Am Not My Hair; A Beautiful Day; I Am Ready for Love"
+title: "7 Empowering Songs from India Arie"
+description: "I simply love the songs from India Arie because they are very uplifting; they make you feel better with yourself and the world."
 url: "https://music.allwomenstalk.com/empowering-songs-from-india-arie/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Empowering Songs from India Arie ...
+# 7 Empowering Songs from India Arie
 
 I simply love the songs from India Arie because they are very uplifting; they make you feel better with yourself and the world. Songs of the kind that speak to your heart and soul are rare these days, so it's a blessing to have an artist like India Arie, who really deserves to be heard and listened to. Here are seven empowering songs from India Arie that I truly appreciate and hope you will too:
 
@@ -42,18 +42,18 @@ Do you listen to India Arie? What do you think of her songs?
 
 ## Related Posts
 
-- [who dances with ed sheeran in thinking out loud](https://music.allwomenstalk.com/most-amazing-music-videos-so-far-this-year/)
-- [defcool](https://music.allwomenstalk.com/ok-go-will-not-let-you-down-with-their-new-music-video/)
-- [singing impressionist](https://music.allwomenstalk.com/wow-vocal-impressionist-sings-popular-song-in-celeb-voices/)
-- [1989 best songs taylor swift](https://music.allwomenstalk.com/songs-from-taylor-swifts-youll-absolutely-love/)
-- [yiruma family](https://music.allwomenstalk.com/piano-ballads-from-yiruma-thatll-put-your-mind-at-ease/)
-- [no change of heart a change in me](https://music.allwomenstalk.com/broadway-songs-that-are-relatable/)
-- [would that i song](https://music.allwomenstalk.com/awesome-songs-thatll-turn-you-into-a-hozier-fan/)
-- [songs about positive body image](https://music.allwomenstalk.com/body-positive-songs-that-will-make-you-feel-gorgeous/)
 - [the phoenix fob lyrics](https://music.allwomenstalk.com/fall-out-boy-lyrics-thatll-never-get-old/)
+- [no change of heart a change in me](https://music.allwomenstalk.com/broadway-songs-that-are-relatable/)
+- [yiruma family](https://music.allwomenstalk.com/piano-ballads-from-yiruma-thatll-put-your-mind-at-ease/)
+- [songs about positive body image](https://music.allwomenstalk.com/body-positive-songs-that-will-make-you-feel-gorgeous/)
+- [defcool](https://music.allwomenstalk.com/ok-go-will-not-let-you-down-with-their-new-music-video/)
 - [tpain without autotune](https://music.allwomenstalk.com/whoa-t-pain-singing-without-auto-tune-will-blow-your-mind/)
-- [7 Katy Perry Songs I Love ...](https://lifestyle.allwomenstalk.com/katy-perry-songs-i-love/)
-- [7 Excellent Motivational and up-Lifting Songs ...](https://lifestyle.allwomenstalk.com/motivational-up-lifting-songs/)
+- [singing impressionist](https://music.allwomenstalk.com/wow-vocal-impressionist-sings-popular-song-in-celeb-voices/)
+- [would that i song](https://music.allwomenstalk.com/awesome-songs-thatll-turn-you-into-a-hozier-fan/)
+- [who dances with ed sheeran in thinking out loud](https://music.allwomenstalk.com/most-amazing-music-videos-so-far-this-year/)
+- [1989 best songs taylor swift](https://music.allwomenstalk.com/songs-from-taylor-swifts-youll-absolutely-love/)
+- [7 Katy Perry Songs I Love](https://lifestyle.allwomenstalk.com/katy-perry-songs-i-love/)
+- [7 Excellent Motivational and up-Lifting Songs](https://lifestyle.allwomenstalk.com/motivational-up-lifting-songs/)
 
 ## Site Information
 

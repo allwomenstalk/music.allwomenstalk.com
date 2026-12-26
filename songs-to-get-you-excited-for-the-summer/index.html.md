@@ -1,12 +1,12 @@
 ---
-title: "50 Songs to Get You Excited for the Summer ..."
-description: "DJ Sammy, Boys of Summer; Nelly, Ride Wit Me; Katy Perry, Teenage Dream; Jennifer Lopez, Waiting for Tonight; The Beatles, Here Comes the Sun"
+title: "50 Songs to Get You Excited for the Summer"
+description: "In reality, there are plenty more than 50 songs to get you excited for the summer out there."
 url: "https://music.allwomenstalk.com/songs-to-get-you-excited-for-the-summer/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 50 Songs to Get You Excited for the Summer ...
+# 50 Songs to Get You Excited for the Summer
 
 In reality, there are plenty more than 50 songs to get you excited for the summer out there. But since I live in Toronto, the land of eternal winter, I’ve decided to daydream about the sun, sand, and beach! There is no better way to get you in the mood for summer than with songs that make visions of pools, maxi dresses, and popsicles float through your head. So without further ado, here are 50 songs to get you excited for the summer!
 
@@ -214,18 +214,18 @@ With 50 songs on this list, it still seems somewhat short, because there are so 
 
 ## Related Posts
 
-- [feel good indie rock](https://music.allwomenstalk.com/awesome-indie-bands-you-need-to-add-to-your-playlist/)
 - [female acoustic covers of popular songs](https://music.allwomenstalk.com/incredible-acoustic-covers-by-ed-sheeran/)
 - [songs for confidence](https://music.allwomenstalk.com/songs-that-will-inspire-confidence-in-you/)
-- [we could have it all adele](https://music.allwomenstalk.com/songs-from-adele-that-make-you-see-the-power-of-great-lyrics/)
-- [matt hires](https://music.allwomenstalk.com/sweet-soulful-songs-by-matt-hires/)
 - [songs related to school life](https://funny.allwomenstalk.com/songs-to-get-you-through-the-rest-of-a-rough-school-year/)
 - [man on the moon lyrics phillip phillips](https://music.allwomenstalk.com/acoustic-performances-by-phillip-phillips-thatll-leave-you-in-awe/)
-- [us boy bands 90s](https://music.allwomenstalk.com/90s-boy-bands-you-pretend-you-didnt-listen-to/)
 - [got me good cody simpson](https://music.allwomenstalk.com/awesome-acoustic-performances-by-cody-simpson/)
 - [boy kiss girl songs](https://music.allwomenstalk.com/songs-about-kissing-that-are-fun-and-flirty/)
-- [10 Great Vacation Spots to Hit This Summer ...](https://travel.allwomenstalk.com/great-vacation-spots-to-hit-this-summer/)
-- [8 Romantic Ideas for Summer Dates ...](https://love.allwomenstalk.com/romantic-ideas-for-summer-dates/)
+- [us boy bands 90s](https://music.allwomenstalk.com/90s-boy-bands-you-pretend-you-didnt-listen-to/)
+- [feel good indie rock](https://music.allwomenstalk.com/awesome-indie-bands-you-need-to-add-to-your-playlist/)
+- [matt hires](https://music.allwomenstalk.com/sweet-soulful-songs-by-matt-hires/)
+- [we could have it all adele](https://music.allwomenstalk.com/songs-from-adele-that-make-you-see-the-power-of-great-lyrics/)
+- [10 Great Vacation Spots to Hit This Summer](https://travel.allwomenstalk.com/great-vacation-spots-to-hit-this-summer/)
+- [8 Romantic Ideas for Summer Dates](https://love.allwomenstalk.com/romantic-ideas-for-summer-dates/)
 
 ## Site Information
 

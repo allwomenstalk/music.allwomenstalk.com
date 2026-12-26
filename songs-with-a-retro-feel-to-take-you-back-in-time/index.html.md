@@ -1,12 +1,12 @@
 ---
-title: "7 Songs with a Retro Feel to Take You Back in Time ..."
-description: "Bruno Mars, Locked out of Heaven; Duffy, Mercy; Girls Aloud, the Promise; Pharrell Williams, Happy; Spice Girls, Stop"
+title: "7 Songs with a Retro Feel to Take You Back in Time"
+description: "There are some songs which, despite being written in the modern day, have the power to take you back to yesteryear and these songs with a retro feel take…"
 url: "https://music.allwomenstalk.com/songs-with-a-retro-feel-to-take-you-back-in-time/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Songs with a Retro Feel to Take You Back in Time ...
+# 7 Songs with a Retro Feel to Take You Back in Time
 
 There are some songs which, despite being written in the modern day, have the power to take you back to yesteryear and these songs with a retro feel take you back in time are sure to do just that. The musical influences in many songs which have been released in the last few years, are clear for all to hear. A bit like recipes in cooking, music is borrowed, blended, basted and blanched to create a whole new dish which tastes much like something we've tasted before but that has fresh new aromas and fragrances. Sometimes this borrowing and blending is taken to the extreme and it almost feels as though you are listening to a song from another era. So in the interests of spreading the nostalgia further afield, here are some songs with a retro feel that have had that effect on me.
 
@@ -42,18 +42,18 @@ These are just a few of the songs that take you back in time and that have a ret
 
 ## Related Posts
 
+- [disney villains singing](https://music.allwomenstalk.com/songs-sung-by-disney-villains-we-cant-help-but-love/)
+- [listen to classical music while sleeping](https://music.allwomenstalk.com/reasons-you-should-listen-to-classical-music/)
 - [qp6jdlqf23g -site:youtube.com](https://music.allwomenstalk.com/most-inspirational-rock-songs-ever/)
 - [unpopular artist](https://music.allwomenstalk.com/lesser-known-singers-you-need-to-check-out/)
-- [rixton speakerphone](https://music.allwomenstalk.com/incredible-live-performances-by-rixton-thatll-make-you-a-fan/)
-- [let it go parodies](https://music.allwomenstalk.com/song-parodies-to-brighten-your-day/)
-- [mood music examples](https://music.allwomenstalk.com/best-pieces-of-music-to-suit-different-moods/)
-- [new politics song](https://music.allwomenstalk.com/amazing-live-performances-by-new-politics/)
-- [disney villains singing](https://music.allwomenstalk.com/songs-sung-by-disney-villains-we-cant-help-but-love/)
-- [songs for the spring](https://music.allwomenstalk.com/unique-songs-to-dance-to-this-spring/)
 - [breakup songs for guys](https://music.allwomenstalk.com/upbeat-songs-to-help-you-get-over-a-guy/)
-- [listen to classical music while sleeping](https://music.allwomenstalk.com/reasons-you-should-listen-to-classical-music/)
-- [7 Vintage Must-Haves ...](https://fashion.allwomenstalk.com/vintage-must-haves/)
-- [7 Pop Albums You Should Own ...](https://allwomenstalk.com/7-pop-albums-you-should-own/)
+- [songs for the spring](https://music.allwomenstalk.com/unique-songs-to-dance-to-this-spring/)
+- [let it go parodies](https://music.allwomenstalk.com/song-parodies-to-brighten-your-day/)
+- [rixton speakerphone](https://music.allwomenstalk.com/incredible-live-performances-by-rixton-thatll-make-you-a-fan/)
+- [new politics song](https://music.allwomenstalk.com/amazing-live-performances-by-new-politics/)
+- [mood music examples](https://music.allwomenstalk.com/best-pieces-of-music-to-suit-different-moods/)
+- [7 Vintage Must-Haves](https://fashion.allwomenstalk.com/vintage-must-haves/)
+- [7 Pop Albums You Should Own](https://allwomenstalk.com/7-pop-albums-you-should-own/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Beyonce, Sam Smith & Pharrell Lead in Grammy Nods - See All Nominees Here ..."
-description: "The nominees for the 57th Annual Grammy Awards have finally been announced! Beyoncé, Sam Smith and Pharrell lead the pack with the most nods (duh) and have…"
+title: "Beyonce, Sam Smith & Pharrell Lead in Grammy Nods - See All Nominees Here"
+description: "The nominees for the 57th Annual Grammy Awards have finally been announced!"
 url: "https://music.allwomenstalk.com/beyonce-sam-smith-pharrell-lead-in-grammy-nods-see-all-nominees-here/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2018-10-23"
 ---
 
-# Beyonce, Sam Smith & Pharrell Lead in Grammy Nods \- See All Nominees Here ...
+# Beyonce, Sam Smith & Pharrell Lead in Grammy Nods \- See All Nominees Here
 
 The nominees for the 57th Annual Grammy Awards have finally been announced! Beyoncé, Sam Smith and Pharrell lead the pack with the most nods (duh) and have all been nominated for Album of the Year, for which they'll be up against Ed Sheeran and Beck.
 
@@ -496,18 +496,18 @@ Who do you think should win each category?!
 
 ## Related Posts
 
-- [Who Was Nominated for the 2015 Golden Globes? Full...](https://movies.allwomenstalk.com/who-was-nominated-for-the-golden-globes-full-list-here/)
-- [Critics' Choice Nominations Announced for 2015 Awa...](https://movies.allwomenstalk.com/critics-choice-nominations-announced-for-award-show/)
-- [Here Are the Best Dressed Celebrities at the 2015 ...](https://fashion.allwomenstalk.com/here-are-the-best-dressed-celebrities-at-the-golden-globes/)
-- [9 Shockingly Awful Looks from the 2015 Grammys ...](https://celebs.allwomenstalk.com/shockingly-awful-looks-from-the-grammys/)
-- [And the Winner is – Best Moments from the Oscars 2...](https://bilbr.com/and-the-winner-is-best-moments-from-the-oscars/)
+- [Who Was Nominated for the 2015 Golden Globes? Full List Here!](https://movies.allwomenstalk.com/who-was-nominated-for-the-golden-globes-full-list-here/)
+- [Critics' Choice Nominations Announced for 2015 Award Show](https://movies.allwomenstalk.com/critics-choice-nominations-announced-for-award-show/)
+- [Here Are the Best Dressed Celebrities at the 2015 Golden Globes](https://fashion.allwomenstalk.com/here-are-the-best-dressed-celebrities-at-the-golden-globes/)
+- [The Best-Dressed Men at the 2015 OScars](https://fashion.allwomenstalk.com/the-best-dressed-men-at-the-oscars/)
+- [7 Best Looks from the 2015 Grammy Awards](https://fashion.allwomenstalk.com/best-looks-from-the-grammy-awards/)
+- [And the Winner is – Best Moments from the Oscars 2015](https://bilbr.com/and-the-winner-is-best-moments-from-the-oscars/)
+- [The Best-Dressed Women at the Academy Awards](https://fashion.allwomenstalk.com/the-best-dressed-women-at-the-academy-awards/)
+- [9 Shockingly Awful Looks from the 2015 Grammys](https://celebs.allwomenstalk.com/shockingly-awful-looks-from-the-grammys/)
 - [celebrity grammy outfits](https://fashion.allwomenstalk.com/celebrity-grammy-looks-you-can-copy/)
-- [The Best-Dressed Men at the 2015 OScars ...](https://fashion.allwomenstalk.com/the-best-dressed-men-at-the-oscars/)
-- [7 Best Looks from the 2015 Grammy Awards ...](https://fashion.allwomenstalk.com/best-looks-from-the-grammy-awards/)
-- [The 10 Best-Dressed Celebrities at the 2015 Met Ga...](https://fashion.allwomenstalk.com/the-best-dressed-celebrities-at-the-met-gala/)
-- [The Best-Dressed Women at the Academy Awards ...](https://fashion.allwomenstalk.com/the-best-dressed-women-at-the-academy-awards/)
-- [A Wide Ranging Soul Train Awards ...](https://celebs.allwomenstalk.com/a-wide-ranging-soul-train-awards/)
-- [Grammy 2011 Nominations: Eminem's Leads the Way .....](https://celebs.allwomenstalk.com/grammy-nominations-eminems-leads-the-way/)
+- [The 10 Best-Dressed Celebrities at the 2015 Met Gala](https://fashion.allwomenstalk.com/the-best-dressed-celebrities-at-the-met-gala/)
+- [A Wide Ranging Soul Train Awards](https://celebs.allwomenstalk.com/a-wide-ranging-soul-train-awards/)
+- [Grammy 2011 Nominations: Eminem's Leads the Way](https://celebs.allwomenstalk.com/grammy-nominations-eminems-leads-the-way/)
 
 ## Site Information
 

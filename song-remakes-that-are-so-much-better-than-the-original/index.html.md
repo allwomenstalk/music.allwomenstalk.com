@@ -1,12 +1,12 @@
 ---
-title: "9 Song Remakes That Are so Much Better than the Original ..."
-description: "Jose Gonzalez – Heartbeats; The Bangles – Hazy Shade of Winter; Jeff Buckley – Hallelujah; Elwood – Sundown; Jerry Douglas Feat. Mumford & Sons – the Boxer"
+title: "9 Song Remakes That Are so Much Better than the Original"
+description: "Everything old is new again – that saying is so true, especially when it comes to covers, also known as song remakes."
 url: "https://music.allwomenstalk.com/song-remakes-that-are-so-much-better-than-the-original/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2022-07-28"
 ---
 
-# 9 Song Remakes That Are so Much Better than the Original ...
+# 9 Song Remakes That Are so Much Better than the Original
 
 Everything old is new again – that saying is so true, especially when it comes to covers, also known as song remakes. If it seems like that “new” song on the radio sounds awfully familiar, it’s probably because it’s actually a remake of a song you already know. Some covers are terrible, an insult to the original; others are so fantastic, they’re almost unrecognizable. Those reinterpretations make me giddy – they’re so much fun! Here are a few of my favorites, song remakes that are, in most cases, even better than the original.
 
@@ -77,18 +77,18 @@ Which of these remakes do you like better than the original? Or is there a great
 
 ## Related Posts
 
-- [marina and the diamonds new album](https://music.allwomenstalk.com/reasons-to-be-excited-about-the-new-album-from-marina-and-the-diamonds/)
-- [songs when you need a good cry](https://music.allwomenstalk.com/songs-to-listen-to-when-you-need-a-good-cry/)
-- [youtube most viewed music video](https://music.allwomenstalk.com/the-most-watched-music-videos-of-on-youtube/)
-- [monster mash banned](https://music.allwomenstalk.com/huge-pop-songs-that-you-wont-believe-were-banned/)
 - [best new indie bands](https://music.allwomenstalk.com/awesome-new-indie-bands-you-should-be-listening-to/)
-- [new album releases 2015](https://music.allwomenstalk.com/hotly-anticipated-album-releases-in/)
-- [waitresses christmas wrapping lyrics](https://music.allwomenstalk.com/classic-christmas-songs-to-make-you-merry/)
 - [heavy metal gandalf](https://music.allwomenstalk.com/this-lord-of-the-rings-star-just-released-a-heavy-metal-christmas-single/)
 - [husband and wife duo singers](https://music.allwomenstalk.com/husband-and-wife-duo-cover-the-years-top-hits-in-enchanting-medley/)
+- [marina and the diamonds new album](https://music.allwomenstalk.com/reasons-to-be-excited-about-the-new-album-from-marina-and-the-diamonds/)
+- [waitresses christmas wrapping lyrics](https://music.allwomenstalk.com/classic-christmas-songs-to-make-you-merry/)
+- [songs when you need a good cry](https://music.allwomenstalk.com/songs-to-listen-to-when-you-need-a-good-cry/)
+- [monster mash banned](https://music.allwomenstalk.com/huge-pop-songs-that-you-wont-believe-were-banned/)
 - [taylor swift obsessed](https://music.allwomenstalk.com/this-mash-up-is-so-good-its-even-got-taylor-swift-obsessed/)
-- [7 Awesome Hollywood Remakes ...](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
-- [7 Worst Hollywood Remakes ...](https://movies.allwomenstalk.com/worst-hollywood-remakes/)
+- [new album releases 2015](https://music.allwomenstalk.com/hotly-anticipated-album-releases-in/)
+- [youtube most viewed music video](https://music.allwomenstalk.com/the-most-watched-music-videos-of-on-youtube/)
+- [7 Awesome Hollywood Remakes](https://movies.allwomenstalk.com/7-awesome-hollywood-remakes/)
+- [7 Worst Hollywood Remakes](https://movies.allwomenstalk.com/worst-hollywood-remakes/)
 
 ## Site Information
 

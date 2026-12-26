@@ -1,12 +1,12 @@
 ---
-title: "7 Convincing Reasons to Listen to Elliott Smith ..."
-description: "You Feel This Way Too; Pure Poetry; One Man's Outlet; Awesome Inspirations; Wordsmith and Songwriter"
+title: "7 Convincing Reasons to Listen to Elliott Smith"
+description: "I need all of you reading this to listen to Elliott Smith, immediately."
 url: "https://music.allwomenstalk.com/convincing-reasons-to-listen-to-elliott-smith/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Convincing Reasons to Listen to Elliott Smith ...
+# 7 Convincing Reasons to Listen to Elliott Smith
 
 I need all of you reading this to listen to Elliott Smith, immediately. If you already listen to him, then I implore you to pull up a few songs on your playlist right now. The troubled troubador has been dead for over 10 years now; it's almost certain that he killed himself by stabbing himself in the chest, but homicide is still a possibility. There's little question that he went through some things, ranging from addiction to traumas from his childhood. Listen to any of Elliott's songs from any album and you'll hear both his pain and his brilliance. As a musician and songwriter, this man is without compare. I could list dozens of songs you should listen to, but instead I'll share my most convincing reasons to listen to Elliott Smith.
 
@@ -43,17 +43,17 @@ Elliott Smith remains one of my favorite musicians. His music touched me so deep
 ## Related Posts
 
 - [jesse nilsson](https://celebs.allwomenstalk.com/awesome-reasons-to-put-cassie-steele-back-on-your-radar/)
-- [what age is sherlock holmes books appropriate for](https://books.allwomenstalk.com/reasons-to-read-sherlock-holmes-stories/)
-- [theo james 2005](https://celebs.allwomenstalk.com/reasons-to-love-theo-james/)
-- [iggy azalea 16 in the middle of miami](https://celebs.allwomenstalk.com/awesome-reasons-to-love-iggy-azalea/)
 - [josh nichols weather](https://celebs.allwomenstalk.com/awesome-reasons-to-love-josh-peck/)
 - [shay mitchell weight and height](https://celebs.allwomenstalk.com/awesome-reasons-to-love-shay-mitchell/)
+- [what age is sherlock holmes books appropriate for](https://books.allwomenstalk.com/reasons-to-read-sherlock-holmes-stories/)
 - [is acdc good](https://music.allwomenstalk.com/reasons-why-you-should-watch-acdc-live-at-least-once-before-you-die/)
-- [why do people like howard stern](https://celebs.allwomenstalk.com/reasons-to-love-howard-stern/)
-- [cierra ramirez sister](https://celebs.allwomenstalk.com/fantastic-reasons-to-love-cierra-ramirez/)
 - [how old are the little couple family](https://celebs.allwomenstalk.com/reasons-to-love-the-little-couple/)
-- [8 Reasons to Believe in Aliens ...](https://paranormal.allwomenstalk.com/8-reasons-to-believe-in-aliens/)
-- [7 Reasons to Love Taylor Swift ...](https://allwomenstalk.com/7-reasons-to-love-taylor-swift/)
+- [why do people like howard stern](https://celebs.allwomenstalk.com/reasons-to-love-howard-stern/)
+- [theo james 2005](https://celebs.allwomenstalk.com/reasons-to-love-theo-james/)
+- [iggy azalea 16 in the middle of miami](https://celebs.allwomenstalk.com/awesome-reasons-to-love-iggy-azalea/)
+- [cierra ramirez sister](https://celebs.allwomenstalk.com/fantastic-reasons-to-love-cierra-ramirez/)
+- [8 Reasons to Believe in Aliens](https://paranormal.allwomenstalk.com/8-reasons-to-believe-in-aliens/)
+- [7 Reasons to Love Taylor Swift](https://allwomenstalk.com/7-reasons-to-love-taylor-swift/)
 
 ## Site Information
 

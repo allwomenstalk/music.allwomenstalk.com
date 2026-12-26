@@ -1,12 +1,12 @@
 ---
-title: "the Most Tearjerking Songs from Broadway Musicals ..."
-description: "Somewhere; Last Night of the World; Tell Me It’s Not True; Send in the Clowns; As Long as He Needs Me"
+title: "the Most Tearjerking Songs from Broadway Musicals"
+description: "A musical should leave an impression."
 url: "https://music.allwomenstalk.com/the-most-tearjerking-songs-from-broadway-musicals/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2024-04-10"
 ---
 
-# the Most Tearjerking Songs from Broadway Musicals ...
+# the Most Tearjerking Songs from Broadway Musicals
 
 A musical should leave an impression. You should be invested in the characters and their fate and the songs should either getting your toes tapping or your eyes welling. Musicals do sadness so very well. You can feel it all – regret, fear, anger, unrequited feelings – everything that colors love. I love a good tearjerking song so here’s my pick of the most beautifully sad tunes from the musicals.
 
@@ -116,18 +116,18 @@ So, please tell me – your favorites?
 
 ## Related Posts
 
+- [popular songs about angels](https://music.allwomenstalk.com/the-songs-victoria-secret-angels-work-out-to/)
+- [the memories bring back you](https://music.allwomenstalk.com/songs-that-will-bring-back-memories/)
+- [thanksgiving song mary chapin carpenter sheet music](https://music.allwomenstalk.com/its-not-time-for-xmas-music-yet-thanksgiving-songs-to-listen-to/)
+- [rae srummed](https://music.allwomenstalk.com/hottest-songs-you-should-be-listening-to-right-now/)
 - [awesome pop songs](https://music.allwomenstalk.com/the-best-list-of-pop-music-songs-for-your-next-playlist/)
 - [daddy dance with me krystal keith lyrics](https://wedding.allwomenstalk.com/you-need-to-hear-the-sweetest-dance-songs-for-fathers-and-daughters/)
 - [love songs about november](https://music.allwomenstalk.com/songs-to-snuggle-up-and-listen-to-this-november/)
-- [best pop love song](https://music.allwomenstalk.com/love-songs-from-the-early-00s-you-must-listen-to-now/)
-- [popular songs about angels](https://music.allwomenstalk.com/the-songs-victoria-secret-angels-work-out-to/)
 - [breakup sad songs](https://music.allwomenstalk.com/songs-for-when-you-want-to-wallow-in-a-breakup/)
-- [the memories bring back you](https://music.allwomenstalk.com/songs-that-will-bring-back-memories/)
+- [best pop love song](https://music.allwomenstalk.com/love-songs-from-the-early-00s-you-must-listen-to-now/)
 - [sing in car](https://music.allwomenstalk.com/crank-up-the-volume-coz-singing-in-the-car-is-good-for-you/)
-- [thanksgiving song mary chapin carpenter sheet musi...](https://music.allwomenstalk.com/its-not-time-for-xmas-music-yet-thanksgiving-songs-to-listen-to/)
-- [rae srummed](https://music.allwomenstalk.com/hottest-songs-you-should-be-listening-to-right-now/)
-- [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
-- [9 Musicals I Never Tire of ...](https://movies.allwomenstalk.com/musicals-i-never-tire-of/)
+- [8 Amazing Musical Movies](https://movies.allwomenstalk.com/amazing-musical-movies/)
+- [9 Musicals I Never Tire of](https://movies.allwomenstalk.com/musicals-i-never-tire-of/)
 
 ## Site Information
 

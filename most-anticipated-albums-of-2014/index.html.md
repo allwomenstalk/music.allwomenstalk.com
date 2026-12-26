@@ -1,12 +1,12 @@
 ---
-title: "7 Most Anticipated Albums of 2014 ..."
-description: "Ultraviolence – Lana Del Rey; TBA – Adele; TBA – Kendrick Lamar; TBA – Jack White; TBA – Kanye West"
+title: "7 Most Anticipated Albums of 2014"
+description: "Since we are still at the beginning of the year, we are slowly getting more information about the most anticipated albums of 2014."
 url: "https://music.allwomenstalk.com/most-anticipated-albums-of-2014/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Most Anticipated Albums of 2014 ...
+# 7 Most Anticipated Albums of 2014
 
 Since we are still at the beginning of the year, we are slowly getting more information about the most anticipated albums of 2014. Several big name artists are slated to release albums this year. Since most artists like to be secretive about their projects, we don’t know a lot of information yet, but we will inevitably learn more as the year moves on. Here is a list of the 7 most anticipated albums of 2014 and what we know about each album so far.
 
@@ -56,18 +56,18 @@ I am looking forward to the release of each of these artists' albums in the comi
 
 ## Related Posts
 
-- [best relax song](https://music.allwomenstalk.com/cool-bands-to-listen-to-when-you-want-to-relax/)
-- [all punk bands](https://music.allwomenstalk.com/punk-bands-you-need-on-your-ipod/)
-- [bands that sound like other bands](https://music.allwomenstalk.com/amazing-sites-for-finding-new-bands/)
-- [greatest blues guitarists of all time](https://music.allwomenstalk.com/blues-guitarists-you-must-hear/)
-- [lady gaga love game video](https://music.allwomenstalk.com/best-lady-gaga-music-videos-that-we-absolutely-love/)
-- [are lana del rey concerts good](https://music.allwomenstalk.com/amazing-concerts-you-need-to-see-in-your-lifetime/)
-- [is billy gibbons still alive](https://music.allwomenstalk.com/musical-artists-and-bands-who-changed-music-forever/)
-- [songs by bowling for soup](https://funny.allwomenstalk.com/bowling-for-soup-songs-that-guarantee-a-laugh/)
-- [00s albums](https://music.allwomenstalk.com/of-the-most-influential-pop-albums-released-in-the-00s/)
 - [chick flick films](https://music.allwomenstalk.com/chick-flick-movie-soundtracks-you-need-on-your-ipod/)
-- [7 Love Songs of 2011 ...](https://love.allwomenstalk.com/love-songs-of/)
-- [7 Great Albums to Hear ...](https://allwomenstalk.com/7-great-albums-to-hear/)
+- [00s albums](https://music.allwomenstalk.com/of-the-most-influential-pop-albums-released-in-the-00s/)
+- [songs by bowling for soup](https://funny.allwomenstalk.com/bowling-for-soup-songs-that-guarantee-a-laugh/)
+- [is billy gibbons still alive](https://music.allwomenstalk.com/musical-artists-and-bands-who-changed-music-forever/)
+- [are lana del rey concerts good](https://music.allwomenstalk.com/amazing-concerts-you-need-to-see-in-your-lifetime/)
+- [greatest blues guitarists of all time](https://music.allwomenstalk.com/blues-guitarists-you-must-hear/)
+- [bands that sound like other bands](https://music.allwomenstalk.com/amazing-sites-for-finding-new-bands/)
+- [lady gaga love game video](https://music.allwomenstalk.com/best-lady-gaga-music-videos-that-we-absolutely-love/)
+- [all punk bands](https://music.allwomenstalk.com/punk-bands-you-need-on-your-ipod/)
+- [best relax song](https://music.allwomenstalk.com/cool-bands-to-listen-to-when-you-want-to-relax/)
+- [7 Love Songs of 2011](https://love.allwomenstalk.com/love-songs-of/)
+- [7 Great Albums to Hear](https://allwomenstalk.com/7-great-albums-to-hear/)
 
 ## Site Information
 

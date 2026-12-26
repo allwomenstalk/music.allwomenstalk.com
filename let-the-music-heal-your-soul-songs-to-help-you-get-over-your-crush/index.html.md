@@ -1,12 +1,12 @@
 ---
-title: "Let the Music Heal Your Soul - 9 Songs to Help You Get over Your Crush ..."
-description: "The King of Wishful Thinking by New Found Glory; Straightjacket Feeling by the All American Rejects; I Can do Better by Avril Lavigne"
+title: "Let the Music Heal Your Soul - 9 Songs to Help You Get over Your Crush"
+description: "Maybe your crush just got a girlfriend. Maybe he rejected you."
 url: "https://music.allwomenstalk.com/let-the-music-heal-your-soul-songs-to-help-you-get-over-your-crush/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2024-03-18"
 ---
 
-# Let the Music Heal Your Soul \- 9 Songs to Help You Get over Your Crush ...
+# Let the Music Heal Your Soul \- 9 Songs to Help You Get over Your Crush
 
 Maybe your crush just got a girlfriend. Maybe he rejected you. Maybe you've just realized that he's not the nice person you thought he was. Whatever the case may be, you need to forget about all of his good qualities and focus on getting over him. If you're having trouble removing him from your thoughts, here are a few helpful songs to listen to:
 
@@ -50,18 +50,18 @@ You're stronger than you give yourself credit for. Even though you're upset abou
 
 ## Related Posts
 
-- [best summer beach songs](https://music.allwomenstalk.com/the-best-songs-about-summer-to-blast-at-the-beach/)
-- [best workout music playlist](https://music.allwomenstalk.com/time-to-update-your-gym-playlist-with-the-best-ever-workout-songs/)
-- [songs that say fire](https://music.allwomenstalk.com/songs-that-will-fire-you-up-for-anything/)
 - [curvy hairy teen](https://music.allwomenstalk.com/this-ones-for-all-curvy-ladies-songs-about-curvy-being-sexy/)
+- [best summer beach songs](https://music.allwomenstalk.com/the-best-songs-about-summer-to-blast-at-the-beach/)
+- [songs about not backing down](https://music.allwomenstalk.com/songs-to-listen-to-when-you-need-some-serious-motivation/)
 - [hottest singers right now](https://music.allwomenstalk.com/the-hottest-new-singers-you-need-to-hear-before-they-hit-it-big/)
 - [songs to post your boyfriend on instagram](https://music.allwomenstalk.com/dont-have-a-song-with-your-bf-yet-listen-to-these/)
 - [list of uk festivals](https://music.allwomenstalk.com/the-ultimate-list-of-music-festivals/)
-- [songs about not backing down](https://music.allwomenstalk.com/songs-to-listen-to-when-you-need-some-serious-motivation/)
-- [good songs for yoga](https://music.allwomenstalk.com/the-best-songs-to-do-yoga-and-meditate-to/)
 - [اغنيه بطمن عليك](https://music.allwomenstalk.com/songs-thatll-remind-you-itll-all-be-okay/)
-- [9 Ways to Get over Your Ex in a Week ...](https://love.allwomenstalk.com/ways-to-get-over-your-ex-in-a-week/)
-- [10 Songs to Get You through a Breakup ...](https://love.allwomenstalk.com/songs-to-get-you-through-a-breakup/)
+- [best workout music playlist](https://music.allwomenstalk.com/time-to-update-your-gym-playlist-with-the-best-ever-workout-songs/)
+- [good songs for yoga](https://music.allwomenstalk.com/the-best-songs-to-do-yoga-and-meditate-to/)
+- [songs that say fire](https://music.allwomenstalk.com/songs-that-will-fire-you-up-for-anything/)
+- [9 Ways to Get over Your Ex in a Week](https://love.allwomenstalk.com/ways-to-get-over-your-ex-in-a-week/)
+- [10 Songs to Get You through a Breakup](https://love.allwomenstalk.com/songs-to-get-you-through-a-breakup/)
 
 ## Site Information
 

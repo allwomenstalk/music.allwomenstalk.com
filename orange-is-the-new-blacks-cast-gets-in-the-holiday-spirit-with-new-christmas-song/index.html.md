@@ -1,12 +1,12 @@
 ---
-title: "Orange is the New Black's Cast Gets in the Holiday Spirit with a New Christmas Song ..."
-description: "Orange Is the New Black just changed the game for Christmas music. The Litchfield inmates sang their own version of \"The 12 Days of Christmas\" and the lyrics…"
+title: "Orange is the New Black's Cast Gets in the Holiday Spirit with a New Christmas Song"
+description: "Orange Is the New Black just changed the game for Christmas music."
 url: "https://music.allwomenstalk.com/orange-is-the-new-blacks-cast-gets-in-the-holiday-spirit-with-new-christmas-song/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2018-10-23"
 ---
 
-# Orange is the New Black's Cast Gets in the Holiday Spirit with a New Christmas Song ...
+# Orange is the New Black's Cast Gets in the Holiday Spirit with a New Christmas Song
 
 Orange Is the New Black just changed the game for Christmas music. The Litchfield inmates sang their own version of "The 12 Days of Christmas" and the lyrics are everything! You can expect tons of references to the show's previous seasons, including Red (Kate Mulgrew) mentioning of "a chicken in the yard"! LOL!
 
@@ -16,18 +16,18 @@ Which line was your favorite?!
 
 ## Related Posts
 
-- [This Woman Perfectly Impersonates 25 Celebs While ...](https://funny.allwomenstalk.com/this-woman-perfectly-impersonates-celebs-while-spreading-christmas-cheer/)
-- [This Week's #GotAnyTips100 Winner is ... Valentina...](https://weightloss.allwomenstalk.com/this-weeks-gotanytips100-winner-is-valentina/)
-- [Victoria Beckham Wins "Brand of the Year" and Than...](https://fashion.allwomenstalk.com/victoria-beckham-wins-brand-of-the-year-and-thanks-family-in-sweet-speech-watch/)
-- [7 Times Chrissy Teigen Proved She's the Realest Th...](https://celebs.allwomenstalk.com/times-chrissy-teigen-proved-shes-the-realest-there-is/)
-- [Urban Yoga: She Did Yoga Where?](https://fitness.allwomenstalk.com/urban-yoga-she-did-yoga-where/)
-- [35 Times Rihanna Totally Slayed on and off Stage ....](https://celebs.allwomenstalk.com/times-rihanna-totally-slayed-on-and-off-stage/)
-- [I Wonder How These Celebrity Moms Celebrate Mother...](https://celebs.allwomenstalk.com/i-wonder-how-these-celebrity-moms-celebrate-mothers-day/)
-- [This is Why Loretta Lynch is My #WCW Any Day of th...](https://celebs.allwomenstalk.com/this-is-why-loretta-lynch-is-my-wcw-any-day-of-the-week/)
-- [賓迪・歐文](https://celebs.allwomenstalk.com/photos-of-bindi-irwin-that-prove-shes-just-as-great-as-her-dad/)
+- [This Woman Perfectly Impersonates 25 Celebs While Spreading Christmas Cheer](https://funny.allwomenstalk.com/this-woman-perfectly-impersonates-celebs-while-spreading-christmas-cheer/)
+- [Victoria Beckham Wins "Brand of the Year" and Thanks Family in Sweet Speech. Watch!](https://fashion.allwomenstalk.com/victoria-beckham-wins-brand-of-the-year-and-thanks-family-in-sweet-speech-watch/)
+- [7 Times Chrissy Teigen Proved She's the Realest There is](https://celebs.allwomenstalk.com/times-chrissy-teigen-proved-shes-the-realest-there-is/)
 - [Which Classic Actress is Your Soul Sister?](https://celebs.allwomenstalk.com/which-classic-actress-is-your-soul-sister/)
-- [Lindsay's Big Plans for the New Year...](https://celebs.allwomenstalk.com/lindsays-big-plans-for-the-new-year/)
-- [Katy Perry to Get Naughty with Ted Mosby....](https://celebs.allwomenstalk.com/katy-perry-to-get-naughty-with-ted-mosby/)
+- [35 Times Rihanna Totally Slayed on and off Stage](https://celebs.allwomenstalk.com/times-rihanna-totally-slayed-on-and-off-stage/)
+- [This is Why Loretta Lynch is My #WCW Any Day of the Week](https://celebs.allwomenstalk.com/this-is-why-loretta-lynch-is-my-wcw-any-day-of-the-week/)
+- [I Wonder How These Celebrity Moms Celebrate Mother's Day?](https://celebs.allwomenstalk.com/i-wonder-how-these-celebrity-moms-celebrate-mothers-day/)
+- [Urban Yoga: She Did Yoga Where?](https://fitness.allwomenstalk.com/urban-yoga-she-did-yoga-where/)
+- [賓迪・歐文](https://celebs.allwomenstalk.com/photos-of-bindi-irwin-that-prove-shes-just-as-great-as-her-dad/)
+- [This Week's #GotAnyTips100 Winner is ... Valentina!](https://weightloss.allwomenstalk.com/this-weeks-gotanytips100-winner-is-valentina/)
+- [Lindsay's Big Plans for the New Year](https://celebs.allwomenstalk.com/lindsays-big-plans-for-the-new-year/)
+- [Katy Perry to Get Naughty with Ted Mosby](https://celebs.allwomenstalk.com/katy-perry-to-get-naughty-with-ted-mosby/)
 
 ## Site Information
 

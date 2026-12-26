@@ -1,12 +1,12 @@
 ---
-title: "7 Acoustic Performances by Phillip Phillips That'll Leave You in Awe ..."
-description: "\"home\"; \"gone, Gone, Gone\"; \"Where We Came from\"; \"man on the Moon\"; \"hold on\""
+title: "7 Acoustic Performances by Phillip Phillips That'll Leave You in Awe"
+description: "There are so many amazing acoustic performances by Phillip Phillips."
 url: "https://music.allwomenstalk.com/acoustic-performances-by-phillip-phillips-thatll-leave-you-in-awe/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Acoustic Performances by Phillip Phillips That'll Leave You in Awe ...
+# 7 Acoustic Performances by Phillip Phillips That'll Leave You in Awe
 
 There are so many amazing acoustic performances by Phillip Phillips. The American Idol winner has been very successful with his music, which makes me very happy! His new album, 'Behind the Light,' was just recently released and everything on there is amazing. Of course, that doesn't mean we can't jam out to his old stuff anymore! Check out some of my favorite acoustic performances by Phillip Phillips.
 
@@ -42,18 +42,18 @@ Well, there you have it. These are just seven out of many awesome acoustic perfo
 
 ## Related Posts
 
-- [matt hires](https://music.allwomenstalk.com/sweet-soulful-songs-by-matt-hires/)
-- [rick astley optical illusion](https://music.allwomenstalk.com/one-hit-wonders-we-love/)
-- [feel good indie rock](https://music.allwomenstalk.com/awesome-indie-bands-you-need-to-add-to-your-playlist/)
-- [from the top radio](https://music.allwomenstalk.com/top-radio-stations-in-new-york-city/)
-- [songs about periods](https://funny.allwomenstalk.com/silly-songs-to-listen-to-while-on-your-period/)
-- [we could have it all adele](https://music.allwomenstalk.com/songs-from-adele-that-make-you-see-the-power-of-great-lyrics/)
-- [boy kiss girl songs](https://music.allwomenstalk.com/songs-about-kissing-that-are-fun-and-flirty/)
 - [got me good cody simpson](https://music.allwomenstalk.com/awesome-acoustic-performances-by-cody-simpson/)
+- [boy kiss girl songs](https://music.allwomenstalk.com/songs-about-kissing-that-are-fun-and-flirty/)
 - [us boy bands 90s](https://music.allwomenstalk.com/90s-boy-bands-you-pretend-you-didnt-listen-to/)
+- [feel good indie rock](https://music.allwomenstalk.com/awesome-indie-bands-you-need-to-add-to-your-playlist/)
+- [matt hires](https://music.allwomenstalk.com/sweet-soulful-songs-by-matt-hires/)
+- [we could have it all adele](https://music.allwomenstalk.com/songs-from-adele-that-make-you-see-the-power-of-great-lyrics/)
+- [songs about periods](https://funny.allwomenstalk.com/silly-songs-to-listen-to-while-on-your-period/)
+- [rick astley optical illusion](https://music.allwomenstalk.com/one-hit-wonders-we-love/)
 - [switchfoot songs](https://music.allwomenstalk.com/switchfoot-songs-that-are-sure-to-inspire/)
-- [7 Music Videos You Will Love ...](https://lifestyle.allwomenstalk.com/music-videos-you-will-love/)
-- [7 Great Albums to Hear ...](https://allwomenstalk.com/7-great-albums-to-hear/)
+- [from the top radio](https://music.allwomenstalk.com/top-radio-stations-in-new-york-city/)
+- [7 Music Videos You Will Love](https://lifestyle.allwomenstalk.com/music-videos-you-will-love/)
+- [7 Great Albums to Hear](https://allwomenstalk.com/7-great-albums-to-hear/)
 
 ## Site Information
 

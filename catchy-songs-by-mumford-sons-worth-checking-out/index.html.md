@@ -1,12 +1,12 @@
 ---
-title: "11 Catchy Songs by Mumford & Sons Worth Checking out ..."
-description: "White Blank Page; Little Lion Man; I Gave You All; Lover of the Light; Broken Crown"
+title: "11 Catchy Songs by Mumford & Sons Worth Checking out"
+description: "Due to their incredibly honest and insightful words, many of the songs by Mumford & Sons have been well received."
 url: "https://music.allwomenstalk.com/catchy-songs-by-mumford-sons-worth-checking-out/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 11 Catchy Songs by Mumford & Sons Worth Checking out ...
+# 11 Catchy Songs by Mumford & Sons Worth Checking out
 
 Due to their incredibly honest and insightful words, many of the songs by Mumford & Sons have been well received. Hailing from the UK, this indie/folk band has won over audiences everywhere with their down to earth nature and highly enjoyable albums. I can't be the only person who is sad and can barely function after the announcement that they are currently on a hiatus. In any event, if you want in on all of this magnificent music, grab a few tissues and get ready to bawl because these are just a few phenomenal songs by Mumford & Sons that are definitely worth checking out; I guarantee that these spot on gems will do more than just hold you over.
 
@@ -58,18 +58,18 @@ There is no way to make a list of fantastic Mumford & Sons songs without having 
 
 ## Related Posts
 
-- [band name crush](https://music.allwomenstalk.com/crush-worthy-bands-that-are-making-a-name-for-themselves/)
-- [katy singles](https://music.allwomenstalk.com/hit-katy-perry-singles-to-rock-out-to/)
-- [empowering songs about life](https://music.allwomenstalk.com/songs-that-will-give-you-strength-to-change-your-life/)
-- [switchfoot controversy](https://music.allwomenstalk.com/controversial-songs-that-are-worth-listening-to/)
-- [singing sensations](https://music.allwomenstalk.com/youtube-singing-sensations-who-deserve-more-praise/)
-- [half moon lyrics](https://music.allwomenstalk.com/amazing-live-performances-by-half-moon-run/)
-- [band neighbourhood](https://music.allwomenstalk.com/epic-performances-by-the-neighbourhood/)
-- [songs about husband cheating](https://music.allwomenstalk.com/songs-about-cheating-that-will-help-you-heal/)
-- [vinka new song 2023 mp3 download](https://music.allwomenstalk.com/best-music-videos-to-watch-to-lift-your-mood/)
 - [songs about reaching goals](https://music.allwomenstalk.com/inspiring-beyonce-songs-for-when-youre-feeling-down/)
-- [7 Excellent Motivational and up-Lifting Songs ...](https://lifestyle.allwomenstalk.com/motivational-up-lifting-songs/)
-- [10 Top Bands to Listen to ...](https://allwomenstalk.com/top-10-bands-to-listen-to/)
+- [songs about husband cheating](https://music.allwomenstalk.com/songs-about-cheating-that-will-help-you-heal/)
+- [half moon lyrics](https://music.allwomenstalk.com/amazing-live-performances-by-half-moon-run/)
+- [switchfoot controversy](https://music.allwomenstalk.com/controversial-songs-that-are-worth-listening-to/)
+- [empowering songs about life](https://music.allwomenstalk.com/songs-that-will-give-you-strength-to-change-your-life/)
+- [katy singles](https://music.allwomenstalk.com/hit-katy-perry-singles-to-rock-out-to/)
+- [band name crush](https://music.allwomenstalk.com/crush-worthy-bands-that-are-making-a-name-for-themselves/)
+- [vinka new song 2023 mp3 download](https://music.allwomenstalk.com/best-music-videos-to-watch-to-lift-your-mood/)
+- [singing sensations](https://music.allwomenstalk.com/youtube-singing-sensations-who-deserve-more-praise/)
+- [band neighbourhood](https://music.allwomenstalk.com/epic-performances-by-the-neighbourhood/)
+- [7 Excellent Motivational and up-Lifting Songs](https://lifestyle.allwomenstalk.com/motivational-up-lifting-songs/)
+- [10 Top Bands to Listen to](https://allwomenstalk.com/top-10-bands-to-listen-to/)
 
 ## Site Information
 

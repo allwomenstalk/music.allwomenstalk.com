@@ -1,12 +1,12 @@
 ---
-title: "9 Stunning Performances by She & Him That Will Have You Astonished ..."
-description: "Sentimental Heart; Never Wanted Your Love; Stars Fell on Alabama; Turn to White; Brand New Shoes"
+title: "9 Stunning Performances by She & Him That Will Have You Astonished"
+description: "Most performances by She & Him have been described as energetic, expressive and harmonious."
 url: "https://music.allwomenstalk.com/stunning-performances-by-she-him-that-will-have-you-astonished/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 9 Stunning Performances by She & Him That Will Have You Astonished ...
+# 9 Stunning Performances by She & Him That Will Have You Astonished
 
 Most performances by She & Him have been described as energetic, expressive and harmonious. Consisting of musician Matt Ward and actress Zooey Deschanel (also backed by the incredibly talented Chapin Sisters when playing live), this band skillfully mixes different sounds, genres and influences together. Their success at recording original hits as well as a wide range of covers shows just how distinct their talent is. Essentially, their eclectic taste bleeds into their music. In addition to their ardent and melodic nature, these astounding performances by She & Him will further convince you that they are here to stay.
 
@@ -50,18 +50,18 @@ After watching these performances on multiple occasions, I can attest to the fac
 
 ## Related Posts
 
-- [songs with phone in the title](https://music.allwomenstalk.com/songs-about-the-telephone-that-will-make-you-want-to-call/)
-- [david guetta shoes](https://music.allwomenstalk.com/energetic-songs-by-david-guetta-that-will-keep-you-on-your-feet/)
-- [kiss the rain instrumental](https://music.allwomenstalk.com/instrumental-songs-to-get-you-through-exams/)
-- [breakup empowerment songs](https://music.allwomenstalk.com/songs-to-cry-your-eyes-out-to-after-a-breakup/)
-- [songs of ocean](https://music.allwomenstalk.com/hey-ocean-songs-that-you-must-add-to-your-playlist/)
-- [significant othee](https://music.allwomenstalk.com/ingenious-songs-based-on-video-games/)
-- [songs by britney spears](https://music.allwomenstalk.com/infectious-songs-by-britney-spears-that-helped-define-her-career/)
-- [pick me song](https://music.allwomenstalk.com/happy-disney-songs-for-when-you-need-a-pick-me-up/)
-- [who is considered the queen of soul](https://music.allwomenstalk.com/powerful-and-anthemic-songs-from-queens-of-soul/)
 - [most addictive music](https://music.allwomenstalk.com/addictive-pop-songs-to-put-on-your-playlist/)
-- [8 Amazing Musical Movies ...](https://movies.allwomenstalk.com/amazing-musical-movies/)
-- [8 Surprising Music Video Stars ...](https://celebs.allwomenstalk.com/surprising-music-video-stars/)
+- [songs by britney spears](https://music.allwomenstalk.com/infectious-songs-by-britney-spears-that-helped-define-her-career/)
+- [songs of ocean](https://music.allwomenstalk.com/hey-ocean-songs-that-you-must-add-to-your-playlist/)
+- [kiss the rain instrumental](https://music.allwomenstalk.com/instrumental-songs-to-get-you-through-exams/)
+- [who is considered the queen of soul](https://music.allwomenstalk.com/powerful-and-anthemic-songs-from-queens-of-soul/)
+- [david guetta shoes](https://music.allwomenstalk.com/energetic-songs-by-david-guetta-that-will-keep-you-on-your-feet/)
+- [pick me song](https://music.allwomenstalk.com/happy-disney-songs-for-when-you-need-a-pick-me-up/)
+- [breakup empowerment songs](https://music.allwomenstalk.com/songs-to-cry-your-eyes-out-to-after-a-breakup/)
+- [songs with phone in the title](https://music.allwomenstalk.com/songs-about-the-telephone-that-will-make-you-want-to-call/)
+- [significant othee](https://music.allwomenstalk.com/ingenious-songs-based-on-video-games/)
+- [8 Amazing Musical Movies](https://movies.allwomenstalk.com/amazing-musical-movies/)
+- [8 Surprising Music Video Stars](https://celebs.allwomenstalk.com/surprising-music-video-stars/)
 
 ## Site Information
 

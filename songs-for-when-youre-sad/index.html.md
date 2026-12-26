@@ -1,12 +1,12 @@
 ---
-title: "5 Amazing Songs for when You're Sad and Feeling Blue ..."
-description: "Jack Garret - Surprise Yourself; Gnash - I Hate You, I Love You; Birdy - Not about Angels; Birdy - Skinny Love; Ed Sheeran - Happier"
+title: "5 Amazing Songs for when You're Sad and Feeling Blue"
+description: "Admit it. We've all cried ourselves to sleep one or twice, whether it's about a boy or something else."
 url: "https://music.allwomenstalk.com/songs-for-when-youre-sad/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-06-08"
 ---
 
-# 5 Amazing Songs for when You're Sad and Feeling Blue ...
+# 5 Amazing Songs for when You're Sad and Feeling Blue
 
 Admit it. We've all cried ourselves to sleep one or twice, whether it's about a boy or something else. If your anything like me, sad songs actually help you put what happened into perspective. Next time you need a good cry, listen to these **songs for when you're sad** and you'll feel so much better.
 
@@ -32,18 +32,18 @@ What a sweet song this one is. You won't be able to help cheering up when you he
 
 ## Related Posts
 
-- [songs to get down to](https://music.allwomenstalk.com/best-songs-for-hotter-sex/)
-- [red shoe lover](https://shoes.allwomenstalk.com/what-is-it-about-shoes/)
-- [disney songs list a to z](https://apps.allwomenstalk.com/disney-song-lyrics-to-use-as-instagram-captions/)
 - [my freshman year film](https://music.allwomenstalk.com/the-story-of-my-freshman-year-in-a-playlist/)
+- [songs to get down to](https://music.allwomenstalk.com/best-songs-for-hotter-sex/)
 - [mahogany song](https://music.allwomenstalk.com/songs-from-the-mahogany-sessions/)
-- [80s hair bands](https://music.allwomenstalk.com/best-80s-rock-songs-by-female-artists/)
 - [2 girls procrastinating](https://music.allwomenstalk.com/the-best-songs-to-boost-your-motivation/)
+- [80s hair bands](https://music.allwomenstalk.com/best-80s-rock-songs-by-female-artists/)
 - [best song for relaxation](https://music.allwomenstalk.com/songs-for-ultimate-relaxation/)
-- [lzzy hale high heels](https://music.allwomenstalk.com/goddesses-of-rock/)
+- [disney songs list a to z](https://apps.allwomenstalk.com/disney-song-lyrics-to-use-as-instagram-captions/)
+- [red shoe lover](https://shoes.allwomenstalk.com/what-is-it-about-shoes/)
 - [soft easy listening music](https://music.allwomenstalk.com/easy-listening-playlist/)
-- [10 Best Songs to Make Your Day Better ...](https://lifestyle.allwomenstalk.com/best-songs-to-make-your-day-better/)
-- [10 Songs to Get You through a Breakup ...](https://love.allwomenstalk.com/songs-to-get-you-through-a-breakup/)
+- [lzzy hale high heels](https://music.allwomenstalk.com/goddesses-of-rock/)
+- [10 Best Songs to Make Your Day Better](https://lifestyle.allwomenstalk.com/best-songs-to-make-your-day-better/)
+- [10 Songs to Get You through a Breakup](https://love.allwomenstalk.com/songs-to-get-you-through-a-breakup/)
 
 ## Site Information
 

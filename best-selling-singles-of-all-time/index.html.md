@@ -1,12 +1,12 @@
 ---
-title: "9 Best-Selling Singles of All Time ..."
-description: "‘White Christmas’ by Bing Crosby; ‘Candle in the Wind 1997’ by Elton John; ‘Silent Night’ by Bing Crosby; ‘Rock around the Clock’ by Bill Haley & His Comets"
+title: "9 Best-Selling Singles of All Time"
+description: "You might be surprised by this list of best-selling singles of all time - even in this day and age of iTunes and digital downloads, all of the songs in…"
 url: "https://music.allwomenstalk.com/best-selling-singles-of-all-time/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 9 Best\-Selling Singles of All Time ...
+# 9 Best\-Selling Singles of All Time
 
 You might be surprised by this list of best-selling singles of all time - even in this day and age of iTunes and digital downloads, all of the songs in this list were written before iTunes even existed! They are all wonderful songs and it’s no wonder they rank so highly. Can you guess which songs will be on this list of best-selling singles of all time?
 
@@ -50,18 +50,18 @@ Did you guess any of these songs? I’m really interested to hear your thoughts!
 
 ## Related Posts
 
-- [songs related to school life](https://funny.allwomenstalk.com/songs-to-get-you-through-the-rest-of-a-rough-school-year/)
-- [boy kiss girl songs](https://music.allwomenstalk.com/songs-about-kissing-that-are-fun-and-flirty/)
-- [female acoustic covers of popular songs](https://music.allwomenstalk.com/incredible-acoustic-covers-by-ed-sheeran/)
-- [got me good cody simpson](https://music.allwomenstalk.com/awesome-acoustic-performances-by-cody-simpson/)
 - [songs to feel happy](https://music.allwomenstalk.com/upbeat-songs-that-will-put-you-in-a-good-mood/)
-- [songs for confidence](https://music.allwomenstalk.com/songs-that-will-inspire-confidence-in-you/)
 - [meaning of if you seek amy](https://music.allwomenstalk.com/pop-songs-with-hidden-messages/)
-- [man on the moon lyrics phillip phillips](https://music.allwomenstalk.com/acoustic-performances-by-phillip-phillips-thatll-leave-you-in-awe/)
 - [song excited](https://music.allwomenstalk.com/songs-to-get-you-excited-for-the-summer/)
+- [female acoustic covers of popular songs](https://music.allwomenstalk.com/incredible-acoustic-covers-by-ed-sheeran/)
+- [songs for confidence](https://music.allwomenstalk.com/songs-that-will-inspire-confidence-in-you/)
+- [songs related to school life](https://funny.allwomenstalk.com/songs-to-get-you-through-the-rest-of-a-rough-school-year/)
+- [man on the moon lyrics phillip phillips](https://music.allwomenstalk.com/acoustic-performances-by-phillip-phillips-thatll-leave-you-in-awe/)
+- [got me good cody simpson](https://music.allwomenstalk.com/awesome-acoustic-performances-by-cody-simpson/)
+- [boy kiss girl songs](https://music.allwomenstalk.com/songs-about-kissing-that-are-fun-and-flirty/)
 - [us boy bands 90s](https://music.allwomenstalk.com/90s-boy-bands-you-pretend-you-didnt-listen-to/)
-- [Top 10 Songs of the 90's ...](https://lifestyle.allwomenstalk.com/top-songs-of-the-90s/)
-- [10 Funniest Songs Ever ...](https://allwomenstalk.com/10-funniest-songs-ever/)
+- [Top 10 Songs of the 90's](https://lifestyle.allwomenstalk.com/top-songs-of-the-90s/)
+- [10 Funniest Songs Ever](https://allwomenstalk.com/10-funniest-songs-ever/)
 
 ## Site Information
 

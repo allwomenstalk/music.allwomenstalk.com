@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing Reasons to Love Bastille ..."
-description: "The Lyrics; Their Covers; The Acoustic Versions; The Remixes; Dan Smith"
+title: "7 Amazing Reasons to Love Bastille"
+description: "From the first moment I heard Bastille, I was immediately introduced to the many amazing reasons to love Bastille."
 url: "https://music.allwomenstalk.com/amazing-reasons-to-love-bastille/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Amazing Reasons to Love Bastille ...
+# 7 Amazing Reasons to Love Bastille
 
 From the first moment I heard Bastille, I was immediately introduced to the many amazing reasons to love Bastille. This British rock band is probably one of my favorite bands out there. They only have a few hits in America but they are played all over the place in Europe. If you have not listened to them yet, I would highly recommend adding them to your iTunes library. Then you can come up with even more reasons to love Bastille.
 
@@ -42,18 +42,18 @@ I am sure that Bastille will blow up the radio with even more of their amazing m
 
 ## Related Posts
 
-- [opening act fall out boy](https://music.allwomenstalk.com/reasons-to-be-excited-for-fall-out-boys-upcoming-tour/)
-- [awkward. show](https://movies.allwomenstalk.com/reasons-to-love-awkward-and-add-it-to-your-favorites/)
-- [is zendaya nice](https://celebs.allwomenstalk.com/awesome-reasons-to-love-zendaya/)
-- [mindy rock of love](https://celebs.allwomenstalk.com/awesome-reasons-to-love-mindy-kaling/)
 - [teen wolf love](https://movies.allwomenstalk.com/reasons-why-you-should-give-teen-wolf-a-chance/)
+- [awkward. show](https://movies.allwomenstalk.com/reasons-to-love-awkward-and-add-it-to-your-favorites/)
+- [opening act fall out boy](https://music.allwomenstalk.com/reasons-to-be-excited-for-fall-out-boys-upcoming-tour/)
+- [guilt free tv](https://movies.allwomenstalk.com/reasons-to-watch-reality-tv-without-feeling-guilty/)
 - [long distance friendships](https://lifestyle.allwomenstalk.com/awesome-reasons-long-distance-friendships-rock/)
+- [mindy rock of love](https://celebs.allwomenstalk.com/awesome-reasons-to-love-mindy-kaling/)
+- [lucy hale with glasses](https://celebs.allwomenstalk.com/reasons-why-lucy-hale-is-bff-material/)
+- [is zendaya nice](https://celebs.allwomenstalk.com/awesome-reasons-to-love-zendaya/)
 - [love a girl right little mix](https://music.allwomenstalk.com/awesome-reasons-to-love-little-mix/)
 - [riche le stylo eye always pink](https://movies.allwomenstalk.com/compelling-reasons-to-jump-on-the-wahlburgers-bandwagon/)
-- [guilt free tv](https://movies.allwomenstalk.com/reasons-to-watch-reality-tv-without-feeling-guilty/)
-- [lucy hale with glasses](https://celebs.allwomenstalk.com/reasons-why-lucy-hale-is-bff-material/)
-- [10 Brilliant Reasons to Visit Brazil ...](https://travel.allwomenstalk.com/brilliant-reasons-to-visit-brazil/)
-- [10 Reasons Why I Love Barcelona ...](https://allwomenstalk.com/10-reasons-why-i-love-barcelona/)
+- [10 Brilliant Reasons to Visit Brazil](https://travel.allwomenstalk.com/brilliant-reasons-to-visit-brazil/)
+- [10 Reasons Why I Love Barcelona](https://allwomenstalk.com/10-reasons-why-i-love-barcelona/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "9 Prince Songs Every Millennial Should Know ..."
-description: "When Doves Cry; Erotic City; Purple Rain; Sometimes It Snows in April; Little Red Corvette"
+title: "9 Prince Songs Every Millennial Should Know"
+description: "He was diminutive in stature but tall in talent. Described as a stage magician, Prince was a not only an incredible musician but an amazing songwriter."
 url: "https://music.allwomenstalk.com/prince-songs-every-millennial-should-know/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2023-06-02"
 ---
 
-# 9 Prince Songs Every Millennial Should Know ...
+# 9 Prince Songs Every Millennial Should Know
 
 He was diminutive in stature but tall in talent. Described as a stage magician, Prince was a not only an incredible musician but an amazing songwriter. As well as his own seminal songs, he penned Manic Monday (The Bangles), I feel for You (Chaka Khan) and Nothing Compares 2 U (Sinead O’Connor). The music world is poorer for his passing on April 21, 2016. Let’s pay tribute to Prince …
 
@@ -50,18 +50,18 @@ RIP PRINCE ROGERS NELSON
 
 ## Related Posts
 
-- [cool spotify hacks](https://music.allwomenstalk.com/spotify-tricks-that-every-music-lover-should-learn/)
-- [cheer me up songs](https://music.allwomenstalk.com/feel-good-songs-to-listen-to-when-you-need-to-cheer-up/)
-- [songs about preparing](https://music.allwomenstalk.com/listen-to-these-badass-songs-while-applying-your-makeup/)
-- [steamy vid](https://music.allwomenstalk.com/these-steamy-music-videos-for-those-who-are-currently-single/)
-- [late night car rides](https://music.allwomenstalk.com/songs-to-listen-to-during-midnight-drives-with-your-man/)
-- [wish you well amir obe lyrics](https://music.allwomenstalk.com/fresh-new-songs-youre-going-to-flip-over/)
-- [ballads from the 90s](https://music.allwomenstalk.com/powerful-love-songs-that-were-sung-back-in-the-90s/)
-- [girls party songs](https://music.allwomenstalk.com/upbeat-party-songs-for-ladies-who-love-to-dance/)
-- [songs with 17 in them](https://music.allwomenstalk.com/songs-to-listen-to-when-youre-completely-over-it/)
 - [rap songs about resilience](https://music.allwomenstalk.com/intelligent-rap-songs-that-will-make-you-think/)
-- [7 Great Country Songs ...](https://allwomenstalk.com/7-great-country-songs/)
-- [7 Awesome Christmas Songs ...](https://allwomenstalk.com/7-awesome-christmas-songs/)
+- [songs with 17 in them](https://music.allwomenstalk.com/songs-to-listen-to-when-youre-completely-over-it/)
+- [steamy vid](https://music.allwomenstalk.com/these-steamy-music-videos-for-those-who-are-currently-single/)
+- [songs about preparing](https://music.allwomenstalk.com/listen-to-these-badass-songs-while-applying-your-makeup/)
+- [wish you well amir obe lyrics](https://music.allwomenstalk.com/fresh-new-songs-youre-going-to-flip-over/)
+- [late night car rides](https://music.allwomenstalk.com/songs-to-listen-to-during-midnight-drives-with-your-man/)
+- [girls party songs](https://music.allwomenstalk.com/upbeat-party-songs-for-ladies-who-love-to-dance/)
+- [cool spotify hacks](https://music.allwomenstalk.com/spotify-tricks-that-every-music-lover-should-learn/)
+- [ballads from the 90s](https://music.allwomenstalk.com/powerful-love-songs-that-were-sung-back-in-the-90s/)
+- [cheer me up songs](https://music.allwomenstalk.com/feel-good-songs-to-listen-to-when-you-need-to-cheer-up/)
+- [7 Great Country Songs](https://allwomenstalk.com/7-great-country-songs/)
+- [7 Awesome Christmas Songs](https://allwomenstalk.com/7-awesome-christmas-songs/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Unrequited Love Songs to Send Your Crush so He'll Finally Get the Hint ..."
-description: "Enchanted by Taylor Swift; Is There Somewhere by Halsey; I Really like You by Carly Rae Jepsen; Falling for You by Colbie Caillat"
+title: "7 Unrequited Love Songs to Send Your Crush so He'll Finally Get the Hint"
+description: "If you're struggling to figure out a way to tell your crush you like him and you're sick of this unrequited love **you can send him a YouTube video."
 url: "https://music.allwomenstalk.com/songs-to-send-your-crush-so-hell-get-the-hint/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2024-03-03"
 ---
 
-# 7 Unrequited Love Songs to Send Your Crush so He'll Finally Get the Hint ...
+# 7 Unrequited Love Songs to Send Your Crush so He'll Finally Get the Hint
 
 If you're struggling to figure out a way to tell your crush you like him and you're sick of this **unrequited love **you can send him a YouTube video. Let your favorite singer tell him how you feel, so you don't have to tell him yourself. Sure, it's risky, but at least it'll let him know how much you like him. Here are a few **unrequited love songs** to send your crush so he maybe gets the hint:
 
@@ -42,18 +42,18 @@ These singers know what it feels like to have a major crush. What one of these (
 
 ## Related Posts
 
-- [lyrics to gunpowder and lead](https://music.allwomenstalk.com/songs-thatll-tell-your-ex-to-go-love-himself/)
-- [how do you lose your v card](https://music.allwomenstalk.com/songs-about-losing-your-virginity/)
-- [most viewed youtube video 2015](https://music.allwomenstalk.com/the-most-watched-music-videos-on-youtube-in/)
-- [😮🎄 christmas song](https://music.allwomenstalk.com/modern-covers-of-your-favorite-classic-christmas-songs/)
-- [songs for couples](https://music.allwomenstalk.com/the-most-romantic-songs-for-same-sex-couples/)
-- [cool cover songs](https://music.allwomenstalk.com/a-comprehensive-list-of-the-coolest-cover-songs-ever-created/)
 - [best song for morning](https://music.allwomenstalk.com/songs-thatll-make-you-feel-pretty-as-you-get-ready-in-the-morning/)
+- [😮🎄 christmas song](https://music.allwomenstalk.com/modern-covers-of-your-favorite-classic-christmas-songs/)
+- [most viewed youtube video 2015](https://music.allwomenstalk.com/the-most-watched-music-videos-on-youtube-in/)
+- [songs for couples](https://music.allwomenstalk.com/the-most-romantic-songs-for-same-sex-couples/)
 - [song that describes my life](https://music.allwomenstalk.com/songs-that-describe-the-perfect-relationship-we-all-dream-about/)
-- [top 90s alternative](https://music.allwomenstalk.com/check-out-the-top-alternative-tunes-of-the-90s/)
 - [benefit listening music](https://music.allwomenstalk.com/the-many-benefits-of-listening-to-music/)
-- [9 Songs about Unrequited Love You Can't Resist Lis...](https://allwomenstalk.com/10-best-broken-heart-songs/)
-- [7 Fast Ways to Get over Your Crush ...](https://allwomenstalk.com/7-fast-ways-to-get-over-your-crush/)
+- [top 90s alternative](https://music.allwomenstalk.com/check-out-the-top-alternative-tunes-of-the-90s/)
+- [how do you lose your v card](https://music.allwomenstalk.com/songs-about-losing-your-virginity/)
+- [cool cover songs](https://music.allwomenstalk.com/a-comprehensive-list-of-the-coolest-cover-songs-ever-created/)
+- [lyrics to gunpowder and lead](https://music.allwomenstalk.com/songs-thatll-tell-your-ex-to-go-love-himself/)
+- [9 Songs about Unrequited Love You Can't Resist Listening to](https://allwomenstalk.com/10-best-broken-heart-songs/)
+- [7 Fast Ways to Get over Your Crush](https://allwomenstalk.com/7-fast-ways-to-get-over-your-crush/)
 
 ## Site Information
 

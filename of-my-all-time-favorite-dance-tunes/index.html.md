@@ -1,12 +1,12 @@
 ---
-title: "7 of My All Time Favorite Dance Tunes ..."
-description: "Groove is in the Heart - Deee-Lite; Don't Stop Til You Get Enough - Michael Jackson; (Uptight) Everything is Alright - Stevie Wonder"
+title: "7 of My All Time Favorite Dance Tunes"
+description: "Anyone who knows me knows that I love music and dancing, which means that, of course, I have a list of favorite dance tunes."
 url: "https://music.allwomenstalk.com/of-my-all-time-favorite-dance-tunes/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 of My All Time Favorite Dance Tunes ...
+# 7 of My All Time Favorite Dance Tunes
 
 Anyone who knows me knows that I love music and dancing, which means that, of course, I have a list of favorite dance tunes. There is just something about dancing that puts me in a great mood. It can turn a gray day sunny, make a boring moment exciting and just brings a smile to my face. When the mood to move strikes me, I put on any one of my favorite dance tunes and have a dance party right in my living room.
 
@@ -42,18 +42,18 @@ So, now that I've shared my favorite dance tunes with you, it's time to shut off
 
 ## Related Posts
 
-- [nanny songs](https://music.allwomenstalk.com/awesome-songs-to-listen-to-while-babysitting/)
-- [most addictive music](https://music.allwomenstalk.com/addictive-pop-songs-to-put-on-your-playlist/)
-- [funny song about death](https://music.allwomenstalk.com/calming-songs-to-help-you-deal-with-death/)
-- [keanu reeves paula abdul movie](https://music.allwomenstalk.com/greatest-music-videos-inspired-by-movies-that-you-will-love/)
-- [2000 top ten songs](https://music.allwomenstalk.com/top-songs-in-that-we-all-loved-listening-to/)
-- [zooey deschanel vocal range](https://music.allwomenstalk.com/stunning-performances-by-she-him-that-will-have-you-astonished/)
-- [cyberpunk gothic](https://music.allwomenstalk.com/cybergoth-bands-to-add-to-your-playlist/)
-- [good songs for a halloween playlist](https://music.allwomenstalk.com/songs-that-need-to-be-on-your-halloween-playlist/)
 - [inspirational song for students](https://music.allwomenstalk.com/amazing-music-videos-that-are-such-an-inspiration-for-all-of-us/)
+- [good songs for a halloween playlist](https://music.allwomenstalk.com/songs-that-need-to-be-on-your-halloween-playlist/)
+- [keanu reeves paula abdul movie](https://music.allwomenstalk.com/greatest-music-videos-inspired-by-movies-that-you-will-love/)
+- [nanny songs](https://music.allwomenstalk.com/awesome-songs-to-listen-to-while-babysitting/)
+- [2000 top ten songs](https://music.allwomenstalk.com/top-songs-in-that-we-all-loved-listening-to/)
 - [falling over me demi lovato](https://music.allwomenstalk.com/extremely-catchy-tunes-by-demi-lovato/)
-- [My 7 Favourite Cartoons ...](https://movies.allwomenstalk.com/my-favourite-cartoons/)
-- [7 of My Favorite Celebrities ...](https://celebs.allwomenstalk.com/7-of-my-favorite-celebrities/)
+- [cyberpunk gothic](https://music.allwomenstalk.com/cybergoth-bands-to-add-to-your-playlist/)
+- [funny song about death](https://music.allwomenstalk.com/calming-songs-to-help-you-deal-with-death/)
+- [zooey deschanel vocal range](https://music.allwomenstalk.com/stunning-performances-by-she-him-that-will-have-you-astonished/)
+- [most addictive music](https://music.allwomenstalk.com/addictive-pop-songs-to-put-on-your-playlist/)
+- [My 7 Favourite Cartoons](https://movies.allwomenstalk.com/my-favourite-cartoons/)
+- [7 of My Favorite Celebrities](https://celebs.allwomenstalk.com/7-of-my-favorite-celebrities/)
 
 ## Site Information
 

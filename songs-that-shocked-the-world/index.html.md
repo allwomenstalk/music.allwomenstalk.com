@@ -1,12 +1,12 @@
 ---
-title: "7 Songs That Shocked the World ..."
-description: "Relax by Frankie Goes to Hollywood; Blurred Lines by Robin Thicke; Smack My Bitch up by the Prodigy"
+title: "7 Songs That Shocked the World"
+description: "When you browse the stands in record stores these days, it’s not uncommon to see rows of CDs with Parental Advisory/Explicit labels stuck on them."
 url: "https://music.allwomenstalk.com/songs-that-shocked-the-world/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-22"
 ---
 
-# 7 Songs That Shocked the World ...
+# 7 Songs That Shocked the World
 
 When you browse the stands in record stores these days, it’s not uncommon to see rows of CDs with Parental Advisory/Explicit labels stuck on them. I guess we’ve become inured to – let’s call them – less than savory, lyrics that there’s little that has shock value. Although it still happens contemporaneously on occasion, there are older songs that at the time of their release were considered more than controversial, often leading them to be banned. Songs like these:
 
@@ -42,18 +42,18 @@ What controversial songs have left an impression on you down the years?
 
 ## Related Posts
 
-- [independent women songs](https://music.allwomenstalk.com/perfect-songs-for-those-who-need-girl-power-feels/)
-- [song of true love](https://music.allwomenstalk.com/songs-that-are-inspired-by-true-life-love-stories/)
-- [songs for the ex](https://music.allwomenstalk.com/songs-about-exes-that-speak-volumes-to-anyone-whos-broken-up/)
-- [bob dylan striped shirt](https://books.allwomenstalk.com/powerful-and-poetic-songs-that-explain-bob-dylans-nobel-prize-for-literature/)
-- [songs about being cheated](https://music.allwomenstalk.com/songs-about-cheating-every-girl-can-appreciate-if-shes-been-cheated-on/)
-- [songs that help depression](https://music.allwomenstalk.com/songs-to-help-you-face-depression-for-girls-with-no-where-to-turn/)
-- [michelle branch 1000 miles](https://music.allwomenstalk.com/the-definitive-soundtrack-of-the-early-00s-for-people-feeling-nostalgic/)
-- [songs for beautiful girl](https://music.allwomenstalk.com/flaunt-your-girl-power-with-these-empowering-songs/)
-- [chores of a song](https://music.allwomenstalk.com/be-inspired-to-do-your-chores-by-these-music-videos/)
 - [jammin songs](https://music.allwomenstalk.com/summer-songs-to-get-you-groovin/)
-- [8 Books That Changed the World ...](https://lifestyle.allwomenstalk.com/books-that-changed-the-world/)
-- [7 Books That Will Make You Cry ...](https://allwomenstalk.com/7-books-that-will-make-you-cry/)
+- [chores of a song](https://music.allwomenstalk.com/be-inspired-to-do-your-chores-by-these-music-videos/)
+- [songs for beautiful girl](https://music.allwomenstalk.com/flaunt-your-girl-power-with-these-empowering-songs/)
+- [michelle branch 1000 miles](https://music.allwomenstalk.com/the-definitive-soundtrack-of-the-early-00s-for-people-feeling-nostalgic/)
+- [songs that help depression](https://music.allwomenstalk.com/songs-to-help-you-face-depression-for-girls-with-no-where-to-turn/)
+- [songs about being cheated](https://music.allwomenstalk.com/songs-about-cheating-every-girl-can-appreciate-if-shes-been-cheated-on/)
+- [bob dylan striped shirt](https://books.allwomenstalk.com/powerful-and-poetic-songs-that-explain-bob-dylans-nobel-prize-for-literature/)
+- [songs for the ex](https://music.allwomenstalk.com/songs-about-exes-that-speak-volumes-to-anyone-whos-broken-up/)
+- [song of true love](https://music.allwomenstalk.com/songs-that-are-inspired-by-true-life-love-stories/)
+- [independent women songs](https://music.allwomenstalk.com/perfect-songs-for-those-who-need-girl-power-feels/)
+- [8 Books That Changed the World](https://lifestyle.allwomenstalk.com/books-that-changed-the-world/)
+- [7 Books That Will Make You Cry](https://allwomenstalk.com/7-books-that-will-make-you-cry/)
 
 ## Site Information
 

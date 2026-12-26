@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Acoustic Performances by Cody SImpson ..."
-description: "\"all Day\"; \"pretty Brown Eyes\"; \"la Da Dee\"; \"wish U Were Here\"; \"surfboard\""
+title: "7 Awesome Acoustic Performances by Cody SImpson"
+description: "Nothing sounds better than sweet acoustic performances by Cody Simpson. That kid's got quite the voice!"
 url: "https://music.allwomenstalk.com/awesome-acoustic-performances-by-cody-simpson/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Awesome Acoustic Performances by Cody SImpson ...
+# 7 Awesome Acoustic Performances by Cody SImpson
 
 Nothing sounds better than sweet acoustic performances by Cody Simpson. That kid's got quite the voice! He released an acoustic EP a few months ago and it's been on repeat ever since. Sure, I love his studio stuff, but nothing beats acoustic versions. Am I right, or? Check out some of my favorite acoustic performances by Cody Simpson - let me know which ones your favorites are.
 
@@ -42,18 +42,18 @@ Well, there you have it. These are just seven out of many awesome acoustic perfo
 
 ## Related Posts
 
-- [switchfoot songs](https://music.allwomenstalk.com/switchfoot-songs-that-are-sure-to-inspire/)
-- [soundtracks from the 90s](https://music.allwomenstalk.com/amazing-movie-soundtracks-from-the-90s/)
-- [matt hires](https://music.allwomenstalk.com/sweet-soulful-songs-by-matt-hires/)
-- [songs about periods](https://funny.allwomenstalk.com/silly-songs-to-listen-to-while-on-your-period/)
-- [from the top radio](https://music.allwomenstalk.com/top-radio-stations-in-new-york-city/)
-- [we could have it all adele](https://music.allwomenstalk.com/songs-from-adele-that-make-you-see-the-power-of-great-lyrics/)
-- [feel good indie rock](https://music.allwomenstalk.com/awesome-indie-bands-you-need-to-add-to-your-playlist/)
-- [us boy bands 90s](https://music.allwomenstalk.com/90s-boy-bands-you-pretend-you-didnt-listen-to/)
-- [rick astley optical illusion](https://music.allwomenstalk.com/one-hit-wonders-we-love/)
 - [boy kiss girl songs](https://music.allwomenstalk.com/songs-about-kissing-that-are-fun-and-flirty/)
-- [8 Cool Song Covers ...](https://allwomenstalk.com/cool-song-covers/)
-- [7 Best Boy Bands to Jam with ...](https://celebs.allwomenstalk.com/best-boy-bands-to-jam-with/)
+- [us boy bands 90s](https://music.allwomenstalk.com/90s-boy-bands-you-pretend-you-didnt-listen-to/)
+- [feel good indie rock](https://music.allwomenstalk.com/awesome-indie-bands-you-need-to-add-to-your-playlist/)
+- [matt hires](https://music.allwomenstalk.com/sweet-soulful-songs-by-matt-hires/)
+- [we could have it all adele](https://music.allwomenstalk.com/songs-from-adele-that-make-you-see-the-power-of-great-lyrics/)
+- [songs about periods](https://funny.allwomenstalk.com/silly-songs-to-listen-to-while-on-your-period/)
+- [rick astley optical illusion](https://music.allwomenstalk.com/one-hit-wonders-we-love/)
+- [switchfoot songs](https://music.allwomenstalk.com/switchfoot-songs-that-are-sure-to-inspire/)
+- [from the top radio](https://music.allwomenstalk.com/top-radio-stations-in-new-york-city/)
+- [soundtracks from the 90s](https://music.allwomenstalk.com/amazing-movie-soundtracks-from-the-90s/)
+- [8 Cool Song Covers](https://allwomenstalk.com/cool-song-covers/)
+- [7 Best Boy Bands to Jam with](https://celebs.allwomenstalk.com/best-boy-bands-to-jam-with/)
 
 ## Site Information
 

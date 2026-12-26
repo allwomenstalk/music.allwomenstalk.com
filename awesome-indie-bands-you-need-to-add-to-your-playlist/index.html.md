@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Indie Bands You Need to Add to Your Playlist ..."
-description: "The Boom Boom; Real Friends; This Good Robot; You Blew It!; Drowners"
+title: "7 Awesome Indie Bands You Need to Add to Your Playlist"
+description: "There are SO many awesome indie bands nowadays that it's pretty hard to keep track of them all."
 url: "https://music.allwomenstalk.com/awesome-indie-bands-you-need-to-add-to-your-playlist/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Awesome Indie Bands You Need to Add to Your Playlist ...
+# 7 Awesome Indie Bands You Need to Add to Your Playlist
 
 There are SO many awesome indie bands nowadays that it's pretty hard to keep track of them all. However, some random clicks on YouTube is usually very helpful when trying to discover new music! I tend to do that on a regular basis. I love being able to listen to new artists! Here's a look at some of my current favorites. These awesome indie bands are sure to make your ears very happy.
 
@@ -42,18 +42,18 @@ Well, there you have it. There are SO many amazing bands out there so I'm sure I
 
 ## Related Posts
 
-- [from the top radio](https://music.allwomenstalk.com/top-radio-stations-in-new-york-city/)
-- [switchfoot songs](https://music.allwomenstalk.com/switchfoot-songs-that-are-sure-to-inspire/)
-- [korean pop groups](https://music.allwomenstalk.com/k-pop-groups-you-should-be-listening-to/)
 - [matt hires](https://music.allwomenstalk.com/sweet-soulful-songs-by-matt-hires/)
-- [limp bizkit bad day](https://music.allwomenstalk.com/refreshing-songs-to-blast-in-the-car-on-a-bad-day/)
-- [soundtracks from the 90s](https://music.allwomenstalk.com/amazing-movie-soundtracks-from-the-90s/)
 - [we could have it all adele](https://music.allwomenstalk.com/songs-from-adele-that-make-you-see-the-power-of-great-lyrics/)
 - [songs about periods](https://funny.allwomenstalk.com/silly-songs-to-listen-to-while-on-your-period/)
 - [rick astley optical illusion](https://music.allwomenstalk.com/one-hit-wonders-we-love/)
+- [switchfoot songs](https://music.allwomenstalk.com/switchfoot-songs-that-are-sure-to-inspire/)
+- [from the top radio](https://music.allwomenstalk.com/top-radio-stations-in-new-york-city/)
+- [soundtracks from the 90s](https://music.allwomenstalk.com/amazing-movie-soundtracks-from-the-90s/)
 - [colbie caillat little things](https://music.allwomenstalk.com/songs-by-colbie-caillat-that-makes-you-feel-beautiful/)
-- [7 Awesome Indie Movies ...](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
-- [7 Pop Albums You Should Own ...](https://allwomenstalk.com/7-pop-albums-you-should-own/)
+- [limp bizkit bad day](https://music.allwomenstalk.com/refreshing-songs-to-blast-in-the-car-on-a-bad-day/)
+- [korean pop groups](https://music.allwomenstalk.com/k-pop-groups-you-should-be-listening-to/)
+- [7 Awesome Indie Movies](https://movies.allwomenstalk.com/7-awesome-indie-movies/)
+- [7 Pop Albums You Should Own](https://allwomenstalk.com/7-pop-albums-you-should-own/)
 
 ## Site Information
 

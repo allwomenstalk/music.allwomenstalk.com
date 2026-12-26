@@ -1,12 +1,12 @@
 ---
-title: "Sad Songs That Will Totally Break Your Heart ..."
-description: "Last Kiss by Taylor Swift; Don’t Think Twice It’s Alright by Bob Dylan; Camouflage by Selena Gomez; Landslide by Fleetwood Mac"
+title: "Sad Songs That Will Totally Break Your Heart"
+description: "There’s just something about a sad song that can simultaneously make you cry but make you feel better. I’m sure there’s some scientific explanation for it."
 url: "https://music.allwomenstalk.com/sad-songs-that-will-break-your-heart/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2022-03-08"
 ---
 
-# Sad Songs That Will Totally Break Your Heart ...
+# Sad Songs That Will Totally Break Your Heart
 
 There’s just something about a sad song that can simultaneously make you cry but make you feel better. I’m sure there’s some scientific explanation for it. If you’re looking for music that will break your heart and put it back together, these are the songs you should be listening to. They won’t always make you feel better, but eventually, once you’ve put your own heart back together, they may just provide some healing! Don’t get me wrong, I know it’s a journey, but once you’ve crossed this bridge, you won’t believe these songs ever made you cry in the first place!
 
@@ -42,18 +42,18 @@ What is your favorite song when you’re feeling down? Do any of these make the 
 
 ## Related Posts
 
-- [awesome pop songs](https://music.allwomenstalk.com/the-best-list-of-pop-music-songs-for-your-next-playlist/)
 - [skin rihanna lyrics](https://music.allwomenstalk.com/seductive-songs-to-listen-to-during-sex/)
 - [sad songs to listen to when you miss someone](https://music.allwomenstalk.com/songs-to-listen-to-when-youre-missing-someone/)
-- [love songs about november](https://music.allwomenstalk.com/songs-to-snuggle-up-and-listen-to-this-november/)
-- [thanksgiving song mary chapin carpenter sheet musi...](https://music.allwomenstalk.com/its-not-time-for-xmas-music-yet-thanksgiving-songs-to-listen-to/)
 - [saddest broadway songs](https://music.allwomenstalk.com/the-most-tearjerking-songs-from-broadway-musicals/)
-- [daddy dance with me krystal keith lyrics](https://wedding.allwomenstalk.com/you-need-to-hear-the-sweetest-dance-songs-for-fathers-and-daughters/)
 - [popular songs about angels](https://music.allwomenstalk.com/the-songs-victoria-secret-angels-work-out-to/)
-- [rae srummed](https://music.allwomenstalk.com/hottest-songs-you-should-be-listening-to-right-now/)
 - [the memories bring back you](https://music.allwomenstalk.com/songs-that-will-bring-back-memories/)
-- [Heartaches ...](https://allwomenstalk.com/heartaches/)
-- [9 Songs about Unrequited Love You Can't Resist Lis...](https://allwomenstalk.com/10-best-broken-heart-songs/)
+- [thanksgiving song mary chapin carpenter sheet music](https://music.allwomenstalk.com/its-not-time-for-xmas-music-yet-thanksgiving-songs-to-listen-to/)
+- [rae srummed](https://music.allwomenstalk.com/hottest-songs-you-should-be-listening-to-right-now/)
+- [awesome pop songs](https://music.allwomenstalk.com/the-best-list-of-pop-music-songs-for-your-next-playlist/)
+- [daddy dance with me krystal keith lyrics](https://wedding.allwomenstalk.com/you-need-to-hear-the-sweetest-dance-songs-for-fathers-and-daughters/)
+- [love songs about november](https://music.allwomenstalk.com/songs-to-snuggle-up-and-listen-to-this-november/)
+- [Heartaches](https://allwomenstalk.com/heartaches/)
+- [9 Songs about Unrequited Love You Can't Resist Listening to](https://allwomenstalk.com/10-best-broken-heart-songs/)
 
 ## Site Information
 

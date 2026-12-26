@@ -1,12 +1,12 @@
 ---
-title: "8 Rocking Female Fronted Bands ..."
-description: "Yeah Yeah Yeahs; Blondie; Garbage; Gossip; No Doubt"
+title: "8 Rocking Female Fronted Bands"
+description: "Female fronted bands seem to be pretty outnumbered in the music world."
 url: "https://music.allwomenstalk.com/rocking-female-fronted-bands/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2024-03-28"
 ---
 
-# 8 Rocking Female Fronted Bands ...
+# 8 Rocking Female Fronted Bands
 
 Female fronted bands seem to be pretty outnumbered in the music world. The alternative-rock genre seems to be more or less completely dominated by male bands and male lead singers. While they may seem in short supply, there are plenty of bands out there that are fronted by rocking females. If you like your music with a dose of girl power (and not of the Spice Girls variety), then take a look at these rocking female fronted bands.
 
@@ -62,18 +62,18 @@ These are just a few rocking female fronted bands from throughout the ages. Are 
 
 ## Related Posts
 
-- [inspirational fictional characters](https://inspiration.allwomenstalk.com/amazing-fictional-women-who-are-inspirational-in-my-life/)
 - [carrie bradshaw 80s outfit](https://fashion.allwomenstalk.com/fashionable-female-characters-on-tv-today/)
-- [black female singers of the 60s](https://music.allwomenstalk.com/lovely-female-blues-singers-you-should-know/)
-- [black woman inspirational](https://inspiration.allwomenstalk.com/inspirational-black-women-who-changed-history/)
-- [women fashion icons](https://fashion.allwomenstalk.com/fabulous-female-style-icons-that-the-world-loves/)
-- [wear it to flaunt it.](https://fashion.allwomenstalk.com/women-who-wear-what-they-want-and-flaunt-it/)
 - [girl role models](https://parenting.allwomenstalk.com/female-role-models-for-your-daughter/)
-- [misty copeland feet](https://celebs.allwomenstalk.com/famous-ballerinas-you-should-know/)
-- [janet esteves mickey mouse](https://lifestyle.allwomenstalk.com/women-with-huge-collections/)
 - [oscar mbo child](https://celebs.allwomenstalk.com/female-watch-brand-ambassadors/)
-- [8 Notorious Women ...](https://celebs.allwomenstalk.com/8-notorious-women/)
-- [8 Amazing Bangles ...](https://jewelry.allwomenstalk.com/8-amazing-bangles/)
+- [misty copeland feet](https://celebs.allwomenstalk.com/famous-ballerinas-you-should-know/)
+- [black woman inspirational](https://inspiration.allwomenstalk.com/inspirational-black-women-who-changed-history/)
+- [janet esteves mickey mouse](https://lifestyle.allwomenstalk.com/women-with-huge-collections/)
+- [inspirational fictional characters](https://inspiration.allwomenstalk.com/amazing-fictional-women-who-are-inspirational-in-my-life/)
+- [wear it to flaunt it.](https://fashion.allwomenstalk.com/women-who-wear-what-they-want-and-flaunt-it/)
+- [black female singers of the 60s](https://music.allwomenstalk.com/lovely-female-blues-singers-you-should-know/)
+- [women fashion icons](https://fashion.allwomenstalk.com/fabulous-female-style-icons-that-the-world-loves/)
+- [8 Notorious Women](https://celebs.allwomenstalk.com/8-notorious-women/)
+- [8 Amazing Bangles](https://jewelry.allwomenstalk.com/8-amazing-bangles/)
 
 ## Site Information
 

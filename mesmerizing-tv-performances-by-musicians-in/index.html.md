@@ -1,12 +1,12 @@
 ---
-title: "7 Mesmerizing TV Performances by Musicians in 2013 ..."
-description: "Katy Perry – 2013 Video Music Awards; Lady Gaga – 2013 Video Music Awards; Bob Marley Tribute – 2013 Grammy Awards; “Once” Cast – 2013 Tony Awards"
+title: "7 Mesmerizing TV Performances by Musicians in 2013"
+description: "2013 has been shaping up to become the year with the best TV performances by musicians."
 url: "https://music.allwomenstalk.com/mesmerizing-tv-performances-by-musicians-in/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Mesmerizing TV Performances by Musicians in 2013 ...
+# 7 Mesmerizing TV Performances by Musicians in 2013
 
 2013 has been shaping up to become the year with the best TV performances by musicians. With different award shows boasting appearances by some of the biggest names in the music industry, it's been incredibly difficult trying to keep my eyes away from my TV screen. The amount of mesmerizing acts that graced the stage this year are too large for one simple list. However, I will be forever grateful to the internet for allowing audiences everywhere to experience some of these top TV performances by musicians on instant replay.
 
@@ -42,18 +42,18 @@ As a fan of the French novel, play and movie of the same name by Victor Hugo, th
 
 ## Related Posts
 
-- [alternative dance artists](https://music.allwomenstalk.com/talented-alternative-artists-worth-checking-out/)
 - [funny parodies of popular songs](https://music.allwomenstalk.com/best-youtube-channels-with-parodies-of-popular-songs/)
-- [good songs for a halloween playlist](https://music.allwomenstalk.com/songs-that-need-to-be-on-your-halloween-playlist/)
-- [dancetunes](https://music.allwomenstalk.com/of-my-all-time-favorite-dance-tunes/)
+- [alternative dance artists](https://music.allwomenstalk.com/talented-alternative-artists-worth-checking-out/)
 - [songs for prank texting](https://music.allwomenstalk.com/famous-songs-that-send-a-bad-message/)
-- [keanu reeves paula abdul movie](https://music.allwomenstalk.com/greatest-music-videos-inspired-by-movies-that-you-will-love/)
 - [holding on song](https://music.allwomenstalk.com/songs-about-holding-on-when-life-gets-rough/)
 - [somgs about eating](https://music.allwomenstalk.com/songs-with-food-in-the-title/)
+- [dancetunes](https://music.allwomenstalk.com/of-my-all-time-favorite-dance-tunes/)
 - [inspirational song for students](https://music.allwomenstalk.com/amazing-music-videos-that-are-such-an-inspiration-for-all-of-us/)
+- [good songs for a halloween playlist](https://music.allwomenstalk.com/songs-that-need-to-be-on-your-halloween-playlist/)
+- [keanu reeves paula abdul movie](https://music.allwomenstalk.com/greatest-music-videos-inspired-by-movies-that-you-will-love/)
 - [nanny songs](https://music.allwomenstalk.com/awesome-songs-to-listen-to-while-babysitting/)
-- [7 Inspiring Celebrities of 2011 ...](https://celebs.allwomenstalk.com/inspiring-celebrities-of/)
-- [10 Broadway Shows of 2011 You Have to See ...](https://lifestyle.allwomenstalk.com/broadway-shows-of-you-have-to-see/)
+- [7 Inspiring Celebrities of 2011](https://celebs.allwomenstalk.com/inspiring-celebrities-of/)
+- [10 Broadway Shows of 2011 You Have to See](https://lifestyle.allwomenstalk.com/broadway-shows-of-you-have-to-see/)
 
 ## Site Information
 

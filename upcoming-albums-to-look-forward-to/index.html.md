@@ -1,12 +1,12 @@
 ---
-title: "7 Upcoming Albums to Look Forward to ..."
-description: "Kimbra - the Golden Echo; The Kooks - Listen; Maroon 5 - V; OK Go - Hungry Ghosts; Lady Gaga & Tony Bennett - Cheek to Cheek"
+title: "7 Upcoming Albums to Look Forward to"
+description: "Who else is totally excited for these awesome upcoming albums?"
 url: "https://music.allwomenstalk.com/upcoming-albums-to-look-forward-to/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Upcoming Albums to Look Forward to ...
+# 7 Upcoming Albums to Look Forward to
 
 Who else is totally excited for these awesome upcoming albums? The first half of 2014 brought us some amazing new tunes from the likes of Lana Del Rey and Sia, and the second half of this year certainly doesn’t seem to be slowing down either. I can’t wait to get my hands on these records! Start saving, because these awesome upcoming albums need a place in your collection!
 
@@ -56,18 +56,18 @@ New CDs are so exciting, as they allow us to hear how our favourite artists have
 
 ## Related Posts
 
-- [Music & Productivity: do They Go Hand in Hand? ...](https://music.allwomenstalk.com/music-productivity-do-they-go-hand-in-hand/)
-- [7 Captivating Orchestral Pieces Perfect for Girls ...](https://music.allwomenstalk.com/orchestral-pieces-for-classical-music-novices/)
-- [7 Songs to Put on Your 2014 Workout Playlist ...](https://music.allwomenstalk.com/songs-to-put-on-your-workout-playlist/)
+- [7 Captivating Orchestral Pieces Perfect for Girls Ready for Classical Music](https://music.allwomenstalk.com/orchestral-pieces-for-classical-music-novices/)
+- [7 Songs to Put on Your 2014 Workout Playlist](https://music.allwomenstalk.com/songs-to-put-on-your-workout-playlist/)
+- [Taylor Swift Shakes It off](https://celebs.allwomenstalk.com/taylor-swift-shakes-it-off/)
 - [subjects in music](https://music.allwomenstalk.com/surprising-subjects-for-a-musical/)
-- [Here's the Ultimate Playlist for Ladies in Love .....](https://love.allwomenstalk.com/adorable-songs-for-ladies-in-love-to-hear/)
-- [Tell It like It is with One of These Catchy Tunes ...](https://music.allwomenstalk.com/hilariously-awesome-songs-that-tell-it-like-it-is/)
-- [paris riche le smoky spark](https://music.allwomenstalk.com/lesser-known-amazing-singers-you-must-check-out/)
 - [loreal le stylo smoky blinged brilliant](https://music.allwomenstalk.com/albums-coming-out-this-fall-worth-checking-out/)
-- [Sing a Little Song for Enormous Benefits ...](https://music.allwomenstalk.com/amazing-benefits-of-singing-that-will-impress-you/)
-- [Taylor Swift Shakes It off ...](https://celebs.allwomenstalk.com/taylor-swift-shakes-it-off/)
-- [7 Super-Interesting New Book Releases ...](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
-- [7 R&B Albums You Should Own ...](https://allwomenstalk.com/7-rb-albums-you-should-own/)
+- [Music & Productivity: do They Go Hand in Hand?](https://music.allwomenstalk.com/music-productivity-do-they-go-hand-in-hand/)
+- [Tell It like It is with One of These Catchy Tunes](https://music.allwomenstalk.com/hilariously-awesome-songs-that-tell-it-like-it-is/)
+- [paris riche le smoky spark](https://music.allwomenstalk.com/lesser-known-amazing-singers-you-must-check-out/)
+- [Here's the Ultimate Playlist for Ladies in Love](https://love.allwomenstalk.com/adorable-songs-for-ladies-in-love-to-hear/)
+- [Sing a Little Song for Enormous Benefits](https://music.allwomenstalk.com/amazing-benefits-of-singing-that-will-impress-you/)
+- [7 Super-Interesting New Book Releases](https://lifestyle.allwomenstalk.com/super-interesting-new-book-releases/)
+- [7 R&B Albums You Should Own](https://allwomenstalk.com/7-rb-albums-you-should-own/)
 
 ## Site Information
 

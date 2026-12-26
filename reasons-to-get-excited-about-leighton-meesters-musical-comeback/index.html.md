@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Get Excited about Leighton Meester's Musical Comeback ..."
-description: "Hearing Her Voice Again; Full Length Album; New Versions of Old Favorites; Possible Tour; Music Videos"
+title: "7 Reasons to Get Excited about Leighton Meester's Musical Comeback"
+description: "There are so many fantastic reasons to be excited for Leighton Meester's musical comeback."
 url: "https://music.allwomenstalk.com/reasons-to-get-excited-about-leighton-meesters-musical-comeback/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons to Get Excited about Leighton Meester's Musical Comeback ...
+# 7 Reasons to Get Excited about Leighton Meester's Musical Comeback
 
 There are so many fantastic reasons to be excited for Leighton Meester's musical comeback. I don't know about you, but I've been counting down the days till her album release ever since she announced it. I can't wait to hear all her new material as I'm a big fan! Check out some of the cool reasons to be excited for Leighton Meester's musical comeback.
 
@@ -42,18 +42,18 @@ Well, there you have it. These are just seven out of many awesome reasons why yo
 
 ## Related Posts
 
-- [minions parachute](https://movies.allwomenstalk.com/reasons-why-the-minions-are-better-than-the-penguins/)
+- [why do people hate miley cyrus](https://celebs.allwomenstalk.com/reasons-to-love-miley-cyrus/)
+- [lauren conrad weight and height](https://celebs.allwomenstalk.com/inspiring-reasons-to-look-up-to-lauren-conrad/)
+- [maze runner type movies](https://movies.allwomenstalk.com/things-to-love-about-the-movie-the-maze-runner/)
 - [sisters are the best](https://inspiration.allwomenstalk.com/reasons-sisters-are-the-best/)
+- [what is cosplay](https://lifestyle.allwomenstalk.com/fun-reasons-to-cosplay/)
 - [ryot wilson](https://celebs.allwomenstalk.com/awesome-reasons-to-love-rebel-wilson/)
 - [taylor swift mae whitman](https://celebs.allwomenstalk.com/reasons-to-love-mae-whitman/)
-- [lauren conrad weight and height](https://celebs.allwomenstalk.com/inspiring-reasons-to-look-up-to-lauren-conrad/)
-- [why do people hate miley cyrus](https://celebs.allwomenstalk.com/reasons-to-love-miley-cyrus/)
-- [maze runner type movies](https://movies.allwomenstalk.com/things-to-love-about-the-movie-the-maze-runner/)
+- [minions parachute](https://movies.allwomenstalk.com/reasons-why-the-minions-are-better-than-the-penguins/)
 - [spirt animal quiz](https://celebs.allwomenstalk.com/reasons-why-anna-kendrick-is-everyones-spirit-animal/)
 - [why are cupcakes so popular](https://food.allwomenstalk.com/reasons-we-love-cupcakes-so-much/)
-- [what is cosplay](https://lifestyle.allwomenstalk.com/fun-reasons-to-cosplay/)
-- [Forbes Top Richest Women in Entertainment ...](https://allwomenstalk.com/forbes-top-20-richest-women-in-entertainment/)
-- [Mom Stakes Her Claim in the Fashion Industry ...](https://allwomenstalk.com/mom-stakes-her-claim-in-the-fashion-industry/)
+- [Forbes Top Richest Women in Entertainment](https://allwomenstalk.com/forbes-top-20-richest-women-in-entertainment/)
+- [Mom Stakes Her Claim in the Fashion Industry](https://allwomenstalk.com/mom-stakes-her-claim-in-the-fashion-industry/)
 
 ## Site Information
 

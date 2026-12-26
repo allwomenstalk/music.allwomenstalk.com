@@ -1,12 +1,12 @@
 ---
-title: "7 Electronica Bands You Need on Your IPod ..."
-description: "The Faint; Crystal Castles; Passion Pit; Purity Ring; Grimes"
+title: "7 Electronica Bands You Need on Your IPod"
+description: "My current obsession is electronica bands. I love all types of electronica whether it is synthpop, trip hop, dance-punk, and everything in between."
 url: "https://music.allwomenstalk.com/electronica-bands-you-need-on-your-ipod/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Electronica Bands You Need on Your IPod ...
+# 7 Electronica Bands You Need on Your IPod
 
 My current obsession is electronica bands. I love all types of electronica whether it is synthpop, trip hop, dance-punk, and everything in between. There are thousands of great electronica bands out there, but these 7 are my current favorites. If you don’t already have these electronica bands on your iPod, it is time to get to downloading!
 
@@ -42,18 +42,18 @@ I love the unique sound created by each of these electronica bands. I love the w
 
 ## Related Posts
 
-- [top james bond theme songs](https://music.allwomenstalk.com/best-james-bond-theme-songs/)
 - [1984 in music](https://music.allwomenstalk.com/top-hits-from-you-may-have-forgotten-about/)
-- [retro soundtrack](https://music.allwomenstalk.com/songs-with-a-retro-feel-to-take-you-back-in-time/)
 - [which artists have the best concerts](https://music.allwomenstalk.com/artists-who-put-on-amazing-concerts/)
 - [leave me in awe](https://music.allwomenstalk.com/acoustic-performances-by-little-mix-thatll-leave-you-in-awe/)
-- [disney villains singing](https://music.allwomenstalk.com/songs-sung-by-disney-villains-we-cant-help-but-love/)
 - [1994 songs hits](https://music.allwomenstalk.com/top-hits-from-we-are-still-listening-to-today/)
+- [top james bond theme songs](https://music.allwomenstalk.com/best-james-bond-theme-songs/)
+- [retro soundtrack](https://music.allwomenstalk.com/songs-with-a-retro-feel-to-take-you-back-in-time/)
+- [disney villains singing](https://music.allwomenstalk.com/songs-sung-by-disney-villains-we-cant-help-but-love/)
+- [listen to classical music while sleeping](https://music.allwomenstalk.com/reasons-you-should-listen-to-classical-music/)
 - [qp6jdlqf23g -site:youtube.com](https://music.allwomenstalk.com/most-inspirational-rock-songs-ever/)
 - [unpopular artist](https://music.allwomenstalk.com/lesser-known-singers-you-need-to-check-out/)
-- [listen to classical music while sleeping](https://music.allwomenstalk.com/reasons-you-should-listen-to-classical-music/)
-- [7 Fun IPod Docks ...](https://lifestyle.allwomenstalk.com/fun-ipod-docks/)
-- [7 Vintage Must-Haves ...](https://fashion.allwomenstalk.com/vintage-must-haves/)
+- [7 Fun IPod Docks](https://lifestyle.allwomenstalk.com/fun-ipod-docks/)
+- [7 Vintage Must-Haves](https://fashion.allwomenstalk.com/vintage-must-haves/)
 
 ## Site Information
 

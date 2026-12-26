@@ -1,12 +1,12 @@
 ---
-title: "All in the Family: Successful Bands with Siblings as Members ..."
-description: "The Moffats and Hanson; The Carpenters; The Corrs; The Bee Gees; Sister Sledge"
+title: "All in the Family: Successful Bands with Siblings as Members"
+description: "Several successful musical bands with siblings as their members have filled the airwaves with really great songs across different musical genres."
 url: "https://music.allwomenstalk.com/successful-bands-with-siblings/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# All in the Family: Successful Bands with Siblings as Members ...
+# All in the Family: Successful Bands with Siblings as Members
 
 Several successful musical bands with siblings as their members have filled the airwaves with really great songs across different musical genres. It seems like being gifted with the voice and musicality is a prerequisite to be a member of their family because they sure did make music a big part of their lives as blood brothers and sisters. I listen to different types of music and I realize that many of those that I listen to come from bands with siblings as top members. Here is my list of those bands that I've listened to throughout the two decades of my life:
 
@@ -56,18 +56,18 @@ Which other bands composed of siblings or relatives do you like?
 
 ## Related Posts
 
-- [funny parking quotes](https://funny.allwomenstalk.com/epic-parking-fails/)
-- [impressionist paintings of people](https://lifestyle.allwomenstalk.com/impressionist-paintings-that-leave-an-erm-well-impression/)
 - [it looks realistic](https://lifestyle.allwomenstalk.com/works-of-art-that-look-real/)
-- [8 common experiences of ghosters](https://lifestyle.allwomenstalk.com/most-common-paranormal-experiences/)
-- [no no no gif](https://funny.allwomenstalk.com/baby-videos-that-will-have-you-in-stitches/)
-- [the faraway tree movie release date](https://movies.allwomenstalk.com/the-magic-faraway-tree-coming-to-a-land-near-you-soon/)
+- [funny parking quotes](https://funny.allwomenstalk.com/epic-parking-fails/)
 - [mythical creature paintings](https://inspiration.allwomenstalk.com/impressive-paintings-featuring-mythological-creatures/)
-- [inside out teaser trailer](https://movies.allwomenstalk.com/finally-teaser-trailer-for-disney-pixars-inside-out/)
+- [no no no gif](https://funny.allwomenstalk.com/baby-videos-that-will-have-you-in-stitches/)
 - [unusual saint names](https://lifestyle.allwomenstalk.com/unusual-patron-saints-you-might-not-have-heard-of/)
+- [inside out teaser trailer](https://movies.allwomenstalk.com/finally-teaser-trailer-for-disney-pixars-inside-out/)
 - [movie scenes lego](https://movies.allwomenstalk.com/daily-wow-teenager-recreates-iconic-movie-scenes-in-lego/)
-- [The Summer of Musical Reunions ...](https://allwomenstalk.com/the-summer-of-musical-reunions/)
-- [9 Amazing Celebrity Families ...](https://allwomenstalk.com/9-amazing-celebrity-families/)
+- [impressionist paintings of people](https://lifestyle.allwomenstalk.com/impressionist-paintings-that-leave-an-erm-well-impression/)
+- [8 common experiences of ghosters](https://lifestyle.allwomenstalk.com/most-common-paranormal-experiences/)
+- [the faraway tree movie release date](https://movies.allwomenstalk.com/the-magic-faraway-tree-coming-to-a-land-near-you-soon/)
+- [The Summer of Musical Reunions](https://allwomenstalk.com/the-summer-of-musical-reunions/)
+- [9 Amazing Celebrity Families](https://allwomenstalk.com/9-amazing-celebrity-families/)
 
 ## Site Information
 

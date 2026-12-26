@@ -1,12 +1,12 @@
 ---
-title: "Shock Rockers Who Sparked Controversy Arriving on the Music Scene ..."
-description: "Screamin’ Jay Hawkins; Alice Cooper; Marilyn Manson; Rob Zombie; Ozzy Osbourne"
+title: "Shock Rockers Who Sparked Controversy Arriving on the Music Scene"
+description: "Today, it seems most shocking performances come from pop stars, but there was a time when shock rockers stirred up controversy."
 url: "https://music.allwomenstalk.com/shock-rockers-who-spark-controversy/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-09-29"
 ---
 
-# Shock Rockers Who Sparked Controversy Arriving on the Music Scene ...
+# Shock Rockers Who Sparked Controversy Arriving on the Music Scene
 
 Today, it seems most shocking performances come from pop stars, but there was a time when shock rockers stirred up controversy. Shock rockers do the unexpected live on stage while performing any type of rock music. Here are 7 of the most influential shock rockers who spark controversy wherever they go!
 
@@ -56,18 +56,18 @@ Each of these shock rockers did something out of the ordinary at the time that g
 
 ## Related Posts
 
+- [hard core workout](https://music.allwomenstalk.com/hardcore-rock-songs-to-workout-to/)
+- [unique wedding song](https://music.allwomenstalk.com/romantic-wedding-songs-that-will-give-you-goosebumps/)
 - [new blues station on pandora](https://apps.allwomenstalk.com/amazing-pandora-stations-you-probably-dont-know-about/)
 - [new albums 2014](https://music.allwomenstalk.com/most-anticipated-albums-of-2014/)
-- [00s albums](https://music.allwomenstalk.com/of-the-most-influential-pop-albums-released-in-the-00s/)
 - [chick flick films](https://music.allwomenstalk.com/chick-flick-movie-soundtracks-you-need-on-your-ipod/)
-- [are lana del rey concerts good](https://music.allwomenstalk.com/amazing-concerts-you-need-to-see-in-your-lifetime/)
-- [greatest blues guitarists of all time](https://music.allwomenstalk.com/blues-guitarists-you-must-hear/)
+- [00s albums](https://music.allwomenstalk.com/of-the-most-influential-pop-albums-released-in-the-00s/)
 - [songs by bowling for soup](https://funny.allwomenstalk.com/bowling-for-soup-songs-that-guarantee-a-laugh/)
 - [is billy gibbons still alive](https://music.allwomenstalk.com/musical-artists-and-bands-who-changed-music-forever/)
-- [unique wedding song](https://music.allwomenstalk.com/romantic-wedding-songs-that-will-give-you-goosebumps/)
-- [hard core workout](https://music.allwomenstalk.com/hardcore-rock-songs-to-workout-to/)
-- [Backstage Buzz at the SAG Awards ...](https://bilbr.com/backstage-buzz-at-the-sag-awards/)
-- [Fall out Boy Got Streamed Live ...](https://allwomenstalk.com/fall-out-boy-got-streamed-live/)
+- [are lana del rey concerts good](https://music.allwomenstalk.com/amazing-concerts-you-need-to-see-in-your-lifetime/)
+- [greatest blues guitarists of all time](https://music.allwomenstalk.com/blues-guitarists-you-must-hear/)
+- [Backstage Buzz at the SAG Awards](https://bilbr.com/backstage-buzz-at-the-sag-awards/)
+- [Fall out Boy Got Streamed Live](https://allwomenstalk.com/fall-out-boy-got-streamed-live/)
 
 ## Site Information
 

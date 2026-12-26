@@ -1,12 +1,12 @@
 ---
-title: "10 of the Most Controversial Music Videos of All Time ..."
-description: "Relax – Frankie Goes to Hollywood; Killing in the Name – Rage against the Machine; Anarchy in the UK – Sex Pistols; Dear God – XTC; Like a Prayer – Madonna"
+title: "10 of the Most Controversial Music Videos of All Time"
+description: "Miley’s Wrecking Ball must be the most famous music video of most recent times to raise a furore."
 url: "https://music.allwomenstalk.com/of-the-most-controversial-music-videos-of-all-time/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2022-08-03"
 ---
 
-# 10 of the Most Controversial Music Videos of All Time ...
+# 10 of the Most Controversial Music Videos of All Time
 
 Miley’s Wrecking Ball must be the most famous music video of most recent times to raise a furore. Robin Thicke caused a stir with his song, but video, nah, not so much. But in the annals of music history there have been some videos that really stand out for the controversy they caused at the time of their release. Remember any of these?
 
@@ -64,18 +64,18 @@ These sure brought back some memories for me. Which controversial videos have st
 
 ## Related Posts
 
+- [angry playlist names](https://music.allwomenstalk.com/upset-angry-elated-a-spotify-playlist-fit-for-every-mood/)
 - [songs with word love](https://music.allwomenstalk.com/whats-the-definition-of-love-these-songs-explain-it-perfectly/)
 - [over and over song](https://music.allwomenstalk.com/let-the-music-heal-your-soul-songs-to-help-you-get-over-your-crush/)
-- [hottest singers right now](https://music.allwomenstalk.com/the-hottest-new-singers-you-need-to-hear-before-they-hit-it-big/)
-- [angry playlist names](https://music.allwomenstalk.com/upset-angry-elated-a-spotify-playlist-fit-for-every-mood/)
-- [best summer beach songs](https://music.allwomenstalk.com/the-best-songs-about-summer-to-blast-at-the-beach/)
-- [list of uk festivals](https://music.allwomenstalk.com/the-ultimate-list-of-music-festivals/)
-- [songs about not backing down](https://music.allwomenstalk.com/songs-to-listen-to-when-you-need-some-serious-motivation/)
 - [curvy hairy teen](https://music.allwomenstalk.com/this-ones-for-all-curvy-ladies-songs-about-curvy-being-sexy/)
+- [best summer beach songs](https://music.allwomenstalk.com/the-best-songs-about-summer-to-blast-at-the-beach/)
+- [songs about not backing down](https://music.allwomenstalk.com/songs-to-listen-to-when-you-need-some-serious-motivation/)
+- [hottest singers right now](https://music.allwomenstalk.com/the-hottest-new-singers-you-need-to-hear-before-they-hit-it-big/)
 - [songs to post your boyfriend on instagram](https://music.allwomenstalk.com/dont-have-a-song-with-your-bf-yet-listen-to-these/)
+- [list of uk festivals](https://music.allwomenstalk.com/the-ultimate-list-of-music-festivals/)
 - [اغنيه بطمن عليك](https://music.allwomenstalk.com/songs-thatll-remind-you-itll-all-be-okay/)
-- [Top 10 Biggest Box Office Hits of All Time ...](https://movies.allwomenstalk.com/top-biggest-box-office-hits-of-all-time/)
-- [8 Surprising Music Video Stars ...](https://celebs.allwomenstalk.com/surprising-music-video-stars/)
+- [Top 10 Biggest Box Office Hits of All Time](https://movies.allwomenstalk.com/top-biggest-box-office-hits-of-all-time/)
+- [8 Surprising Music Video Stars](https://celebs.allwomenstalk.com/surprising-music-video-stars/)
 
 ## Site Information
 

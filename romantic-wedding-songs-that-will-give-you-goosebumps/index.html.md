@@ -1,12 +1,12 @@
 ---
-title: "13 Romantic Wedding Songs That Will Give You Goosebumps ..."
-description: "Here and Now - Luther Vandross; From This Moment - Shania Twain; I Swear - John Michael Montgomery; Just Say You'll Love Me -Chicago; At Last - Etta James"
+title: "13 Romantic Wedding Songs That Will Give You Goosebumps"
+description: "When you think of romantic wedding songs, which ones come to mind?"
 url: "https://music.allwomenstalk.com/romantic-wedding-songs-that-will-give-you-goosebumps/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2020-12-15"
 ---
 
-# 13 Romantic Wedding Songs That Will Give You Goosebumps ...
+# 13 Romantic Wedding Songs That Will Give You Goosebumps
 
 When you think of romantic wedding songs, which ones come to mind? When we were planning our wedding reception, my husband and I had a really hard time picking a song for our first dance. Since I'm a huge sucker for love songs and he isn't, he had me make a list of my favorite romantic wedding songs. If you're in the same boat and are looking for a first-dance or processional song, here's part of my list. If you want to read the lyrics or hear the songs, I got them all from azlyrics.com.
 
@@ -66,18 +66,18 @@ If you consider what marriage is about - a lifetime commitment to the one you lo
 
 ## Related Posts
 
-- [new albums 2014](https://music.allwomenstalk.com/most-anticipated-albums-of-2014/)
-- [00s albums](https://music.allwomenstalk.com/of-the-most-influential-pop-albums-released-in-the-00s/)
 - [new blues station on pandora](https://apps.allwomenstalk.com/amazing-pandora-stations-you-probably-dont-know-about/)
+- [new albums 2014](https://music.allwomenstalk.com/most-anticipated-albums-of-2014/)
+- [chick flick films](https://music.allwomenstalk.com/chick-flick-movie-soundtracks-you-need-on-your-ipod/)
+- [00s albums](https://music.allwomenstalk.com/of-the-most-influential-pop-albums-released-in-the-00s/)
 - [songs by bowling for soup](https://funny.allwomenstalk.com/bowling-for-soup-songs-that-guarantee-a-laugh/)
 - [is billy gibbons still alive](https://music.allwomenstalk.com/musical-artists-and-bands-who-changed-music-forever/)
-- [chick flick films](https://music.allwomenstalk.com/chick-flick-movie-soundtracks-you-need-on-your-ipod/)
-- [greatest blues guitarists of all time](https://music.allwomenstalk.com/blues-guitarists-you-must-hear/)
 - [are lana del rey concerts good](https://music.allwomenstalk.com/amazing-concerts-you-need-to-see-in-your-lifetime/)
+- [greatest blues guitarists of all time](https://music.allwomenstalk.com/blues-guitarists-you-must-hear/)
 - [bands that sound like other bands](https://music.allwomenstalk.com/amazing-sites-for-finding-new-bands/)
 - [lady gaga love game video](https://music.allwomenstalk.com/best-lady-gaga-music-videos-that-we-absolutely-love/)
-- [9 Fabulous & Inspiring Wedding Songs of 2011 ...](https://wedding.allwomenstalk.com/fabulous-inspiring-wedding-songs-of/)
-- [17 Romantic Ideas for a Valentine's Day Wedding .....](https://wedding.allwomenstalk.com/5-romantic-ideas-for-a-valentines-day-wedding/)
+- [9 Fabulous & Inspiring Wedding Songs of 2011](https://wedding.allwomenstalk.com/fabulous-inspiring-wedding-songs-of/)
+- [17 Romantic Ideas for a Valentine's Day Wedding](https://wedding.allwomenstalk.com/5-romantic-ideas-for-a-valentines-day-wedding/)
 
 ## Site Information
 

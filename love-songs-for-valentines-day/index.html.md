@@ -1,12 +1,12 @@
 ---
-title: "13 Love Songs for Valentine's Day ..."
-description: "To Make You Feel My Love-Various; I Will Always Love You-Various; In Your Eyes-Peter Gabriel; Far Away-Nickelback; I'd Die without You-P.M. Dawn"
+title: "13 Love Songs for Valentine's Day"
+description: "Of all the things I've done for my husband in the nine years we've been married, about two-thirds of them have involved finding the best love songs for…"
 url: "https://music.allwomenstalk.com/love-songs-for-valentines-day/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 13 Love Songs for Valentine's Day ...
+# 13 Love Songs for Valentine's Day
 
 Of all the things I've done for my husband in the nine years we've been married, about two-thirds of them have involved finding the best love songs for Valentine's Day. I can't sing or play an instrument to save my life, but there's just something about the right music that can set the mood for pretty much anything you want to do. To that end, here are some of my favorite love songs for Valentine's Day. I've tried to cross different genres, but some are more appropriate than others.
 
@@ -66,18 +66,18 @@ Like I said above, there's just something about a good song that can set the moo
 
 ## Related Posts
 
-- [hipster haven](https://travel.allwomenstalk.com/hipster-havens-to-get-your-groove-on/)
-- [britney spears headset music video](https://music.allwomenstalk.com/of-britney-spears-greatest-music-videos/)
-- [lyrics to long december by counting crows](https://music.allwomenstalk.com/crooning-songs-from-counting-crows-that-sound-like-pure-poetry/)
-- [rock alternatives](https://music.allwomenstalk.com/alternative-rock-bands-you-have-to-check-out/)
 - [instant star songs](https://music.allwomenstalk.com/songs-from-instant-star-that-i-still-listen-to/)
-- [music artists everyone should know](https://music.allwomenstalk.com/more-indie-artists-you-should-be-listening-to/)
-- [feel good musicals](https://movies.allwomenstalk.com/fun-musicals-that-i-love-and-you-will-too/)
+- [lyrics to long december by counting crows](https://music.allwomenstalk.com/crooning-songs-from-counting-crows-that-sound-like-pure-poetry/)
+- [britney spears headset music video](https://music.allwomenstalk.com/of-britney-spears-greatest-music-videos/)
 - [underrated pop artists](https://music.allwomenstalk.com/underrated-female-artists-to-sing-the-soundtrack-of-your-life/)
-- [biggest edm artists](https://music.allwomenstalk.com/amazing-edm-artists-youve-got-to-listen-to/)
 - [john mayer sad songs](https://music.allwomenstalk.com/amazing-john-mayer-songs-ill-never-get-tired-of/)
-- [19 Creative Ways to Celebrate Valentine's Day ...](https://love.allwomenstalk.com/creative-ways-to-celebrate-valentines-day/)
-- [13 Fun Valentine Crafts ...](https://diy.allwomenstalk.com/fun-valentine-crafts/)
+- [rock alternatives](https://music.allwomenstalk.com/alternative-rock-bands-you-have-to-check-out/)
+- [music artists everyone should know](https://music.allwomenstalk.com/more-indie-artists-you-should-be-listening-to/)
+- [hipster haven](https://travel.allwomenstalk.com/hipster-havens-to-get-your-groove-on/)
+- [feel good musicals](https://movies.allwomenstalk.com/fun-musicals-that-i-love-and-you-will-too/)
+- [biggest edm artists](https://music.allwomenstalk.com/amazing-edm-artists-youve-got-to-listen-to/)
+- [19 Creative Ways to Celebrate Valentine's Day](https://love.allwomenstalk.com/creative-ways-to-celebrate-valentines-day/)
+- [13 Fun Valentine Crafts](https://diy.allwomenstalk.com/fun-valentine-crafts/)
 
 ## Site Information
 

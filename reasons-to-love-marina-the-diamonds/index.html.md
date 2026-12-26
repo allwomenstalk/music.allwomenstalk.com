@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Love Marina & the Diamonds ..."
-description: "Her Stage Name; No Sappy Love Songs; Her Quirkiness; Early Demos Were All Self-composed; Her Vocals"
+title: "7 Reasons to Love Marina & the Diamonds"
+description: "There are way too many reasons to love Marina and the Diamonds."
 url: "https://music.allwomenstalk.com/reasons-to-love-marina-the-diamonds/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Reasons to Love Marina & the Diamonds ...
+# 7 Reasons to Love Marina & the Diamonds
 
 There are way too many reasons to love Marina and the Diamonds. I've been obsessed with her for some quite some time now (if you count seeing her live five times obsessive). But, can you blame me? Marina is so adorable! It really is a shame that she doesn't get the attention she deserves. Check out these reasons to love Marina and the Diamonds.
 
@@ -56,18 +56,18 @@ There you have it! There are SO many reasons why you should love Marina and the 
 
 ## Related Posts
 
-- [new girl nick's room](https://movies.allwomenstalk.com/reasons-nick-miller-would-make-the-perfect-best-friend/)
-- [two broke girls cast](https://movies.allwomenstalk.com/legitimately-funny-reasons-to-watch-2-broke-girls/)
-- [jenna fischer undeclared](https://movies.allwomenstalk.com/reasons-to-watch-and-love-undeclared/)
-- [parenthood season 7](https://movies.allwomenstalk.com/reasons-to-watch-and-love-parenthood/)
-- [cartoons frozen](https://movies.allwomenstalk.com/reasons-why-frozen-is-the-best-disney-movie-ever-made/)
-- [how tall is blair waldorf](https://teen.allwomenstalk.com/reasons-why-a-little-part-of-all-of-us-wants-to-be-blair-waldorf/)
-- [marshall erickson](https://movies.allwomenstalk.com/reasons-why-youd-want-marshall-eriksen-as-a-best-friend/)
 - [timothy olyphant satc](https://movies.allwomenstalk.com/reasons-to-start-watching-sex-and-the-city-again/)
+- [cartoons frozen](https://movies.allwomenstalk.com/reasons-why-frozen-is-the-best-disney-movie-ever-made/)
+- [parenthood season 7](https://movies.allwomenstalk.com/reasons-to-watch-and-love-parenthood/)
+- [jenna fischer undeclared](https://movies.allwomenstalk.com/reasons-to-watch-and-love-undeclared/)
 - [the carrie diaries season 2 episode 7](https://movies.allwomenstalk.com/reasons-to-watch-the-carrie-diaries-regardless-of-your-age/)
+- [how tall is blair waldorf](https://teen.allwomenstalk.com/reasons-why-a-little-part-of-all-of-us-wants-to-be-blair-waldorf/)
+- [two broke girls cast](https://movies.allwomenstalk.com/legitimately-funny-reasons-to-watch-2-broke-girls/)
 - [is modern family a family show](https://movies.allwomenstalk.com/awesome-reasons-to-watch-modern-family/)
-- [5 Reasons Why I Love Vampires ...](https://twilight.allwomenstalk.com/5-reasons-why-i-love-vampires/)
-- [7 Reasons I Adore Lady Gaga ...](https://celebs.allwomenstalk.com/7-reasons-i-adore-lady-gaga/)
+- [marshall erickson](https://movies.allwomenstalk.com/reasons-why-youd-want-marshall-eriksen-as-a-best-friend/)
+- [new girl nick's room](https://movies.allwomenstalk.com/reasons-nick-miller-would-make-the-perfect-best-friend/)
+- [5 Reasons Why I Love Vampires](https://twilight.allwomenstalk.com/5-reasons-why-i-love-vampires/)
+- [7 Reasons I Adore Lady Gaga](https://celebs.allwomenstalk.com/7-reasons-i-adore-lady-gaga/)
 
 ## Site Information
 

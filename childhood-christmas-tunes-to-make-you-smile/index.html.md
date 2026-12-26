@@ -1,12 +1,12 @@
 ---
-title: "7 Childhood Christmas Tunes to Make You Smile ..."
-description: "All I Want for Christmas is My Two Front Teeth; I Want a Hippopotamus for Christmas; I Saw Mommy Kissing Santa Claus; Dominic the Donkey"
+title: "7 Childhood Christmas Tunes to Make You Smile"
+description: "Christmas songs are lots of fun, and childhood Christmas tunes are some of the most entertaining."
 url: "https://music.allwomenstalk.com/childhood-christmas-tunes-to-make-you-smile/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Childhood Christmas Tunes to Make You Smile ...
+# 7 Childhood Christmas Tunes to Make You Smile
 
 Christmas songs are lots of fun, and childhood Christmas tunes are some of the most entertaining. The lighthearted arrangements and silly lyrics bring a smile to everyone’s face. Hearing your kids sing along can be one of the most enjoyable things about the holiday season. If you’re planning a holiday road trip or need a playlist for your kids to listen to this Christmas season, don’t forget about these great childhood Christmas tunes.
 
@@ -43,17 +43,17 @@ Don’t be a scrooge! Allow your children to help you get into the holiday mood 
 ## Related Posts
 
 - [best live vocals](https://music.allwomenstalk.com/of-miley-cyrus-best-vocal-performances-thatll-amaze-you/)
-- [music websites](https://music.allwomenstalk.com/fantastic-music-websites-you-have-to-bookmark/)
-- [catchy theme song](https://movies.allwomenstalk.com/tv-shows-with-catchy-theme-songs-thatll-stay-in-your-head/)
-- [hot boy bands](https://music.allwomenstalk.com/amazing-boy-bands-were-head-over-heels-in-love-with/)
-- [best singers youtube](https://music.allwomenstalk.com/amazing-singers-on-youtube-that-you-might-not-know-about/)
-- [biggest music comebacks](https://music.allwomenstalk.com/artists-that-made-recent-musical-comebacks/)
 - [list of one direction songs](https://music.allwomenstalk.com/one-direction-songs-you-need-to-listen-to-this-week/)
-- [dimash concert 2024](https://music.allwomenstalk.com/artists-with-the-best-live-performances/)
+- [best singers youtube](https://music.allwomenstalk.com/amazing-singers-on-youtube-that-you-might-not-know-about/)
 - [silent night boys2men](https://music.allwomenstalk.com/classic-songs-for-your-holiday-playlist/)
+- [dimash concert 2024](https://music.allwomenstalk.com/artists-with-the-best-live-performances/)
 - [simple disney songs](https://music.allwomenstalk.com/most-inspirational-disney-songs-to-cheer-you-up-in-no-time/)
-- [7 Ways to Make Your Little One Smile ...](https://parenting.allwomenstalk.com/7-ways-to-make-your-little-one-smile/)
-- [8 Childhood Products We Love ...](https://parenting.allwomenstalk.com/8-childhood-products-we-love/)
+- [music websites](https://music.allwomenstalk.com/fantastic-music-websites-you-have-to-bookmark/)
+- [biggest music comebacks](https://music.allwomenstalk.com/artists-that-made-recent-musical-comebacks/)
+- [hot boy bands](https://music.allwomenstalk.com/amazing-boy-bands-were-head-over-heels-in-love-with/)
+- [catchy theme song](https://movies.allwomenstalk.com/tv-shows-with-catchy-theme-songs-thatll-stay-in-your-head/)
+- [7 Ways to Make Your Little One Smile](https://parenting.allwomenstalk.com/7-ways-to-make-your-little-one-smile/)
+- [8 Childhood Products We Love](https://parenting.allwomenstalk.com/8-childhood-products-we-love/)
 
 ## Site Information
 

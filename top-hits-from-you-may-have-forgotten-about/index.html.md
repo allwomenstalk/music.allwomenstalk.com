@@ -1,12 +1,12 @@
 ---
-title: "10 Top Hits from 1984 You May Have Forgotten about ..."
-description: "What’s Love Got to do with It – Tina Turner; Footloose – Kenny Loggins; Say Say Say – Paul McCartney Feat. Michael Jackson; Jump – Van Halen"
+title: "10 Top Hits from 1984 You May Have Forgotten about"
+description: "I still can’t get enough of these top hits from 1984. It’s hard to imagine that these songs came out 30 years ago."
 url: "https://music.allwomenstalk.com/top-hits-from-you-may-have-forgotten-about/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2024-03-07"
 ---
 
-# 10 Top Hits from 1984 You May Have Forgotten about ...
+# 10 Top Hits from 1984 You May Have Forgotten about
 
 I still can’t get enough of these top hits from 1984. It’s hard to imagine that these songs came out 30 years ago. Even so, they are just as good now as they were then! Here are 11 top hits from 1984 that you might have forgotten about!
 
@@ -54,18 +54,18 @@ Listening to these classics from 1984 has me reminiscing about other great songs
 
 ## Related Posts
 
-- [top james bond theme songs](https://music.allwomenstalk.com/best-james-bond-theme-songs/)
-- [leave me in awe](https://music.allwomenstalk.com/acoustic-performances-by-little-mix-thatll-leave-you-in-awe/)
-- [listen to classical music while sleeping](https://music.allwomenstalk.com/reasons-you-should-listen-to-classical-music/)
-- [disney villains singing](https://music.allwomenstalk.com/songs-sung-by-disney-villains-we-cant-help-but-love/)
-- [qp6jdlqf23g -site:youtube.com](https://music.allwomenstalk.com/most-inspirational-rock-songs-ever/)
-- [1994 songs hits](https://music.allwomenstalk.com/top-hits-from-we-are-still-listening-to-today/)
-- [retro soundtrack](https://music.allwomenstalk.com/songs-with-a-retro-feel-to-take-you-back-in-time/)
 - [which artists have the best concerts](https://music.allwomenstalk.com/artists-who-put-on-amazing-concerts/)
+- [leave me in awe](https://music.allwomenstalk.com/acoustic-performances-by-little-mix-thatll-leave-you-in-awe/)
+- [1994 songs hits](https://music.allwomenstalk.com/top-hits-from-we-are-still-listening-to-today/)
+- [top james bond theme songs](https://music.allwomenstalk.com/best-james-bond-theme-songs/)
+- [retro soundtrack](https://music.allwomenstalk.com/songs-with-a-retro-feel-to-take-you-back-in-time/)
+- [disney villains singing](https://music.allwomenstalk.com/songs-sung-by-disney-villains-we-cant-help-but-love/)
+- [listen to classical music while sleeping](https://music.allwomenstalk.com/reasons-you-should-listen-to-classical-music/)
+- [qp6jdlqf23g -site:youtube.com](https://music.allwomenstalk.com/most-inspirational-rock-songs-ever/)
 - [unpopular artist](https://music.allwomenstalk.com/lesser-known-singers-you-need-to-check-out/)
 - [breakup songs for guys](https://music.allwomenstalk.com/upbeat-songs-to-help-you-get-over-a-guy/)
-- [10 Top Unbelievably Awesome 80s Songs I Love ...](https://lifestyle.allwomenstalk.com/top-unbelievably-awesome-80s-songs-i-love/)
-- [Top 10 Songs of the 90's ...](https://lifestyle.allwomenstalk.com/top-songs-of-the-90s/)
+- [10 Top Unbelievably Awesome 80s Songs I Love](https://lifestyle.allwomenstalk.com/top-unbelievably-awesome-80s-songs-i-love/)
+- [Top 10 Songs of the 90's](https://lifestyle.allwomenstalk.com/top-songs-of-the-90s/)
 
 ## Site Information
 

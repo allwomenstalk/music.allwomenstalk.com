@@ -1,12 +1,12 @@
 ---
-title: "9 Crooning Songs from Counting Crows That Sound like Pure Poetry ..."
-description: "Round Here; Colorblind; Lightning; Rain King; A Long December"
+title: "9 Crooning Songs from Counting Crows That Sound like Pure Poetry"
+description: "Maybe it's no longer quite cool, but songs from Counting Crows still give me the shivers."
 url: "https://music.allwomenstalk.com/crooning-songs-from-counting-crows-that-sound-like-pure-poetry/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2024-03-03"
 ---
 
-# 9 Crooning Songs from Counting Crows That Sound like Pure Poetry ...
+# 9 Crooning Songs from Counting Crows That Sound like Pure Poetry
 
 Maybe it's no longer quite cool, but songs from Counting Crows still give me the shivers. I've been a fan of this band since I was in junior high, and my love has yet to fade. Say what you will about Adam Duritz and his hair, but that man's voice is absolutely haunting. Moreover, so many songs from Counting Crows sound like pure poetry. These are lyrics that really make you think. Hopefully I'll even be able to introduce you to a few tunes you haven't heard before!
 
@@ -50,18 +50,18 @@ Clearly I've got a thing for August and Everything After, which remains one of m
 
 ## Related Posts
 
-- [greg holden the lost boy chords](https://music.allwomenstalk.com/amazing-songs-from-tv-shows-that-youve-got-to-listen-to/)
-- [john mayer sad songs](https://music.allwomenstalk.com/amazing-john-mayer-songs-ill-never-get-tired-of/)
-- [hipster haven](https://travel.allwomenstalk.com/hipster-havens-to-get-your-groove-on/)
-- [biggest edm artists](https://music.allwomenstalk.com/amazing-edm-artists-youve-got-to-listen-to/)
-- [music artists everyone should know](https://music.allwomenstalk.com/more-indie-artists-you-should-be-listening-to/)
-- [underrated pop artists](https://music.allwomenstalk.com/underrated-female-artists-to-sing-the-soundtrack-of-your-life/)
-- [rock alternatives](https://music.allwomenstalk.com/alternative-rock-bands-you-have-to-check-out/)
 - [britney spears headset music video](https://music.allwomenstalk.com/of-britney-spears-greatest-music-videos/)
+- [underrated pop artists](https://music.allwomenstalk.com/underrated-female-artists-to-sing-the-soundtrack-of-your-life/)
+- [john mayer sad songs](https://music.allwomenstalk.com/amazing-john-mayer-songs-ill-never-get-tired-of/)
+- [rock alternatives](https://music.allwomenstalk.com/alternative-rock-bands-you-have-to-check-out/)
+- [music artists everyone should know](https://music.allwomenstalk.com/more-indie-artists-you-should-be-listening-to/)
+- [hipster haven](https://travel.allwomenstalk.com/hipster-havens-to-get-your-groove-on/)
 - [feel good musicals](https://movies.allwomenstalk.com/fun-musicals-that-i-love-and-you-will-too/)
+- [biggest edm artists](https://music.allwomenstalk.com/amazing-edm-artists-youve-got-to-listen-to/)
 - [hard rock pump up songs](https://music.allwomenstalk.com/workout-songs-that-will-seriously-get-you-pumped/)
-- [9 Inspirational Songs to Keep Your Day Going ...](https://lifestyle.allwomenstalk.com/inspirational-songs-to-keep-your-day-going/)
-- [8 Poems I Love ...](https://allwomenstalk.com/8-poems-i-love/)
+- [greg holden the lost boy chords](https://music.allwomenstalk.com/amazing-songs-from-tv-shows-that-youve-got-to-listen-to/)
+- [9 Inspirational Songs to Keep Your Day Going](https://lifestyle.allwomenstalk.com/inspirational-songs-to-keep-your-day-going/)
+- [8 Poems I Love](https://allwomenstalk.com/8-poems-i-love/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Musicals Based on Novels ..."
-description: "Cabaret; Matilda; Wicked; Oliver!; South Pacific"
+title: "7 Musicals Based on Novels"
+description: "The idea for musicals has to come from somewhere, and it's not really surprising that books offer a vast store of inspiration."
 url: "https://music.allwomenstalk.com/musicals-based-on-novels/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2022-08-03"
 ---
 
-# 7 Musicals Based on Novels ...
+# 7 Musicals Based on Novels
 
 The idea for musicals has to come from somewhere, and it's not really surprising that books offer a vast store of inspiration. Even so, you'd probably be surprised to learn that some of the best-known musicals are based on books. So if you've never thought about where the idea for a musical came from, you might enjoy reading the books that inspired them …
 
@@ -56,18 +56,18 @@ So if you haven't read the book, or you've not yet seen the movie version or a l
 
 ## Related Posts
 
-- [most iconic movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-i/)
-- [anti valentine's day movies](https://movies.allwomenstalk.com/anti-love-movies-for-singles-to-watch-on-valentines-day/)
-- [movies about losing a parent](https://movies.allwomenstalk.com/movies-to-watch-after-losing-a-loved-one/)
-- [best tv shows you haven't seen](https://movies.allwomenstalk.com/tv-shows-you-shouldve-binge-watched-but-havent-yet/)
-- [movies with confusing endings](https://movies.allwomenstalk.com/movies-ruined-by-uncanny-endings/)
 - [highlander rotten tomatoes](https://movies.allwomenstalk.com/movies-that-became-a-tv-series/)
+- [movies about losing a parent](https://movies.allwomenstalk.com/movies-to-watch-after-losing-a-loved-one/)
+- [most iconic movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-i/)
 - [great movie kisses](https://movies.allwomenstalk.com/great-movie-kisses-part-ii/)
+- [movies with confusing endings](https://movies.allwomenstalk.com/movies-ruined-by-uncanny-endings/)
 - [ravenous rotten tomatoes](https://movies.allwomenstalk.com/worst-comic-book-movies-of-all-time/)
+- [anti valentine's day movies](https://movies.allwomenstalk.com/anti-love-movies-for-singles-to-watch-on-valentines-day/)
 - [50 first dates movies like](https://movies.allwomenstalk.com/romance-films-that-he-will-like-too/)
+- [best tv shows you haven't seen](https://movies.allwomenstalk.com/tv-shows-you-shouldve-binge-watched-but-havent-yet/)
 - [food fight film](https://movies.allwomenstalk.com/of-the-best-movie-food-fights-ever/)
-- [7 Great Movies Based on Cartoons ...](https://allwomenstalk.com/7-great-movies-based-on-cartoons/)
-- [7 Best Book to Movie Adaptations ...](https://allwomenstalk.com/7-best-book-to-movie-adaptations/)
+- [7 Great Movies Based on Cartoons](https://allwomenstalk.com/7-great-movies-based-on-cartoons/)
+- [7 Best Book to Movie Adaptations](https://allwomenstalk.com/7-best-book-to-movie-adaptations/)
 
 ## Site Information
 

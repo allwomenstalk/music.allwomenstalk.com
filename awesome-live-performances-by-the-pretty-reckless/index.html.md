@@ -1,12 +1,12 @@
 ---
-title: "7 Awesome Live Performances by the Pretty Reckless ..."
-description: "\"Make Me Wanna Die\" (Acoustic); \"Just Tonight\" (Acoustic); \"Hit Me like a Man\"; \"Miss Nothing\"; \"My Medicine\""
+title: "7 Awesome Live Performances by the Pretty Reckless"
+description: "I could watch these performances by The Pretty Reckless over and over again and be just as impressed as the first time I saw them."
 url: "https://music.allwomenstalk.com/awesome-live-performances-by-the-pretty-reckless/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Awesome Live Performances by the Pretty Reckless ...
+# 7 Awesome Live Performances by the Pretty Reckless
 
 I could watch these performances by The Pretty Reckless over and over again and be just as impressed as the first time I saw them. Little Jenny Humphrey (sorry, Gossip Girl reference) grew up to be quite the rock star. I love everything about her style, voice, etc. Her stage presence is effortless and honestly, she has an incredible voice. If you aren't already a fan, check out these performances by The Pretty Reckless. I'm sure it'll change your mind!
 
@@ -42,18 +42,18 @@ There you have it, seven awesome live performances by The Pretty Reckless. It wa
 
 ## Related Posts
 
-- [band name crush](https://music.allwomenstalk.com/crush-worthy-bands-that-are-making-a-name-for-themselves/)
-- [songs about husband cheating](https://music.allwomenstalk.com/songs-about-cheating-that-will-help-you-heal/)
 - [uplifting songs](https://music.allwomenstalk.com/uplifting-songs-to-listen-to-when-you-are-in-a-bad-mood/)
-- [katy singles](https://music.allwomenstalk.com/hit-katy-perry-singles-to-rock-out-to/)
-- [half moon lyrics](https://music.allwomenstalk.com/amazing-live-performances-by-half-moon-run/)
-- [empowering songs about life](https://music.allwomenstalk.com/songs-that-will-give-you-strength-to-change-your-life/)
 - [mumford and sons music](https://music.allwomenstalk.com/catchy-songs-by-mumford-sons-worth-checking-out/)
-- [switchfoot controversy](https://music.allwomenstalk.com/controversial-songs-that-are-worth-listening-to/)
-- [vinka new song 2023 mp3 download](https://music.allwomenstalk.com/best-music-videos-to-watch-to-lift-your-mood/)
 - [songs about reaching goals](https://music.allwomenstalk.com/inspiring-beyonce-songs-for-when-youre-feeling-down/)
-- [7 Music Videos You Will Love ...](https://lifestyle.allwomenstalk.com/music-videos-you-will-love/)
-- [8 Most Amazing Girl Bands ...](https://celebs.allwomenstalk.com/most-amazing-girl-bands/)
+- [songs about husband cheating](https://music.allwomenstalk.com/songs-about-cheating-that-will-help-you-heal/)
+- [half moon lyrics](https://music.allwomenstalk.com/amazing-live-performances-by-half-moon-run/)
+- [switchfoot controversy](https://music.allwomenstalk.com/controversial-songs-that-are-worth-listening-to/)
+- [empowering songs about life](https://music.allwomenstalk.com/songs-that-will-give-you-strength-to-change-your-life/)
+- [katy singles](https://music.allwomenstalk.com/hit-katy-perry-singles-to-rock-out-to/)
+- [band name crush](https://music.allwomenstalk.com/crush-worthy-bands-that-are-making-a-name-for-themselves/)
+- [vinka new song 2023 mp3 download](https://music.allwomenstalk.com/best-music-videos-to-watch-to-lift-your-mood/)
+- [7 Music Videos You Will Love](https://lifestyle.allwomenstalk.com/music-videos-you-will-love/)
+- [8 Most Amazing Girl Bands](https://celebs.allwomenstalk.com/most-amazing-girl-bands/)
 
 ## Site Information
 

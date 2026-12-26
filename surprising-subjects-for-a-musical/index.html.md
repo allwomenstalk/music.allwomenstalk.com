@@ -1,12 +1,12 @@
 ---
-title: "7 Surprising Subjects for a Musical ..."
-description: "Book of Mormon; The 25th Annual Putnam County Spelling Bee; Spider-Man; Repo! the Genetic Opera; Jerry Springer - the Opera"
+title: "7 Surprising Subjects for a Musical"
+description: "If you were looking for subjects for a musical, you'd probably think of something like romance."
 url: "https://music.allwomenstalk.com/surprising-subjects-for-a-musical/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Surprising Subjects for a Musical ...
+# 7 Surprising Subjects for a Musical
 
 If you were looking for subjects for a musical, you'd probably think of something like romance. Traditionally, musicals are the kind of thing you could happily take your grandmother to. But in recent years, musicals have begun to cover much more unusual topics - and you'd die of embarrassment if you took your granny along. So here are some of the strangest subjects for a musical or opera …
 
@@ -42,18 +42,18 @@ No doubt there will be some more strange musicals coming along. So if you don't 
 
 ## Related Posts
 
-- [Music & Productivity: do They Go Hand in Hand? ...](https://music.allwomenstalk.com/music-productivity-do-they-go-hand-in-hand/)
-- [Here's the Ultimate Playlist for Ladies in Love .....](https://love.allwomenstalk.com/adorable-songs-for-ladies-in-love-to-hear/)
-- [Sing a Little Song for Enormous Benefits ...](https://music.allwomenstalk.com/amazing-benefits-of-singing-that-will-impress-you/)
-- [This Highly-anticipated Soundtrack is Shaping up t...](https://music.allwomenstalk.com/this-highly-anticipated-soundtrack-is-shaping-up-to-be-one-of-the-best-youll-hear/)
-- [15 Must-hear Album Releases of the Fall ...](https://music.allwomenstalk.com/must-hear-album-releases-of-the-fall/)
-- [paris riche le smoky spark](https://music.allwomenstalk.com/lesser-known-amazing-singers-you-must-check-out/)
 - [loreal le stylo smoky blinged brilliant](https://music.allwomenstalk.com/albums-coming-out-this-fall-worth-checking-out/)
-- [Tell It like It is with One of These Catchy Tunes ...](https://music.allwomenstalk.com/hilariously-awesome-songs-that-tell-it-like-it-is/)
-- [7 Awesome UK Artists You Should Be Listening to .....](https://music.allwomenstalk.com/awesome-uk-artists-you-should-be-listening-to/)
-- [Music's Biggest Names Teamed up for an Epic 'Beach...](https://music.allwomenstalk.com/musics-biggest-names-teamed-up-for-an-epic-beach-boys-cover/)
-- [7 Great Shows for Kids Who Love Music ...](https://allwomenstalk.com/7-great-shows-for-kids-who-love-music/)
-- [7 Great Country Songs ...](https://allwomenstalk.com/7-great-country-songs/)
+- [Music & Productivity: do They Go Hand in Hand?](https://music.allwomenstalk.com/music-productivity-do-they-go-hand-in-hand/)
+- [Tell It like It is with One of These Catchy Tunes](https://music.allwomenstalk.com/hilariously-awesome-songs-that-tell-it-like-it-is/)
+- [paris riche le smoky spark](https://music.allwomenstalk.com/lesser-known-amazing-singers-you-must-check-out/)
+- [Here's the Ultimate Playlist for Ladies in Love](https://love.allwomenstalk.com/adorable-songs-for-ladies-in-love-to-hear/)
+- [Sing a Little Song for Enormous Benefits](https://music.allwomenstalk.com/amazing-benefits-of-singing-that-will-impress-you/)
+- [Music's Biggest Names Teamed up for an Epic 'Beach Boys' Cover](https://music.allwomenstalk.com/musics-biggest-names-teamed-up-for-an-epic-beach-boys-cover/)
+- [7 Awesome UK Artists You Should Be Listening to](https://music.allwomenstalk.com/awesome-uk-artists-you-should-be-listening-to/)
+- [This Highly-anticipated Soundtrack is Shaping up to Be One of the Best You'll Hear](https://music.allwomenstalk.com/this-highly-anticipated-soundtrack-is-shaping-up-to-be-one-of-the-best-youll-hear/)
+- [15 Must-hear Album Releases of the Fall](https://music.allwomenstalk.com/must-hear-album-releases-of-the-fall/)
+- [7 Great Shows for Kids Who Love Music](https://allwomenstalk.com/7-great-shows-for-kids-who-love-music/)
+- [7 Great Country Songs](https://allwomenstalk.com/7-great-country-songs/)
 
 ## Site Information
 

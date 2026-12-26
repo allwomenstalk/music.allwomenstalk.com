@@ -1,12 +1,12 @@
 ---
-title: "8 Free NYC Summer Concerts Worth Going to ..."
-description: "Meghan Trainor; Macklemore and Ryan Lewis; Rachel Platten; Milky Chance; Shawn Mendes"
+title: "8 Free NYC Summer Concerts Worth Going to"
+description: "Music lovers in the NYC area, get excited!"
 url: "https://music.allwomenstalk.com/free-nyc-summer-concerts-worth-going-to/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2022-07-31"
 ---
 
-# 8 Free NYC Summer Concerts Worth Going to ...
+# 8 Free NYC Summer Concerts Worth Going to
 
 Music lovers in the NYC area, get excited! There is a huge assortment of musical acts coming to you and believe it or not you can enjoy their performances for free. So grab your calendars and mark the following dates! Just remember that people are willing to camp out for their favorite performers, so make sure to arrive way before the set start time and get a spot close to the stage for the ultimate experience.
 
@@ -72,18 +72,18 @@ Source: [ilovefreeconcerts.com](https://www.hugedomains.com/domain_profile.cfm?d
 
 ## Related Posts
 
+- [women singer summer](https://music.allwomenstalk.com/the-ultimate-summer-playlist-for-women-who-love-the-beach/)
+- [chubby girls drawings](https://beauty.allwomenstalk.com/girls-with-chubby-thighs-will-appreciate-these-tips/)
+- [summer goals list](https://lifestyle.allwomenstalk.com/heres-the-ultimate-squad-goals-summer-bucket-list/)
+- [new things to learn when bored](https://teen.allwomenstalk.com/stave-off-summer-boredom-by-learning-these-new-skills/)
+- [camp fire recipes](https://food.allwomenstalk.com/easy-campfire-treats-for-the-summer/)
+- [excuse for not attending dinner](https://lifestyle.allwomenstalk.com/great-excuses-for-missing-that-wedding-or-grad-party-this-summer/)
 - [sarah scribbles period](https://funny.allwomenstalk.com/comics-that-sum-up-my-life-this-summer/)
 - [why is summer so annoying](https://beauty.allwomenstalk.com/prepare-yourself-for-these-annoying-summer-problems/)
-- [new things to learn when bored](https://teen.allwomenstalk.com/stave-off-summer-boredom-by-learning-these-new-skills/)
-- [chubby girls drawings](https://beauty.allwomenstalk.com/girls-with-chubby-thighs-will-appreciate-these-tips/)
 - [movies under stars](https://movies.allwomenstalk.com/the-best-places-to-watch-a-movie-under-the-stars-this-summer/)
-- [excuse for not attending dinner](https://lifestyle.allwomenstalk.com/great-excuses-for-missing-that-wedding-or-grad-party-this-summer/)
-- [camp fire recipes](https://food.allwomenstalk.com/easy-campfire-treats-for-the-summer/)
-- [women singer summer](https://music.allwomenstalk.com/the-ultimate-summer-playlist-for-women-who-love-the-beach/)
 - [angie miraval](https://food.allwomenstalk.com/these-are-the-perfect-wines-for-summer-nights/)
-- [summer goals list](https://lifestyle.allwomenstalk.com/heres-the-ultimate-squad-goals-summer-bucket-list/)
-- [8 Cool Carnivals and Street Festivals ...](https://travel.allwomenstalk.com/8-cool-carnivals-and-street-festivals/)
-- [10 Free Entry Attractions in New York ...](https://travel.allwomenstalk.com/free-entry-attractions-in-new-york/)
+- [8 Cool Carnivals and Street Festivals](https://travel.allwomenstalk.com/8-cool-carnivals-and-street-festivals/)
+- [10 Free Entry Attractions in New York](https://travel.allwomenstalk.com/free-entry-attractions-in-new-york/)
 
 ## Site Information
 

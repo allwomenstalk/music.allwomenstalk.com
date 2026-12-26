@@ -1,12 +1,12 @@
 ---
-title: "7 Wonderful Thanksgiving Songs to Listen to when You Aren't Ready for X-Mas Music ..."
-description: "The Thanksgiving Song by Adam Sandler; Gonna Eat for Thanksgiving by Gloria Estefan and Rosie O'Donnell; Let’s Turkey Trot by Little Eva"
+title: "7 Wonderful Thanksgiving Songs to Listen to when You Aren't Ready for X-Mas Music"
+description: "Too many people forget about Thanksgiving and skip straight to Christmas. However, it's not time for holiday music yet."
 url: "https://music.allwomenstalk.com/its-not-time-for-xmas-music-yet-thanksgiving-songs-to-listen-to/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-11-13"
 ---
 
-# 7 Wonderful Thanksgiving Songs to Listen to when You Aren't Ready for X\-Mas Music ...
+# 7 Wonderful Thanksgiving Songs to Listen to when You Aren't Ready for X\-Mas Music
 
 Too many people forget about Thanksgiving and skip straight to Christmas. However, it's not time for holiday music yet. Don't put up your tree and play jingles, because there are plenty of Thanksgiving songs that you can sit back and enjoy. Here are a few of them to get you in the spirit:
 
@@ -42,18 +42,18 @@ Don't try to rush through life. Listen to these songs until Thanksgiving is over
 
 ## Related Posts
 
-- [sing in car](https://music.allwomenstalk.com/crank-up-the-volume-coz-singing-in-the-car-is-good-for-you/)
-- [songs about bad love](https://music.allwomenstalk.com/sexy-songs-about-liking-bad-boys/)
-- [top selling christmas songs ever](https://music.allwomenstalk.com/the-biggest-selling-christmas-songs-ever/)
-- [best pop love song](https://music.allwomenstalk.com/love-songs-from-the-early-00s-you-must-listen-to-now/)
 - [rae srummed](https://music.allwomenstalk.com/hottest-songs-you-should-be-listening-to-right-now/)
 - [awesome pop songs](https://music.allwomenstalk.com/the-best-list-of-pop-music-songs-for-your-next-playlist/)
 - [daddy dance with me krystal keith lyrics](https://wedding.allwomenstalk.com/you-need-to-hear-the-sweetest-dance-songs-for-fathers-and-daughters/)
 - [love songs about november](https://music.allwomenstalk.com/songs-to-snuggle-up-and-listen-to-this-november/)
-- [new album releases 2016](https://music.allwomenstalk.com/albums-were-already-eager-to-hear/)
 - [breakup sad songs](https://music.allwomenstalk.com/songs-for-when-you-want-to-wallow-in-a-breakup/)
-- [7 Best Songs for Relaxing ...](https://allwomenstalk.com/7-best-songs-for-relaxing/)
-- [7 Awesome Christmas Songs ...](https://allwomenstalk.com/7-awesome-christmas-songs/)
+- [best pop love song](https://music.allwomenstalk.com/love-songs-from-the-early-00s-you-must-listen-to-now/)
+- [sing in car](https://music.allwomenstalk.com/crank-up-the-volume-coz-singing-in-the-car-is-good-for-you/)
+- [top selling christmas songs ever](https://music.allwomenstalk.com/the-biggest-selling-christmas-songs-ever/)
+- [songs about bad love](https://music.allwomenstalk.com/sexy-songs-about-liking-bad-boys/)
+- [new album releases 2016](https://music.allwomenstalk.com/albums-were-already-eager-to-hear/)
+- [7 Best Songs for Relaxing](https://allwomenstalk.com/7-best-songs-for-relaxing/)
+- [7 Awesome Christmas Songs](https://allwomenstalk.com/7-awesome-christmas-songs/)
 
 ## Site Information
 

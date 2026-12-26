@@ -1,12 +1,12 @@
 ---
-title: "7 Incredible Live Performances by Rixton That'll Make You a Fan ..."
-description: "'the Voice' Performance; VEVO Lift: 'Appreciated'; VEVO Lift: 'Hotel Ceiling'; R. Kelly 'Ignition' Cover; Drake 'Hold on We're Going Home' Cover"
+title: "7 Incredible Live Performances by Rixton That'll Make You a Fan"
+description: "There are so many fantastic live performances by Rixton. If they're not on your radar by now, it's time to change that."
 url: "https://music.allwomenstalk.com/incredible-live-performances-by-rixton-thatll-make-you-a-fan/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Incredible Live Performances by Rixton That'll Make You a Fan ...
+# 7 Incredible Live Performances by Rixton That'll Make You a Fan
 
 There are so many fantastic live performances by Rixton. If they're not on your radar by now, it's time to change that. These UK musicians are ridiculously talented. They're about to change the music game, for sure. Check out some of the incredible live performances by Rixton and let me know if they turn you into a fan!
 
@@ -42,18 +42,18 @@ Well, there you have it! These are just seven out of MANY ridiculously amazing p
 
 ## Related Posts
 
-- [songs to feel happy](https://music.allwomenstalk.com/upbeat-songs-that-will-put-you-in-a-good-mood/)
-- [mood music examples](https://music.allwomenstalk.com/best-pieces-of-music-to-suit-different-moods/)
-- [meaning of if you seek amy](https://music.allwomenstalk.com/pop-songs-with-hidden-messages/)
 - [new politics song](https://music.allwomenstalk.com/amazing-live-performances-by-new-politics/)
+- [mood music examples](https://music.allwomenstalk.com/best-pieces-of-music-to-suit-different-moods/)
 - [number 1 single of all time](https://music.allwomenstalk.com/best-selling-singles-of-all-time/)
+- [songs to feel happy](https://music.allwomenstalk.com/upbeat-songs-that-will-put-you-in-a-good-mood/)
+- [meaning of if you seek amy](https://music.allwomenstalk.com/pop-songs-with-hidden-messages/)
 - [song excited](https://music.allwomenstalk.com/songs-to-get-you-excited-for-the-summer/)
-- [songs for confidence](https://music.allwomenstalk.com/songs-that-will-inspire-confidence-in-you/)
 - [female acoustic covers of popular songs](https://music.allwomenstalk.com/incredible-acoustic-covers-by-ed-sheeran/)
-- [man on the moon lyrics phillip phillips](https://music.allwomenstalk.com/acoustic-performances-by-phillip-phillips-thatll-leave-you-in-awe/)
+- [songs for confidence](https://music.allwomenstalk.com/songs-that-will-inspire-confidence-in-you/)
 - [songs related to school life](https://funny.allwomenstalk.com/songs-to-get-you-through-the-rest-of-a-rough-school-year/)
-- [7 Music Videos You Will Love ...](https://lifestyle.allwomenstalk.com/music-videos-you-will-love/)
-- [7 Talented Alternative Artists Worth Checking out ...](https://music.allwomenstalk.com/talented-alternative-artists-worth-checking-out/)
+- [man on the moon lyrics phillip phillips](https://music.allwomenstalk.com/acoustic-performances-by-phillip-phillips-thatll-leave-you-in-awe/)
+- [7 Music Videos You Will Love](https://lifestyle.allwomenstalk.com/music-videos-you-will-love/)
+- [7 Talented Alternative Artists Worth Checking out](https://music.allwomenstalk.com/talented-alternative-artists-worth-checking-out/)
 
 ## Site Information
 

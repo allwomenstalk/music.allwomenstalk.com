@@ -1,12 +1,12 @@
 ---
-title: "7 Controversial Songs That Are Worth Listening to ..."
-description: "Blurred Lines by Robin Thicke; Jeremy by Pearl Jam; Smack My Bitch up by the Prodigy; Relax by Frankie Goes to Hollywood"
+title: "7 Controversial Songs That Are Worth Listening to"
+description: "There are some controversial songs that are worth listening to, as well as watching their accompanying video."
 url: "https://music.allwomenstalk.com/controversial-songs-that-are-worth-listening-to/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2023-12-28"
 ---
 
-# 7 Controversial Songs That Are Worth Listening to ...
+# 7 Controversial Songs That Are Worth Listening to
 
 There are some controversial songs that are worth listening to, as well as watching their accompanying video. When it comes to the arts, whether it be film, TV, books or music, we all know that controversy sells. When something is banned, whether it be a book, film or a song, it can ultimately propel the artist to fame and these songs are no exception. No publicity is bad publicity right? And if people are talking about it, the intrigue grows even more, as does the artist's bank balance! So here are some controversial songs that have set tongues wagging in the past and present.
 
@@ -36,28 +36,29 @@ This song by British dance group The Shamen, was released back in 1992 and with 
 
 ## 7. Darling Nikki by Prince
 
+_
 Appearing on the award winning album of 1984, Purple Rain, this song is about sex, pure and simple. This wasn't actually released as a single but the album was so popular that it didn't escape the controversy carousel. No thinly veiled metaphors and disguised refrains here, the lyrics are so explicit I'm blushing simply typing about it! The story goes like this, the persona meets a "sex fiend" in a hotel lobby, "masturbating with a magazine" and can't believe his eyes when he sees "her many devices"...He doesn't mince his words does our Prince! Clearly courting similar publicity, the never shy Rihanna performed this little ditty on her 2011 Loud tour, legs akimbo of course.
 
 So, these are some songs that caused a bit of a stir on release but that have probably been more successful as a result of it. Which are your favorite and can you think of any others?
 
 **Sources:** [theguardian.com](https://www.theguardian.com/music/2013/nov/13/blurred-lines-most-controversial-song-decade)
 [news.bbc.co.uk](http://news.bbc.co.uk/2/hi/uk_news/magazine/3395823.stm)
-_whatculture.com_
+whatculture.com_
 
 ## Related Posts
 
-- [patrick stump taylor swift](https://celebs.allwomenstalk.com/hilarious-videos-of-taylor-swift-dancing/)
 - [empowering songs about life](https://music.allwomenstalk.com/songs-that-will-give-you-strength-to-change-your-life/)
 - [katy singles](https://music.allwomenstalk.com/hit-katy-perry-singles-to-rock-out-to/)
-- [different type of music](https://music.allwomenstalk.com/types-of-music-to-suit-every-mood/)
 - [band name crush](https://music.allwomenstalk.com/crush-worthy-bands-that-are-making-a-name-for-themselves/)
+- [vinka new song 2023 mp3 download](https://music.allwomenstalk.com/best-music-videos-to-watch-to-lift-your-mood/)
 - [singing sensations](https://music.allwomenstalk.com/youtube-singing-sensations-who-deserve-more-praise/)
 - [band neighbourhood](https://music.allwomenstalk.com/epic-performances-by-the-neighbourhood/)
-- [vinka new song 2023 mp3 download](https://music.allwomenstalk.com/best-music-videos-to-watch-to-lift-your-mood/)
-- [music festivals 2014](https://music.allwomenstalk.com/music-festivals-for-for-your-hit-list/)
 - [black phillip song](https://music.allwomenstalk.com/songs-from-phillip-phillips-that-i-always-have-on-repeat/)
-- [7 Excellent Motivational and up-Lifting Songs ...](https://lifestyle.allwomenstalk.com/motivational-up-lifting-songs/)
-- [7 Great Albums to Hear ...](https://allwomenstalk.com/7-great-albums-to-hear/)
+- [patrick stump taylor swift](https://celebs.allwomenstalk.com/hilarious-videos-of-taylor-swift-dancing/)
+- [music festivals 2014](https://music.allwomenstalk.com/music-festivals-for-for-your-hit-list/)
+- [different type of music](https://music.allwomenstalk.com/types-of-music-to-suit-every-mood/)
+- [7 Excellent Motivational and up-Lifting Songs](https://lifestyle.allwomenstalk.com/motivational-up-lifting-songs/)
+- [7 Great Albums to Hear](https://allwomenstalk.com/7-great-albums-to-hear/)
 
 ## Site Information
 

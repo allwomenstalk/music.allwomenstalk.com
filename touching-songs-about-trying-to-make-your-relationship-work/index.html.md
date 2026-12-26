@@ -1,12 +1,12 @@
 ---
-title: "7 Touching Songs about Trying to Make Your Relationship Work ..."
-description: "Just Give Me a Reason by P!nk and Nate Ruess; It’s Not over by Secondhand Serenade; Strong Enough to Bend by Tanya Tucker; We Need a Resolution by Aaliyah"
+title: "7 Touching Songs about Trying to Make Your Relationship Work"
+description: "Every relationship has rough patches, but only some couples are strong enough to get through them."
 url: "https://music.allwomenstalk.com/touching-songs-about-trying-to-make-your-relationship-work/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2024-08-02"
 ---
 
-# 7 Touching Songs about Trying to Make Your Relationship Work ...
+# 7 Touching Songs about Trying to Make Your Relationship Work
 
 Every relationship has rough patches, but only some couples are strong enough to get through them. Don't freak out if you're currently in a sticky situation with your boyfriend, because if he's the right one for you, you'll be able to find a way to make things work. Sure, it'll be hard, but isn't he worth the struggle? Here are some touching songs about trying to make your relationship work that'll reassure you things can change:
 
@@ -46,18 +46,18 @@ Don't waste your time crying when you could spend time trying to make things rig
 
 ## Related Posts
 
-- [angry playlist names](https://music.allwomenstalk.com/upset-angry-elated-a-spotify-playlist-fit-for-every-mood/)
 - [what is taylor swift favourite song](https://funny.allwomenstalk.com/what-your-favorite-taylor-swift-song-says-about-you/)
-- [when you like someone](https://music.allwomenstalk.com/songs-about-liking-someone-you-shouldnt/)
 - [song are you thinking about me](https://music.allwomenstalk.com/songs-that-will-make-you-think-about-life/)
 - [little mix lyrics power](https://music.allwomenstalk.com/empowering-songs-about-girl-power/)
 - [who sang the song so beautiful so elegant](https://music.allwomenstalk.com/listen-to-these-elegant-songs-to-feel-like-a-classy-lady/)
 - [life a happy song](https://music.allwomenstalk.com/songs-about-being-so-happy-in-love-it-hurts/)
+- [when you like someone](https://music.allwomenstalk.com/songs-about-liking-someone-you-shouldnt/)
 - [songs about showing up](https://music.allwomenstalk.com/love-is-just-around-the-corner-songs-about-that-special-someone-coming-along/)
-- [songs with word love](https://music.allwomenstalk.com/whats-the-definition-of-love-these-songs-explain-it-perfectly/)
 - [controversial video](https://music.allwomenstalk.com/of-the-most-controversial-music-videos-of-all-time/)
-- [8 Little Known Ways to Make a Relationship Work .....](https://allwomenstalk.com/8-little-known-ways-to-make-a-relationship-work/)
-- [7 Ways to Grow Closer to Someone You Love ...](https://allwomenstalk.com/7-ways-to-grow-closer-to-someone-you-love/)
+- [angry playlist names](https://music.allwomenstalk.com/upset-angry-elated-a-spotify-playlist-fit-for-every-mood/)
+- [songs with word love](https://music.allwomenstalk.com/whats-the-definition-of-love-these-songs-explain-it-perfectly/)
+- [8 Little Known Ways to Make a Relationship Work](https://allwomenstalk.com/8-little-known-ways-to-make-a-relationship-work/)
+- [7 Ways to Grow Closer to Someone You Love](https://allwomenstalk.com/7-ways-to-grow-closer-to-someone-you-love/)
 
 ## Site Information
 

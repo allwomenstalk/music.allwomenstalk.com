@@ -1,12 +1,12 @@
 ---
-title: "What's the Definition of Love? These Songs Explain It Perfectly ..."
-description: "Love Will Keep You up All Night by Backstreet Boys; Love is an Open Door from Frozen; The Power of Love by Huey Lewis and the News"
+title: "What's the Definition of Love? These Songs Explain It Perfectly"
+description: "Whether you've been single forever or are currently head over heels in love, it's difficult to explain the feeling."
 url: "https://music.allwomenstalk.com/whats-the-definition-of-love-these-songs-explain-it-perfectly/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2024-02-19"
 ---
 
-# What's the Definition of Love? These Songs Explain It Perfectly ...
+# What's the Definition of Love? These Songs Explain It Perfectly
 
 Whether you've been single forever or are currently head over heels in love, it's difficult to explain the feeling. When you're crazy about someone, your emotions are so strong that it's almost impossible to put them into words. Of course, that's why we listen to musicians. They use their lyrics and instruments to say what most of us struggle to explain. So if you're wondering what love really feels like, here are some songs that try to explain it:
 
@@ -42,18 +42,18 @@ Love is a funny thing. It's hard to explain, but one thing is obvious--it's a po
 
 ## Related Posts
 
-- [hottest singers right now](https://music.allwomenstalk.com/the-hottest-new-singers-you-need-to-hear-before-they-hit-it-big/)
-- [songs to post your boyfriend on instagram](https://music.allwomenstalk.com/dont-have-a-song-with-your-bf-yet-listen-to-these/)
-- [good songs for yoga](https://music.allwomenstalk.com/the-best-songs-to-do-yoga-and-meditate-to/)
-- [songs about not backing down](https://music.allwomenstalk.com/songs-to-listen-to-when-you-need-some-serious-motivation/)
 - [over and over song](https://music.allwomenstalk.com/let-the-music-heal-your-soul-songs-to-help-you-get-over-your-crush/)
 - [curvy hairy teen](https://music.allwomenstalk.com/this-ones-for-all-curvy-ladies-songs-about-curvy-being-sexy/)
 - [best summer beach songs](https://music.allwomenstalk.com/the-best-songs-about-summer-to-blast-at-the-beach/)
-- [best workout music playlist](https://music.allwomenstalk.com/time-to-update-your-gym-playlist-with-the-best-ever-workout-songs/)
+- [songs about not backing down](https://music.allwomenstalk.com/songs-to-listen-to-when-you-need-some-serious-motivation/)
+- [hottest singers right now](https://music.allwomenstalk.com/the-hottest-new-singers-you-need-to-hear-before-they-hit-it-big/)
+- [songs to post your boyfriend on instagram](https://music.allwomenstalk.com/dont-have-a-song-with-your-bf-yet-listen-to-these/)
 - [list of uk festivals](https://music.allwomenstalk.com/the-ultimate-list-of-music-festivals/)
 - [اغنيه بطمن عليك](https://music.allwomenstalk.com/songs-thatll-remind-you-itll-all-be-okay/)
-- [15 Great Songs about Long Distance Love ...](https://allwomenstalk.com/9-great-songs-about-long-distance-love/)
-- [10 Worst Love Songs of All Time ...](https://love.allwomenstalk.com/worst-love-songs-of-all-time/)
+- [best workout music playlist](https://music.allwomenstalk.com/time-to-update-your-gym-playlist-with-the-best-ever-workout-songs/)
+- [good songs for yoga](https://music.allwomenstalk.com/the-best-songs-to-do-yoga-and-meditate-to/)
+- [15 Great Songs about Long Distance Love](https://allwomenstalk.com/9-great-songs-about-long-distance-love/)
+- [10 Worst Love Songs of All Time](https://love.allwomenstalk.com/worst-love-songs-of-all-time/)
 
 ## Site Information
 

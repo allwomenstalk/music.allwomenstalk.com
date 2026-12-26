@@ -1,12 +1,12 @@
 ---
-title: "7 Songs by Lee MacDougall That You Have to Listen to ..."
-description: "All the Wrong Places; Joanna; The Star Hotel; London in the Summer; A Girl in New York"
+title: "7 Songs by Lee MacDougall That You Have to Listen to"
+description: "There are some songs by Lee MacDougall that are just brilliant. I love this up-and-coming artist for his catchy rhythms, great lyrics and versatility."
 url: "https://music.allwomenstalk.com/songs-by-lee-macdougall-that-you-have-to-listen-to/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Songs by Lee MacDougall That You Have to Listen to ...
+# 7 Songs by Lee MacDougall That You Have to Listen to
 
 There are some songs by Lee MacDougall that are just brilliant. I love this up-and-coming artist for his catchy rhythms, great lyrics and versatility. He doesn’t sing about the same topic over and over again which I like. Check out these songs by Lee MacDougall and you might just find yourself singing along in no time!
 
@@ -42,18 +42,18 @@ Lee MacDougall is a talented artist you should definitely check out. His songs a
 
 ## Related Posts
 
-- [songs by bowling for soup](https://funny.allwomenstalk.com/bowling-for-soup-songs-that-guarantee-a-laugh/)
-- [lead singer of twisted sister](https://music.allwomenstalk.com/shock-rockers-who-spark-controversy/)
-- [does rolling stone magazine still exist](https://music.allwomenstalk.com/music-magazines-to-read-for-the-latest-scoop/)
-- [new albums 2014](https://music.allwomenstalk.com/most-anticipated-albums-of-2014/)
 - [songs that help you study](https://music.allwomenstalk.com/songs-to-keep-you-focused-while-studying/)
-- [chick flick films](https://music.allwomenstalk.com/chick-flick-movie-soundtracks-you-need-on-your-ipod/)
+- [does rolling stone magazine still exist](https://music.allwomenstalk.com/music-magazines-to-read-for-the-latest-scoop/)
+- [lead singer of twisted sister](https://music.allwomenstalk.com/shock-rockers-who-spark-controversy/)
+- [hard core workout](https://music.allwomenstalk.com/hardcore-rock-songs-to-workout-to/)
 - [unique wedding song](https://music.allwomenstalk.com/romantic-wedding-songs-that-will-give-you-goosebumps/)
 - [new blues station on pandora](https://apps.allwomenstalk.com/amazing-pandora-stations-you-probably-dont-know-about/)
+- [new albums 2014](https://music.allwomenstalk.com/most-anticipated-albums-of-2014/)
+- [chick flick films](https://music.allwomenstalk.com/chick-flick-movie-soundtracks-you-need-on-your-ipod/)
 - [00s albums](https://music.allwomenstalk.com/of-the-most-influential-pop-albums-released-in-the-00s/)
-- [hard core workout](https://music.allwomenstalk.com/hardcore-rock-songs-to-workout-to/)
-- [7 Songs I like ...](https://allwomenstalk.com/7-songs-i-like/)
-- [7 Great Albums to Hear ...](https://allwomenstalk.com/7-great-albums-to-hear/)
+- [songs by bowling for soup](https://funny.allwomenstalk.com/bowling-for-soup-songs-that-guarantee-a-laugh/)
+- [7 Songs I like](https://allwomenstalk.com/7-songs-i-like/)
+- [7 Great Albums to Hear](https://allwomenstalk.com/7-great-albums-to-hear/)
 
 ## Site Information
 

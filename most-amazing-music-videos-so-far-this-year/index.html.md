@@ -1,12 +1,12 @@
 ---
-title: "Watch the Year's Most Amazing Music Videos (so Far) ..."
-description: "Paramore - Ain’t It Fun; Sia - Chandelier; Sigma Ft. Paloma Faith - Changing; Echosmith - Cool Kids; Ed Sheeran - Thinking out Loud"
+title: "Watch the Year's Most Amazing Music Videos (so Far)"
+description: "This year has been so great for amazing music videos - there are so many bands getting creative and coming up with some really wonderful, quirky ideas."
 url: "https://music.allwomenstalk.com/most-amazing-music-videos-so-far-this-year/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# Watch the Year's Most Amazing Music Videos \(so Far\) ...
+# Watch the Year's Most Amazing Music Videos \(so Far\)
 
 This year has been so great for amazing music videos - there are so many bands getting creative and coming up with some really wonderful, quirky ideas. Though is seems like the era music videos is coming to a close, it’s still fun to take notice of them every once in a while, and some, like the ones below, really shouldn’t be ignored. These are my top 7 amazing music videos from this year (so far!)
 
@@ -44,16 +44,16 @@ I for one love watching music videos, and seeing the way different directors int
 
 - [1989 best songs taylor swift](https://music.allwomenstalk.com/songs-from-taylor-swifts-youll-absolutely-love/)
 - [songs inspired by other songs](https://music.allwomenstalk.com/famous-songs-inspired-by-celebrities/)
-- [marina and the diamonds new album](https://music.allwomenstalk.com/reasons-to-be-excited-about-the-new-album-from-marina-and-the-diamonds/)
-- [husband and wife duo singers](https://music.allwomenstalk.com/husband-and-wife-duo-cover-the-years-top-hits-in-enchanting-medley/)
 - [1989 album covers](https://music.allwomenstalk.com/this-mash-up-cover-of-taylor-swifts-entire-album-is-awesome/)
 - [song remakes](https://music.allwomenstalk.com/song-remakes-that-are-so-much-better-than-the-original/)
 - [best new indie bands](https://music.allwomenstalk.com/awesome-new-indie-bands-you-should-be-listening-to/)
-- [waitresses christmas wrapping lyrics](https://music.allwomenstalk.com/classic-christmas-songs-to-make-you-merry/)
 - [heavy metal gandalf](https://music.allwomenstalk.com/this-lord-of-the-rings-star-just-released-a-heavy-metal-christmas-single/)
+- [husband and wife duo singers](https://music.allwomenstalk.com/husband-and-wife-duo-cover-the-years-top-hits-in-enchanting-medley/)
+- [marina and the diamonds new album](https://music.allwomenstalk.com/reasons-to-be-excited-about-the-new-album-from-marina-and-the-diamonds/)
+- [waitresses christmas wrapping lyrics](https://music.allwomenstalk.com/classic-christmas-songs-to-make-you-merry/)
 - [songs when you need a good cry](https://music.allwomenstalk.com/songs-to-listen-to-when-you-need-a-good-cry/)
-- [8 Surprising Music Video Stars ...](https://celebs.allwomenstalk.com/surprising-music-video-stars/)
-- [Music to Our Eyes ...](https://allwomenstalk.com/music-to-our-eyes/)
+- [8 Surprising Music Video Stars](https://celebs.allwomenstalk.com/surprising-music-video-stars/)
+- [Music to Our Eyes](https://allwomenstalk.com/music-to-our-eyes/)
 
 ## Site Information
 

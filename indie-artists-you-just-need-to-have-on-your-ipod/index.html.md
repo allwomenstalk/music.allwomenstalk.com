@@ -1,12 +1,12 @@
 ---
-title: "7 Indie Artists You Just Need to Have on Your IPod ..."
-description: "Little Green Cars; The 1975; Angus & Julia Stone; Everything Everything; The Popopopops"
+title: "7 Indie Artists You Just Need to Have on Your IPod"
+description: "The world of indie artists is my happy place. I’m not one of those fans who never want their favorite band to go mainstream (aren’t they just annoying?)"
 url: "https://music.allwomenstalk.com/indie-artists-you-just-need-to-have-on-your-ipod/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Indie Artists You Just Need to Have on Your IPod ...
+# 7 Indie Artists You Just Need to Have on Your IPod
 
 The world of indie artists is my happy place. I’m not one of those fans who never want their favorite band to go mainstream (aren’t they just annoying?) but, I do take pleasure in knowing that an off-the-radar band is all mine until they take off. Take a look at some amazing indie artists that deserve a spot on your iPod! You’ll be jamming out to them for days, I promise you.
 
@@ -42,18 +42,18 @@ That sums up the list for indie artists you just need to have on your iPod! Don�
 
 ## Related Posts
 
+- [7 Amazing British Artists That You'll Fall in Love with](https://music.allwomenstalk.com/amazing-british-artists-that-youll-fall-in-love-with/)
+- [7 Classic Beatles Songs That Helped Reinvent the Music Industry](https://music.allwomenstalk.com/classic-beatles-songs-that-helped-reinvent-the-music-industry/)
+- [7 Festive Holiday Soundtracks to Get You in the Mood](https://music.allwomenstalk.com/festive-holiday-soundtracks-to-get-you-in-the-mood/)
 - [sibling musicians](https://music.allwomenstalk.com/sibling-music-groups-that-are-insanely-talented/)
-- [7 Must-See Concerts in 2014 ...](https://music.allwomenstalk.com/must-see-concerts-in/)
-- [7 Awesome New Bands You Should Be Listening to Rig...](https://music.allwomenstalk.com/awesome-new-bands-you-should-be-listening-to-right-now/)
-- [7 Amazing British Artists That You'll Fall in Love...](https://music.allwomenstalk.com/amazing-british-artists-that-youll-fall-in-love-with/)
-- [king charles singer](https://music.allwomenstalk.com/incredible-uk-artists-that-i-cant-stop-listening-to/)
+- [7 Songs from the '90s We Still Love](https://music.allwomenstalk.com/songs-from-the-90s-we-still-love/)
 - [learn about classical music](https://music.allwomenstalk.com/best-ways-to-learn-about-classical-music/)
-- [7 Classic Beatles Songs That Helped Reinvent the M...](https://music.allwomenstalk.com/classic-beatles-songs-that-helped-reinvent-the-music-industry/)
-- [7 Festive Holiday Soundtracks to Get You in the Mo...](https://music.allwomenstalk.com/festive-holiday-soundtracks-to-get-you-in-the-mood/)
-- [7 Songs from the '90s We Still Love ...](https://music.allwomenstalk.com/songs-from-the-90s-we-still-love/)
-- [7 Things to Expect from Miley's Bangerz Tour ...](https://music.allwomenstalk.com/things-to-expect-from-mileys-bangerz-tour/)
-- [7 Brilliant Songwriters ...](https://allwomenstalk.com/brilliant-songwriters/)
-- [7 Amazing Indie Bands That Should Be in Your Ipod ...](https://music.allwomenstalk.com/amazing-indie-bands-that-should-be-in-your-ipod-right-now/)
+- [7 Awesome New Bands You Should Be Listening to Right Now](https://music.allwomenstalk.com/awesome-new-bands-you-should-be-listening-to-right-now/)
+- [7 Things to Expect from Miley's Bangerz Tour](https://music.allwomenstalk.com/things-to-expect-from-mileys-bangerz-tour/)
+- [7 Must-See Concerts in 2014](https://music.allwomenstalk.com/must-see-concerts-in/)
+- [king charles singer](https://music.allwomenstalk.com/incredible-uk-artists-that-i-cant-stop-listening-to/)
+- [7 Brilliant Songwriters](https://allwomenstalk.com/brilliant-songwriters/)
+- [7 Amazing Indie Bands That Should Be in Your Ipod Right Now](https://music.allwomenstalk.com/amazing-indie-bands-that-should-be-in-your-ipod-right-now/)
 
 ## Site Information
 

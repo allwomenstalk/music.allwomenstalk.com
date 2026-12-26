@@ -1,12 +1,12 @@
 ---
-title: "11 Top Hits from 1994 We Are Still Listening to Today ..."
-description: "The Sign – Ace of Base; I’ll Make Love to You – Boyz II Men; Hero – Mariah Carey; Regulate – Warren G Feat Nate Dogg; Baby, I Love Your Way – Big Mountain"
+title: "11 Top Hits from 1994 We Are Still Listening to Today"
+description: "There are so many amazing top hits from 1994. It’s hard to believe these tracks came out 20 years ago!"
 url: "https://music.allwomenstalk.com/top-hits-from-we-are-still-listening-to-today/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 11 Top Hits from 1994 We Are Still Listening to Today ...
+# 11 Top Hits from 1994 We Are Still Listening to Today
 
 There are so many amazing top hits from 1994. It’s hard to believe these tracks came out 20 years ago! Many of the songs on this list are still getting radio time and are making appearances in movies and television to this day. Here are 11 top hits from 1994 that still get us excited!
 
@@ -60,16 +60,16 @@ Listening to all of these songs really takes me back. I love '90s music and thes
 
 - [top james bond theme songs](https://music.allwomenstalk.com/best-james-bond-theme-songs/)
 - [retro soundtrack](https://music.allwomenstalk.com/songs-with-a-retro-feel-to-take-you-back-in-time/)
-- [let it go parodies](https://music.allwomenstalk.com/song-parodies-to-brighten-your-day/)
-- [songs for the spring](https://music.allwomenstalk.com/unique-songs-to-dance-to-this-spring/)
-- [rixton speakerphone](https://music.allwomenstalk.com/incredible-live-performances-by-rixton-thatll-make-you-a-fan/)
-- [unpopular artist](https://music.allwomenstalk.com/lesser-known-singers-you-need-to-check-out/)
-- [breakup songs for guys](https://music.allwomenstalk.com/upbeat-songs-to-help-you-get-over-a-guy/)
-- [qp6jdlqf23g -site:youtube.com](https://music.allwomenstalk.com/most-inspirational-rock-songs-ever/)
 - [disney villains singing](https://music.allwomenstalk.com/songs-sung-by-disney-villains-we-cant-help-but-love/)
 - [listen to classical music while sleeping](https://music.allwomenstalk.com/reasons-you-should-listen-to-classical-music/)
-- [10 Top Bands to Listen to ...](https://allwomenstalk.com/top-10-bands-to-listen-to/)
-- [9 Awesome Oldies Songs ...](https://allwomenstalk.com/9-awesome-oldies-songs/)
+- [qp6jdlqf23g -site:youtube.com](https://music.allwomenstalk.com/most-inspirational-rock-songs-ever/)
+- [unpopular artist](https://music.allwomenstalk.com/lesser-known-singers-you-need-to-check-out/)
+- [breakup songs for guys](https://music.allwomenstalk.com/upbeat-songs-to-help-you-get-over-a-guy/)
+- [songs for the spring](https://music.allwomenstalk.com/unique-songs-to-dance-to-this-spring/)
+- [let it go parodies](https://music.allwomenstalk.com/song-parodies-to-brighten-your-day/)
+- [rixton speakerphone](https://music.allwomenstalk.com/incredible-live-performances-by-rixton-thatll-make-you-a-fan/)
+- [10 Top Bands to Listen to](https://allwomenstalk.com/top-10-bands-to-listen-to/)
+- [9 Awesome Oldies Songs](https://allwomenstalk.com/9-awesome-oldies-songs/)
 
 ## Site Information
 

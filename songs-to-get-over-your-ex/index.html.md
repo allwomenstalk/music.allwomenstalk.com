@@ -1,12 +1,12 @@
 ---
-title: "Songs to Help You Get over Your Ex ..."
-description: "Someone like You by Adele; I Will Survive by Gloria Gaynor; Stronger by Britney Spears; It’s Not Right but It’s Okay by Whitney Houston"
+title: "Songs to Help You Get over Your Ex"
+description: "Breakups are lousy."
 url: "https://music.allwomenstalk.com/songs-to-get-over-your-ex/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2022-01-14"
 ---
 
-# Songs to Help You Get over Your Ex ...
+# Songs to Help You Get over Your Ex
 
 Breakups are lousy. You can sit and wallow in your sadness for a while because everyone deserves to be self-pitying sometimes, but then as Taylor says, it’s time to “shake it off”. It’s time to listen to some songs that will help drag you back from your misery and get you ready to get back on the love train or embrace singledom for a while.
 
@@ -134,18 +134,18 @@ Your turn now ladies. Pitch in with your favorites.
 
 ## Related Posts
 
-- [leave him alone he'll come back](https://love.allwomenstalk.com/how-to-handle-the-ex-that-wont-leave-your-bf-alone/)
-- [funny break up cakes](https://love.allwomenstalk.com/use-these-cakes-to-break-up-with-your-boyfriend/)
-- [how many breakups happen a day](https://love.allwomenstalk.com/how-to-keep-your-relationship-strong-during-the-season-of-breakups/)
-- [short story alcohol](https://love.allwomenstalk.com/short-story-exes-and-alcohol/)
-- [best breakup lines](https://love.allwomenstalk.com/what-cliche-breakup-lines-really-mean/)
+- [matures ex](https://love.allwomenstalk.com/how-to-be-a-mature-ex-girlfriend/)
 - [break up mantra](https://love.allwomenstalk.com/breakup-mantras-that-will-help-you-move-on/)
+- [how many breakups happen a day](https://love.allwomenstalk.com/how-to-keep-your-relationship-strong-during-the-season-of-breakups/)
+- [leave him alone he'll come back](https://love.allwomenstalk.com/how-to-handle-the-ex-that-wont-leave-your-bf-alone/)
+- [loreal le stylo smoky eye spark](https://love.allwomenstalk.com/rules-to-follow-when-getting-back-with-an-ex/)
+- [short story alcohol](https://love.allwomenstalk.com/short-story-exes-and-alcohol/)
 - [missing an ex](https://love.allwomenstalk.com/things-you-wont-miss-about-your-ex-once-hes-gone/)
 - [message for a friend going through a breakup](https://lifestyle.allwomenstalk.com/dealing-with-the-devastation-of-a-friend-breakup/)
-- [matures ex](https://love.allwomenstalk.com/how-to-be-a-mature-ex-girlfriend/)
-- [loreal le stylo smoky eye spark](https://love.allwomenstalk.com/rules-to-follow-when-getting-back-with-an-ex/)
-- [9 Ways to Get over Your Ex in a Week ...](https://love.allwomenstalk.com/ways-to-get-over-your-ex-in-a-week/)
-- [10 Songs to Get You through a Breakup ...](https://love.allwomenstalk.com/songs-to-get-you-through-a-breakup/)
+- [funny break up cakes](https://love.allwomenstalk.com/use-these-cakes-to-break-up-with-your-boyfriend/)
+- [best breakup lines](https://love.allwomenstalk.com/what-cliche-breakup-lines-really-mean/)
+- [9 Ways to Get over Your Ex in a Week](https://love.allwomenstalk.com/ways-to-get-over-your-ex-in-a-week/)
+- [10 Songs to Get You through a Breakup](https://love.allwomenstalk.com/songs-to-get-you-through-a-breakup/)
 
 ## Site Information
 

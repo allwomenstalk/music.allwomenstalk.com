@@ -1,12 +1,12 @@
 ---
-title: "7 Powerful and Anthemic Songs from Queens of Soul ..."
-description: "Aretha Franklin – Respect; Whitney Houston – I Will Always Love You; Dionne Warwick – I Say a Little Prayer; Diana Ross – Ain’t No Mountain High Enough"
+title: "7 Powerful and Anthemic Songs from Queens of Soul"
+description: "Ah, the Queens of Soul! How worthy they are of their titles."
 url: "https://music.allwomenstalk.com/powerful-and-anthemic-songs-from-queens-of-soul/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2022-07-28"
 ---
 
-# 7 Powerful and Anthemic Songs from Queens of Soul ...
+# 7 Powerful and Anthemic Songs from Queens of Soul
 
 Ah, the Queens of Soul! How worthy they are of their titles. Some of them pushed the boundaries of soul music while others bring a modern energy, reinventing the genre so it remains timeless. Whatever their decade, however, the Queens of Soul have produced some anthemic songs we just don’t forget!
 
@@ -56,18 +56,18 @@ What do you think? Are these brilliant ladies deserving of their title as Queens
 
 ## Related Posts
 
-- [breakup empowerment songs](https://music.allwomenstalk.com/songs-to-cry-your-eyes-out-to-after-a-breakup/)
-- [7 vs wild intro song](https://music.allwomenstalk.com/bad-girl-songs-to-celebrate-your-wild-side/)
-- [pick me song](https://music.allwomenstalk.com/happy-disney-songs-for-when-you-need-a-pick-me-up/)
-- [significant othee](https://music.allwomenstalk.com/ingenious-songs-based-on-video-games/)
-- [songs with phone in the title](https://music.allwomenstalk.com/songs-about-the-telephone-that-will-make-you-want-to-call/)
-- [eminem singing](https://music.allwomenstalk.com/relatable-and-inspirational-eminem-songs-to-listen-to/)
-- [cheating love songs](https://music.allwomenstalk.com/songs-about-cheating-that-capture-the-emotions-perfectly/)
-- [band owl city](https://music.allwomenstalk.com/best-owl-city-songs-im-obsessed-with/)
 - [david guetta shoes](https://music.allwomenstalk.com/energetic-songs-by-david-guetta-that-will-keep-you-on-your-feet/)
+- [pick me song](https://music.allwomenstalk.com/happy-disney-songs-for-when-you-need-a-pick-me-up/)
+- [breakup empowerment songs](https://music.allwomenstalk.com/songs-to-cry-your-eyes-out-to-after-a-breakup/)
+- [songs with phone in the title](https://music.allwomenstalk.com/songs-about-the-telephone-that-will-make-you-want-to-call/)
+- [significant othee](https://music.allwomenstalk.com/ingenious-songs-based-on-video-games/)
 - [faith hill married to garth brooks](https://celebs.allwomenstalk.com/country-music-love-stories-that-are-aww-worthy/)
-- [7 Excellent Motivational and up-Lifting Songs ...](https://lifestyle.allwomenstalk.com/motivational-up-lifting-songs/)
-- [7 Amazing Adele's Love Songs ...](https://celebs.allwomenstalk.com/amazing-adeles-love-songs/)
+- [cheating love songs](https://music.allwomenstalk.com/songs-about-cheating-that-capture-the-emotions-perfectly/)
+- [7 vs wild intro song](https://music.allwomenstalk.com/bad-girl-songs-to-celebrate-your-wild-side/)
+- [band owl city](https://music.allwomenstalk.com/best-owl-city-songs-im-obsessed-with/)
+- [eminem singing](https://music.allwomenstalk.com/relatable-and-inspirational-eminem-songs-to-listen-to/)
+- [7 Excellent Motivational and up-Lifting Songs](https://lifestyle.allwomenstalk.com/motivational-up-lifting-songs/)
+- [7 Amazing Adele's Love Songs](https://celebs.allwomenstalk.com/amazing-adeles-love-songs/)
 
 ## Site Information
 

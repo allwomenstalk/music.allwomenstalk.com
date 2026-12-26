@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing Hardcore Rock Songs to Get You Motivated ..."
-description: "Best of You by Foo Fighters; Paradise City by Guns N’ Roses; Enter Sandman by Metallica; Runnin’ with the Devil by Van Halen; Back in Black by AC/DC"
+title: "7 Amazing Hardcore Rock Songs to Get You Motivated"
+description: "When it comes to hardcore rock songs, I know plenty of music lovers out there who simply cannot handle this kind of music."
 url: "https://music.allwomenstalk.com/amazing-hardcore-rock-songs-to-get-you-motivated/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2022-08-02"
 ---
 
-# 7 Amazing Hardcore Rock Songs to Get You Motivated ...
+# 7 Amazing Hardcore Rock Songs to Get You Motivated
 
 When it comes to hardcore rock songs, I know plenty of music lovers out there who simply cannot handle this kind of music. But if you are into intense guitar solos and a little screaming in the chorus as much as I am, I’m sure you will love this list. When you’re trying to get yourself pumped up and motivated, whether it is for a test, a first date or just a daily workout, it’s not always easy, especially when you have had a long and tiring day. One of the best ways to get you pumped up for these sorts of things is to plug in some music and tune out. My go-to genre is always hardcore rock songs, and here are some of my favorites that always get me motivated. Let’s see if they also work for you!
 
@@ -56,18 +56,18 @@ I have carefully compiled this list of hardcore rock songs in the hopes that oth
 
 ## Related Posts
 
-- [the saddest song](https://music.allwomenstalk.com/popular-and-beautiful-songs-that-touch-your-soul/)
-- [stylish music for video](https://music.allwomenstalk.com/super-cool-hipster-music-videos-thatll-brighten-your-day/)
-- [the best of the 80's](https://music.allwomenstalk.com/best-one-hit-wonders-of-the-80s-that-you-will-never-forget/)
-- [most popular indie bands](https://music.allwomenstalk.com/awesome-indie-bands-worth-listening-to-this-summer/)
-- [songs to sing in birthday party](https://music.allwomenstalk.com/songs-to-play-at-your-next-birthday-party/)
-- [uncommon lullabies](https://music.allwomenstalk.com/cool-alternative-lullabies-your-little-one-will-love/)
-- [heavy metal wedding songs](https://music.allwomenstalk.com/heavy-metal-songs-that-will-have-you-rocking-out-to-your-next-workout/)
-- [sad 90s rock songs](https://music.allwomenstalk.com/nostalgic-90s-college-rock-songs-that-take-you-back-in-time/)
 - [funny wake up song lyrics](https://music.allwomenstalk.com/funny-songs-with-humorous-lyrics-that-will-make-you-laugh/)
+- [heavy metal wedding songs](https://music.allwomenstalk.com/heavy-metal-songs-that-will-have-you-rocking-out-to-your-next-workout/)
+- [uncommon lullabies](https://music.allwomenstalk.com/cool-alternative-lullabies-your-little-one-will-love/)
+- [songs to sing in birthday party](https://music.allwomenstalk.com/songs-to-play-at-your-next-birthday-party/)
+- [most popular indie bands](https://music.allwomenstalk.com/awesome-indie-bands-worth-listening-to-this-summer/)
+- [the best of the 80's](https://music.allwomenstalk.com/best-one-hit-wonders-of-the-80s-that-you-will-never-forget/)
+- [stylish music for video](https://music.allwomenstalk.com/super-cool-hipster-music-videos-thatll-brighten-your-day/)
+- [the saddest song](https://music.allwomenstalk.com/popular-and-beautiful-songs-that-touch-your-soul/)
+- [sad 90s rock songs](https://music.allwomenstalk.com/nostalgic-90s-college-rock-songs-that-take-you-back-in-time/)
 - [best workout pump up songs](https://music.allwomenstalk.com/songs-to-pump-up-your-workout-playlist/)
-- [Exercise Music: 9 New Workout Songs to Boost Your ...](https://health.allwomenstalk.com/exercise-music-new-workout-songs-to-boost-your-energy/)
-- [7 Songs for Working out ...](https://allwomenstalk.com/7-songs-for-working-out/)
+- [Exercise Music: 9 New Workout Songs to Boost Your Energy](https://health.allwomenstalk.com/exercise-music-new-workout-songs-to-boost-your-energy/)
+- [7 Songs for Working out](https://allwomenstalk.com/7-songs-for-working-out/)
 
 ## Site Information
 

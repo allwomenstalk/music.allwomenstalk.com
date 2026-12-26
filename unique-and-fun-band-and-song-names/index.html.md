@@ -1,12 +1,12 @@
 ---
-title: "7 Unique and Fun Band and Song Names ..."
-description: "Gorillaz; Imagine Dragons; *NSYNC; Vampire Weekend; The Goo Goo Dolls"
+title: "7 Unique and Fun Band and Song Names"
+description: "Have you ever wondered where certain band and song names came from? I swear my friend L was a rock/funk musician in a previous life."
 url: "https://music.allwomenstalk.com/unique-and-fun-band-and-song-names/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Unique and Fun Band and Song Names ...
+# 7 Unique and Fun Band and Song Names
 
 Have you ever wondered where certain band and song names came from? I swear my friend L was a rock/funk musician in a previous life. I say this because she's practically a bottomless pit of information. For instance, she told me that the band Cheap Trick found their name when they asked a Ouija board for suggestions. She also said that Toad the Wet Sprocket is a Monty Python reference, Green Day is slang for a day spent smoking pot and Bono's name comes from a hearing aid store in Dublin. Cool. I'm not going to go into the origins of all of the weird band and song names I've heard because that would take forever, but here are some of my favorites.
 
@@ -56,18 +56,18 @@ What are some of your favorite band and song names? Do you know of any cool stor
 
 ## Related Posts
 
-- [the most live](https://music.allwomenstalk.com/incredible-live-performances-from-panic-at-the-disco/)
-- [ladies night songs playlist](https://music.allwomenstalk.com/amazing-songs-for-girls-night/)
-- [songs about positive body image](https://music.allwomenstalk.com/body-positive-songs-that-will-make-you-feel-gorgeous/)
-- [indie arie boyfriend](https://music.allwomenstalk.com/empowering-songs-from-india-arie/)
-- [no change of heart a change in me](https://music.allwomenstalk.com/broadway-songs-that-are-relatable/)
-- [meaningful country songs](https://music.allwomenstalk.com/inspirational-country-songs-for-when-youre-feeling-down/)
-- [the phoenix fob lyrics](https://music.allwomenstalk.com/fall-out-boy-lyrics-thatll-never-get-old/)
 - [wer singt das lied](https://music.allwomenstalk.com/realizations-from-natasha-bedingfields-unwritten/)
+- [ladies night songs playlist](https://music.allwomenstalk.com/amazing-songs-for-girls-night/)
+- [meaningful country songs](https://music.allwomenstalk.com/inspirational-country-songs-for-when-youre-feeling-down/)
+- [the most live](https://music.allwomenstalk.com/incredible-live-performances-from-panic-at-the-disco/)
 - [funny songs adult](https://funny.allwomenstalk.com/silly-songs-about-not-wanting-to-grow-up/)
+- [indie arie boyfriend](https://music.allwomenstalk.com/empowering-songs-from-india-arie/)
+- [the phoenix fob lyrics](https://music.allwomenstalk.com/fall-out-boy-lyrics-thatll-never-get-old/)
+- [no change of heart a change in me](https://music.allwomenstalk.com/broadway-songs-that-are-relatable/)
 - [yiruma family](https://music.allwomenstalk.com/piano-ballads-from-yiruma-thatll-put-your-mind-at-ease/)
-- [7 Great Country Songs ...](https://allwomenstalk.com/7-great-country-songs/)
-- [7 Awesome Christmas Songs ...](https://allwomenstalk.com/7-awesome-christmas-songs/)
+- [songs about positive body image](https://music.allwomenstalk.com/body-positive-songs-that-will-make-you-feel-gorgeous/)
+- [7 Great Country Songs](https://allwomenstalk.com/7-great-country-songs/)
+- [7 Awesome Christmas Songs](https://allwomenstalk.com/7-awesome-christmas-songs/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "The Top 10 Rock Songs for Every Stage of Heartbreak ..."
-description: "“Cornerstone” by Arctic Monkeys; “Give in” by the Bravery; “Kiss This” by the Struts; “Hero Takes a Fall” by the Bangles; “Back to Black” by Amy Winehouse"
+title: "The Top 10 Rock Songs for Every Stage of Heartbreak"
+description: "There are rock songs for every stage of a breakup ."
 url: "https://music.allwomenstalk.com/rock-songs-for-every-stage-of-a-breakup/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-22"
 ---
 
-# The Top 10 Rock Songs for Every Stage of Heartbreak ...
+# The Top 10 Rock Songs for Every Stage of Heartbreak
 
 There are **rock songs for every stage of a breakup**. As cool, cosmopolitan, and, most importantly, kick ass girls who rock, we’ve all gone through our share of heartbreaks and heartaches. Whether it was that boy you thought you were gonna marry some day, that girl who ticked off every box for you, or even someone you had six passionate months with, when they break it off, no matter how strong we are, it sucks!
 
@@ -66,18 +66,18 @@ This song revels in moving forward and leaving something that was never meant to
 
 ## Related Posts
 
+- [motivation playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-3/)
+- [motivation music playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-4/)
+- [christmas songs nostalgic](https://music.allwomenstalk.com/christmas-songs-from-your-childhood/)
+- [less popular christmas songs](https://music.allwomenstalk.com/non-cheesy-christmas-playlist/)
 - [hot artists](https://music.allwomenstalk.com/hot-artists-you-should-be-listening-to-right-now/)
 - [ed sheeran outfit inspo](https://music.allwomenstalk.com/review-of-ed-sheeran-concert-in-mumbai/)
-- [motivation playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-3/)
 - [exercise playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-5/)
-- [motivation music playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-4/)
-- [cardi old teeth](https://music.allwomenstalk.com/lyrics-to-bodak-yellow-explained/)
-- [christmas songs nostalgic](https://music.allwomenstalk.com/christmas-songs-from-your-childhood/)
-- [britney spears alle alben](https://music.allwomenstalk.com/my-ranking-of-britney-spears-albums/)
 - [side chick anthems](https://music.allwomenstalk.com/girl-power-anthems-2/)
-- [less popular christmas songs](https://music.allwomenstalk.com/non-cheesy-christmas-playlist/)
-- [10 Songs to Get You through a Breakup ...](https://love.allwomenstalk.com/songs-to-get-you-through-a-breakup/)
-- [8 Songs to Feel Better after a Break up ...](https://love.allwomenstalk.com/songs-to-feel-better-after-a-break-up/)
+- [cardi old teeth](https://music.allwomenstalk.com/lyrics-to-bodak-yellow-explained/)
+- [britney spears alle alben](https://music.allwomenstalk.com/my-ranking-of-britney-spears-albums/)
+- [10 Songs to Get You through a Breakup](https://love.allwomenstalk.com/songs-to-get-you-through-a-breakup/)
+- [8 Songs to Feel Better after a Break up](https://love.allwomenstalk.com/songs-to-feel-better-after-a-break-up/)
 
 ## Site Information
 

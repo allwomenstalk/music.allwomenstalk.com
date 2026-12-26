@@ -1,12 +1,12 @@
 ---
-title: "13 Classic Christmas Songs to Make You Merry ..."
-description: "The Christmas Song - Nat King Cole; White Christmas - Bing Crosby; Winter Wonderland - Michael Buble; Feliz Navidad - Jose Feliciano"
+title: "13 Classic Christmas Songs to Make You Merry"
+description: "Would the holidays be nearly as marvelous without the magic of Christmas music? I think not!"
 url: "https://music.allwomenstalk.com/classic-christmas-songs-to-make-you-merry/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-12-16"
 ---
 
-# 13 Classic Christmas Songs to Make You Merry ...
+# 13 Classic Christmas Songs to Make You Merry
 
 Would the holidays be nearly as marvelous without the magic of Christmas music? I think not! Every year, I make a new playlist chock full of classic Christmas songs and new tunes alike, and this year I'm sharing. Here's my holiday playlist, with a focus on the classics (and a few modern tunes at the end).
 
@@ -71,16 +71,16 @@ Which of these songs do you already have on your own Merry Xmas playlist? Is the
 
 - [songs when you need a good cry](https://music.allwomenstalk.com/songs-to-listen-to-when-you-need-a-good-cry/)
 - [monster mash banned](https://music.allwomenstalk.com/huge-pop-songs-that-you-wont-believe-were-banned/)
-- [family problems song](https://music.allwomenstalk.com/songs-to-help-you-deal-with-divorce-in-the-family/)
 - [taylor swift obsessed](https://music.allwomenstalk.com/this-mash-up-is-so-good-its-even-got-taylor-swift-obsessed/)
-- [runway fashion music](https://music.allwomenstalk.com/fabulous-songs-thatll-make-you-youll-feel-like-a-model/)
 - [new album releases 2015](https://music.allwomenstalk.com/hotly-anticipated-album-releases-in/)
 - [youtube most viewed music video](https://music.allwomenstalk.com/the-most-watched-music-videos-of-on-youtube/)
-- [best songs](https://music.allwomenstalk.com/best-songs-for-the-melancholy-soul/)
+- [family problems song](https://music.allwomenstalk.com/songs-to-help-you-deal-with-divorce-in-the-family/)
+- [The 10 Most Re-Tweeted Songs of 2014](https://music.allwomenstalk.com/the-most-re-tweeted-songs-of/)
 - [turning 15 songs](https://music.allwomenstalk.com/songs-that-are-turning-in/)
-- [The 10 Most Re-Tweeted Songs of 2014 ...](https://music.allwomenstalk.com/the-most-re-tweeted-songs-of/)
-- [Top 10 of My Enchantingly Entertaining Favorite Ch...](https://lifestyle.allwomenstalk.com/top-of-my-enchantingly-entertaining-favorite-christmas-songs/)
-- [7 Awesome Christmas Songs ...](https://allwomenstalk.com/7-awesome-christmas-songs/)
+- [best songs](https://music.allwomenstalk.com/best-songs-for-the-melancholy-soul/)
+- [runway fashion music](https://music.allwomenstalk.com/fabulous-songs-thatll-make-you-youll-feel-like-a-model/)
+- [Top 10 of My Enchantingly Entertaining Favorite Christmas Songs](https://lifestyle.allwomenstalk.com/top-of-my-enchantingly-entertaining-favorite-christmas-songs/)
+- [7 Awesome Christmas Songs](https://allwomenstalk.com/7-awesome-christmas-songs/)
 
 ## Site Information
 

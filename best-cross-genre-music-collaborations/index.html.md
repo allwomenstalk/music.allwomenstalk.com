@@ -1,12 +1,12 @@
 ---
-title: "7 Best Cross Genre Music Collaborations ..."
-description: "Aerosmith & Run-Dmc; Jay-Z & Linkin Park; Kid Cudi, MGMT, & Ratatat; Tim McGraw & Nelly; Florence Welch & a$ap Rocky"
+title: "7 Best Cross Genre Music Collaborations"
+description: "Do you want to know what to listen to when searching for the best cross genre music collaborations out there?"
 url: "https://music.allwomenstalk.com/best-cross-genre-music-collaborations/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2024-03-05"
 ---
 
-# 7 Best Cross Genre Music Collaborations ...
+# 7 Best Cross Genre Music Collaborations
 
 Do you want to know what to listen to when searching for the best cross genre music collaborations out there? I hope the answer is yes, because I have an awesome list for you! I mean, it’s safe to assume that we all like music, right? Now, what would be even better is if you could hear two of your favorite artists from different musical genres on the same song, right? What’s that you say? They already exist? Why, yes they do, and I have listed the best cross genre music collaborations that I like and hope you will too!
 
@@ -42,18 +42,18 @@ Whether you’re into hip-hop, country or pop, when these artists from different
 
 ## Related Posts
 
-- [alternative dance artists](https://music.allwomenstalk.com/talented-alternative-artists-worth-checking-out/)
 - [94.9 surf](https://music.allwomenstalk.com/awesome-pandora-stations-that-are-hip-and-happening/)
-- [good songs for a halloween playlist](https://music.allwomenstalk.com/songs-that-need-to-be-on-your-halloween-playlist/)
-- [songs for prank texting](https://music.allwomenstalk.com/famous-songs-that-send-a-bad-message/)
-- [inspirational song for students](https://music.allwomenstalk.com/amazing-music-videos-that-are-such-an-inspiration-for-all-of-us/)
-- [funny parodies of popular songs](https://music.allwomenstalk.com/best-youtube-channels-with-parodies-of-popular-songs/)
-- [dancetunes](https://music.allwomenstalk.com/of-my-all-time-favorite-dance-tunes/)
 - [best tv performances of all time](https://music.allwomenstalk.com/mesmerizing-tv-performances-by-musicians-in/)
-- [somgs about eating](https://music.allwomenstalk.com/songs-with-food-in-the-title/)
+- [funny parodies of popular songs](https://music.allwomenstalk.com/best-youtube-channels-with-parodies-of-popular-songs/)
+- [alternative dance artists](https://music.allwomenstalk.com/talented-alternative-artists-worth-checking-out/)
+- [songs for prank texting](https://music.allwomenstalk.com/famous-songs-that-send-a-bad-message/)
 - [holding on song](https://music.allwomenstalk.com/songs-about-holding-on-when-life-gets-rough/)
-- [7 Best Cross-over Vehicles ...](https://allwomenstalk.com/7-best-cross-over-vehicles/)
-- [7 Best Songs from Commercials ...](https://allwomenstalk.com/7-best-songs-from-commercials/)
+- [somgs about eating](https://music.allwomenstalk.com/songs-with-food-in-the-title/)
+- [dancetunes](https://music.allwomenstalk.com/of-my-all-time-favorite-dance-tunes/)
+- [inspirational song for students](https://music.allwomenstalk.com/amazing-music-videos-that-are-such-an-inspiration-for-all-of-us/)
+- [good songs for a halloween playlist](https://music.allwomenstalk.com/songs-that-need-to-be-on-your-halloween-playlist/)
+- [7 Best Cross-over Vehicles](https://allwomenstalk.com/7-best-cross-over-vehicles/)
+- [7 Best Songs from Commercials](https://allwomenstalk.com/7-best-songs-from-commercials/)
 
 ## Site Information
 

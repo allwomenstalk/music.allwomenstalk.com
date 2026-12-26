@@ -1,12 +1,12 @@
 ---
-title: "7 Awkward Songs You Should Never Sing in Public ..."
-description: "I Feel Pretty from West Side Story; She Don't Use Jelly by the Flaming Lips; What Does the Fox Say by Ylvis; Barbie Girl by Aqua"
+title: "7 Awkward Songs You Should Never Sing in Public"
+description: "Let's countdown the awkward songs you should never sing in public."
 url: "https://music.allwomenstalk.com/awkward-songs-you-should-never-sing-in-public/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2022-08-03"
 ---
 
-# 7 Awkward Songs You Should Never Sing in Public ...
+# 7 Awkward Songs You Should Never Sing in Public
 
 Let's countdown the awkward songs you should never sing in public. While these songs were fun for about the first month after their release, they have reached a point in time when you should enjoy them in the privacy of your own home. You can dance around and jam to this collection in your underwear if you want, but please keep it inside. Now, to prevent future backlash, let's review seven awkward songs you should never sing in public.
 
@@ -49,18 +49,18 @@ While there's a vast volume of songs that should remain inside the four walls of
 
 ## Related Posts
 
-- [diy pda](https://love.allwomenstalk.com/worst-places-for-pda/)
-- [what happens if you put nail polish on your skin](https://skincare.allwomenstalk.com/things-you-should-never-put-on-your-face/)
-- [7 Traits Cheaters Possess That You Should Watch ou...](https://love.allwomenstalk.com/traits-cheaters-possess-that-you-should-watch-out-for/)
-- [things you should never say to your teenage daught...](https://parenting.allwomenstalk.com/things-you-shouldnt-say-to-your-daughter/)
-- [meanest things to say to a guy](https://love.allwomenstalk.com/of-the-worst-things-your-guy-can-say/)
-- [couples making out in public](https://love.allwomenstalk.com/things-couples-shouldnt-do-in-public/)
 - [what not to wear on a date](https://fashion.allwomenstalk.com/things-not-to-wear-on-a-first-date/)
+- [couples making out in public](https://love.allwomenstalk.com/things-couples-shouldnt-do-in-public/)
+- [meanest things to say to a guy](https://love.allwomenstalk.com/of-the-worst-things-your-guy-can-say/)
 - [things considered cheating](https://love.allwomenstalk.com/tiny-things-that-count-as-cheating/)
+- [what happens if you put nail polish on your skin](https://skincare.allwomenstalk.com/things-you-should-never-put-on-your-face/)
 - [little things to get your boyfriend](https://love.allwomenstalk.com/frustrating-little-things-you-do-that-your-boyfriend-hates/)
 - [unhygienic things](https://health.allwomenstalk.com/unhygienic-things-you-do-every-day/)
-- [7 Things You Should Never Tell Your Kids ...](https://allwomenstalk.com/7-things-you-should-never-tell-your-kids/)
-- [7 Things Not to Say to Strangers ...](https://allwomenstalk.com/7-things-not-to-say-to-strangers/)
+- [diy pda](https://love.allwomenstalk.com/worst-places-for-pda/)
+- [things you should never say to your teenage daughter](https://parenting.allwomenstalk.com/things-you-shouldnt-say-to-your-daughter/)
+- [7 Traits Cheaters Possess That You Should Watch out for](https://love.allwomenstalk.com/traits-cheaters-possess-that-you-should-watch-out-for/)
+- [7 Things You Should Never Tell Your Kids](https://allwomenstalk.com/7-things-you-should-never-tell-your-kids/)
+- [7 Things Not to Say to Strangers](https://allwomenstalk.com/7-things-not-to-say-to-strangers/)
 
 ## Site Information
 

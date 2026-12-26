@@ -1,12 +1,12 @@
 ---
-title: "11 Jazzy Songs by Frank Sinatra That Truly Inspire Me ..."
-description: "I Won't Dance; Fly Me to the Moon; All or Nothing at All; That's Life; My Funny Valentine"
+title: "11 Jazzy Songs by Frank Sinatra That Truly Inspire Me"
+description: "When it comes to any of the songs by Frank Sinatra, many critics agree on the massive impact that his music had on the world."
 url: "https://music.allwomenstalk.com/jazzy-songs-by-frank-sinatra-that-truly-inspire-me/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 11 Jazzy Songs by Frank Sinatra That Truly Inspire Me ...
+# 11 Jazzy Songs by Frank Sinatra That Truly Inspire Me
 
 When it comes to any of the songs by Frank Sinatra, many critics agree on the massive impact that his music had on the world. In fact, the idea that Sinatra helped pave the way for artists today is mostly undisputed because of his outstanding vocal range. When comparing lists with both friends and strangers, I am always amazed by both the distinct differences and striking similarities between them. From what I've collected, most people grew up listening to popular hits "It Had to Be You", "I've Got You Under My Skin", "I'm a Fool to Want You" and "My Way". Ever since the day that I initially stumbled upon this legend, these inspiring songs by Frank Sinatra have effectively managed to both captivate and inspire me in multiple ways.
 
@@ -59,18 +59,18 @@ I love the devotion shared by fans of Sinatra to keep his music thriving. As suc
 
 ## Related Posts
 
+- [bands i should listen to](https://music.allwomenstalk.com/bands-you-should-be-listening-to-now/)
+- [one hit wonders in the 90's](https://music.allwomenstalk.com/of-the-best-one-hit-wonders-from-the-90s/)
 - [90 songs](https://music.allwomenstalk.com/romantic-90s-songs-that-will-make-you-feel-nostalgic/)
+- [songs with snow in the lyrics](https://music.allwomenstalk.com/romantic-songs-about-winter-for-a-cozy-night-in/)
 - [well known disney songs](https://music.allwomenstalk.com/favorite-fantastic-disney-songs/)
 - [listening movies](https://movies.allwomenstalk.com/movies-with-awesome-soundtracks-you-cant-stop-listening-to/)
-- [one hit wonders in the 90's](https://music.allwomenstalk.com/of-the-best-one-hit-wonders-from-the-90s/)
-- [taylor swift songs that aren't about breakups](https://music.allwomenstalk.com/taylor-swift-songs-to-help-you-get-over-heartbreak/)
-- [songs about being yourself](https://music.allwomenstalk.com/of-the-best-empowering-songs-for-when-you-need-a-pick-me-up/)
-- [bands i should listen to](https://music.allwomenstalk.com/bands-you-should-be-listening-to-now/)
-- [songs with snow in the lyrics](https://music.allwomenstalk.com/romantic-songs-about-winter-for-a-cozy-night-in/)
-- [songs confidence](https://music.allwomenstalk.com/songs-that-will-boost-your-confidence/)
 - [music festivals are overrated](https://music.allwomenstalk.com/amazing-music-festivals-everyone-should-try-and-attend/)
-- [9 Inspirational Songs to Keep Your Day Going ...](https://lifestyle.allwomenstalk.com/inspirational-songs-to-keep-your-day-going/)
-- [9 Something Corporate Songs That Move Me ...](https://allwomenstalk.com/9-something-corporate-songs-that-move-me/)
+- [songs about being yourself](https://music.allwomenstalk.com/of-the-best-empowering-songs-for-when-you-need-a-pick-me-up/)
+- [taylor swift songs that aren't about breakups](https://music.allwomenstalk.com/taylor-swift-songs-to-help-you-get-over-heartbreak/)
+- [songs confidence](https://music.allwomenstalk.com/songs-that-will-boost-your-confidence/)
+- [9 Inspirational Songs to Keep Your Day Going](https://lifestyle.allwomenstalk.com/inspirational-songs-to-keep-your-day-going/)
+- [9 Something Corporate Songs That Move Me](https://allwomenstalk.com/9-something-corporate-songs-that-move-me/)
 
 ## Site Information
 

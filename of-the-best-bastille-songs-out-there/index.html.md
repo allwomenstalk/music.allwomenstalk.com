@@ -1,12 +1,12 @@
 ---
-title: "7 of the Best Bastille Songs out There ..."
-description: "Pompeii; Poet; Oblivion; Bad Blood; Of the Night"
+title: "7 of the Best Bastille Songs out There"
+description: "With all of the best Bastille songs out there, it is no wonder that they are becoming more and more popular."
 url: "https://music.allwomenstalk.com/of-the-best-bastille-songs-out-there/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 of the Best Bastille Songs out There ...
+# 7 of the Best Bastille Songs out There
 
 With all of the best Bastille songs out there, it is no wonder that they are becoming more and more popular. Bastille is a 4-member rock band from London who has taken the world by storm with their incredible sound and even more incredible lyrics. I was introduced to Bastille while studying abroad in Italy and I have been obsessed ever since. After checking out these best Bastille songs, you will be obsessed too.
 
@@ -42,18 +42,18 @@ Bastille has such a unique sound that you don’t hear too often in music these 
 
 ## Related Posts
 
-- [best music collaborations of all time](https://music.allwomenstalk.com/surprising-musical-collaborations-that-are-actually-amazing/)
 - [music for frozen](https://music.allwomenstalk.com/songs-from-the-frozen-soundtrack-that-are-always-on-repeat/)
 - [kendrick lamar delayed acl](https://music.allwomenstalk.com/amazing-unreleased-songs-from-your-favorite-artists/)
+- [divergent soundtrack tracklist](https://music.allwomenstalk.com/cool-songs-from-foreign-film-soundtracks/)
 - [list of disney love songs](https://music.allwomenstalk.com/disney-songs-that-will-make-you-believe-in-love/)
+- [closing time lyrics meaning](https://music.allwomenstalk.com/one-hit-wonders-from-the-90s-we-all-love/)
+- [nigel tomm photography](https://lifestyle.allwomenstalk.com/breath-taking-artists-to-watch-in/)
+- [groups like pentatonix](https://music.allwomenstalk.com/a-cappella-groups-you-need-to-check-out-asap/)
 - [broadway show songs](https://funny.allwomenstalk.com/funny-songs-from-broadway-shows-you-must-see/)
 - [tokio hotel letzter song](https://music.allwomenstalk.com/tokio-hotel-songs-that-youve-gotta-listen-to/)
-- [divergent soundtrack tracklist](https://music.allwomenstalk.com/cool-songs-from-foreign-film-soundtracks/)
-- [closing time lyrics meaning](https://music.allwomenstalk.com/one-hit-wonders-from-the-90s-we-all-love/)
-- [groups like pentatonix](https://music.allwomenstalk.com/a-cappella-groups-you-need-to-check-out-asap/)
-- [nigel tomm photography](https://lifestyle.allwomenstalk.com/breath-taking-artists-to-watch-in/)
-- [7 Best Songs from Commercials ...](https://allwomenstalk.com/7-best-songs-from-commercials/)
-- [7 Songs I like ...](https://allwomenstalk.com/7-songs-i-like/)
+- [best music collaborations of all time](https://music.allwomenstalk.com/surprising-musical-collaborations-that-are-actually-amazing/)
+- [7 Best Songs from Commercials](https://allwomenstalk.com/7-best-songs-from-commercials/)
+- [7 Songs I like](https://allwomenstalk.com/7-songs-i-like/)
 
 ## Site Information
 

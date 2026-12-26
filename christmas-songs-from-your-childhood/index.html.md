@@ -1,12 +1,12 @@
 ---
-title: "Christmas Songs from Your Childhood to Make You Feel Nostalgic ..."
-description: "“Winter Wonderland” by Chicago; “Blue Christmas” by Sheryl Crow; “the Christmas Song” by Hootie and the Blowfish; “Christmas in the City” by Mary J. Blige"
+title: "Christmas Songs from Your Childhood to Make You Feel Nostalgic"
+description: "Music is one of the strongest memory triggers in the world and this time of year you're probably looking for Christmas songs from your childhood ."
 url: "https://music.allwomenstalk.com/christmas-songs-from-your-childhood/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-12-18"
 ---
 
-# Christmas Songs from Your Childhood to Make You Feel Nostalgic ...
+# Christmas Songs from Your Childhood to Make You Feel Nostalgic
 
 Music is one of the strongest memory triggers in the world and this time of year you're probably looking for **Christmas songs from your childhood**. Ever have one of those times you played a song and was taken back ten years? I have that with Christmas music as it takes me back to travelling with my family from Montana to Colorado to see my uncle and cousins for Thanksgiving. My brother, sister, and I would be half asleep in the back of the van as our parents would interchange between different Christmas CDs, which were all stuffed into those old CD folders.
 
@@ -48,18 +48,18 @@ Please share some Christmas songs you enjoyed listening to from the past.
 
 ## Related Posts
 
-- [delicate song by taylor swift](https://music.allwomenstalk.com/we-are-missing-the-whole-point-behind-taylor-swifts-delicate-music-video/)
 - [less popular christmas songs](https://music.allwomenstalk.com/non-cheesy-christmas-playlist/)
 - [hot artists](https://music.allwomenstalk.com/hot-artists-you-should-be-listening-to-right-now/)
 - [ed sheeran outfit inspo](https://music.allwomenstalk.com/review-of-ed-sheeran-concert-in-mumbai/)
 - [exercise playlist](https://music.allwomenstalk.com/great-songs-to-add-to-a-workout-playlist-5/)
-- [tied string](https://inspiration.allwomenstalk.com/hearts-tied-with-string-by-erin-hanson/)
 - [side chick anthems](https://music.allwomenstalk.com/girl-power-anthems-2/)
 - [cardi old teeth](https://music.allwomenstalk.com/lyrics-to-bodak-yellow-explained/)
-- [turning 20 songs](https://music.allwomenstalk.com/songs-turning-20-in-2018/)
 - [britney spears alle alben](https://music.allwomenstalk.com/my-ranking-of-britney-spears-albums/)
-- [5 Christmas Songs to Play at Your Winter Wedding ....](https://wedding.allwomenstalk.com/5-christmas-songs-to-play-at-your-winter-wedding/)
-- [8 Things to Love about the Holiday Season ...](https://allwomenstalk.com/8-things-to-love-about-the-holiday-season/)
+- [turning 20 songs](https://music.allwomenstalk.com/songs-turning-20-in-2018/)
+- [tied string](https://inspiration.allwomenstalk.com/hearts-tied-with-string-by-erin-hanson/)
+- [delicate song by taylor swift](https://music.allwomenstalk.com/we-are-missing-the-whole-point-behind-taylor-swifts-delicate-music-video/)
+- [5 Christmas Songs to Play at Your Winter Wedding](https://wedding.allwomenstalk.com/5-christmas-songs-to-play-at-your-winter-wedding/)
+- [8 Things to Love about the Holiday Season](https://allwomenstalk.com/8-things-to-love-about-the-holiday-season/)
 
 ## Site Information
 

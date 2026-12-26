@@ -1,12 +1,12 @@
 ---
-title: "Documentaries That All Musos Should See ..."
-description: "Amy; Fresh Dressed; 20 Feet from Stardom; This is It; Searching for Sugar Man"
+title: "Documentaries That All Musos Should See"
+description: "Love movies? Love music?"
 url: "https://music.allwomenstalk.com/documentaries-that-all-musos-should-see/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2023-12-27"
 ---
 
-# Documentaries That All Musos Should See ...
+# Documentaries That All Musos Should See
 
 Love movies? Love music? Love biographies? Love documentaries? Then there’s plenty to keep you happily occupied in this selection of music documentaries.
 
@@ -24,9 +24,10 @@ Buy at: [itunes.apple.com](https://goo.gl/PQISC3)
 
 ## 3. 20 Feet from Stardom
 
+_
 A celebration and exploration of the best backing singers in the world, finally giving them the spotlight they deserve.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 4. This is It
 
@@ -48,9 +49,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/sound-city/id587612
 
 ## 7. Marley
 
+_
 A documentary about the life and cultural impact that reggae superstar Bob Marley had on the world.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 8. It Might Get Loud
 
@@ -60,9 +62,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/us/movie/it-might-get-loud/i
 
 ## 9. Madonna: Truth or Dare
 
+_
 You have to watch this to see whether this is an expose of the real Madonna or a clever piece of manufactured marketing.
 
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 10. Tom Dowd and the Language of Music
 
@@ -84,9 +87,10 @@ Buy at: [itunes.apple.com](https://itunes.apple.com/gb/movie/cobain-montage-of-h
 
 ## 13. The Filth and the Fury
 
+_
 Julien Temple revisits the story of the Sex Pistols he first told in the Great Rock and Roll Swindle focusing on what made them.
 
-Buy at: _itunes.apple.com_
+Buy at: itunes.apple.com_
 
 ## 14. Don’t Look Back
 
@@ -108,9 +112,10 @@ Buy at: [itunes.apple.com](https://goo.gl/0HY1Qt)
 
 ## 17. Beware of Mr. Baker
 
+_
 Meet Ginger Baker – probably the greatest drummer to have ever played in rock bands – a man who insists he is a jazz drummer.
 
-Buy at _itunes.apple.com_
+Buy at itunes.apple.com_
 
 ## 18. End of the Century: the Story of the Ramones
 
@@ -128,18 +133,18 @@ Musical documentaries are a fascinating way to learn more about musicians you li
 
 ## Related Posts
 
-- [Hot Albums That Are Dropping at the End of 2015 .....](https://music.allwomenstalk.com/hot-albums-that-are-dropping-at-the-end-of/)
-- [These Are the Most Stunning Music Videos of 2015 ....](https://music.allwomenstalk.com/these-are-the-most-stunning-music-videos-of/)
+- [Hot Albums That Are Dropping at the End of 2015](https://music.allwomenstalk.com/hot-albums-that-are-dropping-at-the-end-of/)
 - [the9 songs](https://music.allwomenstalk.com/the-best-songs-to-power-through-your-chilly-winter-workouts/)
-- [The Silliest Misheard Song Lyrics of 2015 ...](https://lifestyle.allwomenstalk.com/the-silliest-misheard-song-lyrics-of/)
-- [The Best Movie Musicals for Girls Who Just Gotta S...](https://bilbr.com/the-best-movie-musicals-for-girls-who-just-gotta-sing/)
-- [7 Vinyls That You Should Add to Your Record Collec...](https://music.allwomenstalk.com/vinyls-that-you-should-add-to-your-record-collection/)
-- [The Ultimate Running Playlist You Should Listen to...](https://running.allwomenstalk.com/the-ultimate-running-playlist-you-should-listen-to-right-now/)
-- [10 Podcasts to Listen to during Your Run ...](https://running.allwomenstalk.com/podcasts-to-listen-to-during-your-run-today/)
-- [Calming Music Tracks to Listen to when You Need So...](https://music.allwomenstalk.com/music-tracks-for-those-who-want-to-feel-calm/)
+- [The Silliest Misheard Song Lyrics of 2015](https://lifestyle.allwomenstalk.com/the-silliest-misheard-song-lyrics-of/)
+- [The Ultimate Running Playlist You Should Listen to Right Now](https://running.allwomenstalk.com/the-ultimate-running-playlist-you-should-listen-to-right-now/)
+- [10 Podcasts to Listen to during Your Run](https://running.allwomenstalk.com/podcasts-to-listen-to-during-your-run-today/)
+- [These Are the Most Stunning Music Videos of 2015](https://music.allwomenstalk.com/these-are-the-most-stunning-music-videos-of/)
+- [7 Vinyls That You Should Add to Your Record Collection](https://music.allwomenstalk.com/vinyls-that-you-should-add-to-your-record-collection/)
+- [Calming Music Tracks to Listen to when You Need Some Peace](https://music.allwomenstalk.com/music-tracks-for-those-who-want-to-feel-calm/)
+- [The Best Movie Musicals for Girls Who Just Gotta Sing](https://bilbr.com/the-best-movie-musicals-for-girls-who-just-gotta-sing/)
 - [legendary imagine dragons](https://running.allwomenstalk.com/these-are-the-most-legendary-songs-for-your-running-playlist/)
-- [7 Must See Alien Documentaries ...](https://paranormal.allwomenstalk.com/must-see-alien-documentaries/)
-- [8 Documentaries You Must See ...](https://allwomenstalk.com/8-documentaries-you-must-see/)
+- [7 Must See Alien Documentaries](https://paranormal.allwomenstalk.com/must-see-alien-documentaries/)
+- [8 Documentaries You Must See](https://allwomenstalk.com/8-documentaries-you-must-see/)
 
 ## Site Information
 

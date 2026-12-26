@@ -1,12 +1,12 @@
 ---
-title: "7 Songs to Listen to when You're Fed up with Love ..."
-description: "Girls Don't like Boys by Good Charlotte; Heart Attack by Demi Lovato; How to Be a Heartbreaker by Marina and the Diamonds; Problem by Ariana Grande"
+title: "7 Songs to Listen to when You're Fed up with Love"
+description: "There are helpful songs to listen to when you're fed up with love."
 url: "https://music.allwomenstalk.com/songs-to-listen-to-when-youre-fed-up-with-love/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Songs to Listen to when You're Fed up with Love ...
+# 7 Songs to Listen to when You're Fed up with Love
 
 There are helpful songs to listen to when you're fed up with love. If you've recently gone through a breakup, or can't get your crush's attention, put on some music to soothe you. Here are some of the best songs to listen to when you're fed up with love:
 
@@ -42,18 +42,18 @@ Music can make you realize that you're not the only person in a certain situatio
 
 ## Related Posts
 
-- [meaningful country songs](https://music.allwomenstalk.com/inspirational-country-songs-for-when-youre-feeling-down/)
-- [song about secretly loving someone](https://music.allwomenstalk.com/love-songs-every-girl-secretly-wishes-was-written-for-them/)
-- [picture of rainfall](https://travel.allwomenstalk.com/pictures-of-rain-that-will-make-you-want-to-sing/)
-- [ladies night songs playlist](https://music.allwomenstalk.com/amazing-songs-for-girls-night/)
-- [hymns about forgiving others](https://music.allwomenstalk.com/songs-about-forgiveness-that-will-teach-you-a-lesson-or-two/)
 - [early who songs](https://music.allwomenstalk.com/awesome-early-songs-by-david-bowie/)
-- [wer singt das lied](https://music.allwomenstalk.com/realizations-from-natasha-bedingfields-unwritten/)
+- [picture of rainfall](https://travel.allwomenstalk.com/pictures-of-rain-that-will-make-you-want-to-sing/)
 - [romantic music for making love](https://love.allwomenstalk.com/romantic-songs-to-listen-to-during-a-make-out-session/)
-- [songs by fun band](https://music.allwomenstalk.com/unique-and-fun-band-and-song-names/)
+- [hymns about forgiving others](https://music.allwomenstalk.com/songs-about-forgiveness-that-will-teach-you-a-lesson-or-two/)
 - [you and me baby we aint nothing but mammals](https://music.allwomenstalk.com/90s-pop-songs-we-sang-as-kids-but-shouldnt-have/)
-- [10 Songs to Get You through a Breakup ...](https://love.allwomenstalk.com/songs-to-get-you-through-a-breakup/)
-- [7 Books to Read when You've Been Burned by Love .....](https://books.allwomenstalk.com/books-to-read-when-youve-been-burned-by-love/)
+- [song about secretly loving someone](https://music.allwomenstalk.com/love-songs-every-girl-secretly-wishes-was-written-for-them/)
+- [songs by fun band](https://music.allwomenstalk.com/unique-and-fun-band-and-song-names/)
+- [wer singt das lied](https://music.allwomenstalk.com/realizations-from-natasha-bedingfields-unwritten/)
+- [ladies night songs playlist](https://music.allwomenstalk.com/amazing-songs-for-girls-night/)
+- [meaningful country songs](https://music.allwomenstalk.com/inspirational-country-songs-for-when-youre-feeling-down/)
+- [10 Songs to Get You through a Breakup](https://love.allwomenstalk.com/songs-to-get-you-through-a-breakup/)
+- [7 Books to Read when You've Been Burned by Love](https://books.allwomenstalk.com/books-to-read-when-youve-been-burned-by-love/)
 
 ## Site Information
 

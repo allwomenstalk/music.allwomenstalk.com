@@ -1,12 +1,12 @@
 ---
-title: "New Christmas Love Songs to Hear This Year ..."
-description: "Celebrate Me Home by Leann Rimes Ft. Gavin DeGraw; Santa Baby by Clare Bowen; Christmas (Baby Please Come Home) by Chris Young"
+title: "New Christmas Love Songs to Hear This Year"
+description: "There’s nothing that puts us in the Christmas spirit quite like the music that comes with the season."
 url: "https://music.allwomenstalk.com/new-christmas-love-songs-to-hear-this-year/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2026-06-25"
 ---
 
-# New Christmas Love Songs to Hear This Year ...
+# New Christmas Love Songs to Hear This Year
 
 There’s nothing that puts us in the Christmas spirit quite like the music that comes with the season. There’s tons of classic songs that we all love ❤️ listening to, and what’s great is that our favorite singers always put out new versions of them. Whether you like country or pop or something in between, there is something for everyone to listen to. These are some of our favorite new love songs (or new covers of classics) to listen to this year.‌﻿‌🎅 ‌﻿‌
 
@@ -90,18 +90,18 @@ These are just a handful of the Christmas songs 🎄 that you should definitely 
 
 ## Related Posts
 
-- [a song that gives you hope](https://music.allwomenstalk.com/songs-to-give-you-hope/)
-- [when you've had a bad day song](https://music.allwomenstalk.com/uplifting-songs-to-listen-to-when-youre-having-a-bad-day/)
 - [summer jam songs](https://music.allwomenstalk.com/coolest-summer-songs-from-your-fave-shows-to-jam-out-to/)
 - [music for stress relief relaxing music for stress](https://music.allwomenstalk.com/relaxing-songs-to-listen-to-when-the-stressors-of-life-are-overwhelming/)
-- [mahogany song](https://music.allwomenstalk.com/songs-from-the-mahogany-sessions/)
-- [sad song songs](https://music.allwomenstalk.com/songs-for-when-youre-sad/)
 - [fz_pawpt9mo -site:youtube.com](https://music.allwomenstalk.com/summer-tracks-that-are-essentials-for-your-playlist/)
+- [when you've had a bad day song](https://music.allwomenstalk.com/uplifting-songs-to-listen-to-when-youre-having-a-bad-day/)
 - [ke$ha discography](https://music.allwomenstalk.com/review-of-keshas-new-album-rainbow/)
+- [a song that gives you hope](https://music.allwomenstalk.com/songs-to-give-you-hope/)
+- [sad song songs](https://music.allwomenstalk.com/songs-for-when-youre-sad/)
 - [my freshman year film](https://music.allwomenstalk.com/the-story-of-my-freshman-year-in-a-playlist/)
 - [songs to get down to](https://music.allwomenstalk.com/best-songs-for-hotter-sex/)
-- [Christmas is Pink This Year ...](https://allwomenstalk.com/christmas-is-pink-this-year/)
-- [Young Love ...](https://allwomenstalk.com/young-love/)
+- [mahogany song](https://music.allwomenstalk.com/songs-from-the-mahogany-sessions/)
+- [Christmas is Pink This Year](https://allwomenstalk.com/christmas-is-pink-this-year/)
+- [Young Love](https://allwomenstalk.com/young-love/)
 
 ## Site Information
 

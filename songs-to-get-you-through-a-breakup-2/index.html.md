@@ -1,12 +1,12 @@
 ---
-title: "10 Songs to Get You through a Breakup ..."
-description: "One Last Time by Ariana Grande; New Rules by Dua Lipa; Stop Crying Your Heart out by Oasis; Irreplaceable by Beyoncé; Sober up by AJR Feat. Rivers Cuomo"
+title: "10 Songs to Get You through a Breakup"
+description: "Every girl needs some songs to get you through a breakup . After all, losing a love, whether it was your choice or his, is very hard to do."
 url: "https://music.allwomenstalk.com/songs-to-get-you-through-a-breakup-2/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# 10 Songs to Get You through a Breakup ...
+# 10 Songs to Get You through a Breakup
 
 Every girl needs some **songs to get you through a breakup**. After all, losing a love, whether it was your choice or his, is very hard to do. You will be feeling all kinds of emotions, from sadness to guilt to anger. Music is a great outlet for working through those feelings. That's why you should add these **songs to get you through a breakup** to your playlist.
 
@@ -53,17 +53,17 @@ This song is the kind of song you sing when you’ve finally accepted the breaku
 ## Related Posts
 
 - [how to break up with your best friend](https://lifestyle.allwomenstalk.com/what-to-do-when-you-break-up-with-your-best-friend/)
-- [Toxic Relationships - Hope and Renewal](https://allwomenstalk.com/toxic-relationships-hope-and-renewal/)
-- [how to get over your ex when you see them everyday](https://love.allwomenstalk.com/how-to-get-over-an-ex-you-see-every-day/)
-- [fender bender what to do](https://money.allwomenstalk.com/what-to-do-after-your-first-fender-bender/)
-- [how to stop missing ex](https://love.allwomenstalk.com/brilliant-ways-to-stop-missing-your-ex/)
-- [how to end it peacefully](https://love.allwomenstalk.com/ways-to-end-a-relationship-peacefully/)
 - [2 weeks after breakup](https://love.allwomenstalk.com/how-to-get-over-a-breakup-in-two-weeks/)
 - [when they won't take the hint](https://love.allwomenstalk.com/ways-to-deal-with-an-ex-who-wont-take-a-hint/)
 - [letting your guard down meaning](https://love.allwomenstalk.com/how-to-love-again-after-being-hurt/)
+- [how to get over your ex when you see them everyday](https://love.allwomenstalk.com/how-to-get-over-an-ex-you-see-every-day/)
+- [how to stop missing ex](https://love.allwomenstalk.com/brilliant-ways-to-stop-missing-your-ex/)
+- [how to end it peacefully](https://love.allwomenstalk.com/ways-to-end-a-relationship-peacefully/)
 - [how to handle a breakup](https://love.allwomenstalk.com/how-to-handle-a-breakup-like-a-pro/)
-- [7 Tips on How to Get through a Break up ...](https://love.allwomenstalk.com/tips-on-how-to-get-through-a-break-up/)
-- [10 Songs to Get You through a Breakup ...](https://love.allwomenstalk.com/songs-to-get-you-through-a-breakup/)
+- [fender bender what to do](https://money.allwomenstalk.com/what-to-do-after-your-first-fender-bender/)
+- [Toxic Relationships - Hope and Renewal](https://allwomenstalk.com/toxic-relationships-hope-and-renewal/)
+- [7 Tips on How to Get through a Break up](https://love.allwomenstalk.com/tips-on-how-to-get-through-a-break-up/)
+- [10 Songs to Get You through a Breakup](https://love.allwomenstalk.com/songs-to-get-you-through-a-breakup/)
 
 ## Site Information
 

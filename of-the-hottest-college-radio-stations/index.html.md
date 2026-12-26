@@ -1,12 +1,12 @@
 ---
-title: "College Coeds Need to Tune into These Hot Radio Stations ..."
-description: "WKNC, North Carolina; WKDU, Philadelphia; WASU Boone; WUTK, Tennessee:; WPRK, Florida"
+title: "College Coeds Need to Tune into These Hot Radio Stations"
+description: "If you want to know what you should be listening to between classes, you’ll want to know the hottest college radio stations."
 url: "https://music.allwomenstalk.com/of-the-hottest-college-radio-stations/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2018-12-07"
 ---
 
-# College Coeds Need to Tune into These Hot Radio Stations ...
+# College Coeds Need to Tune into These Hot Radio Stations
 
 If you want to know what you should be listening to between classes, you’ll want to know the hottest college radio stations. Bringing you a mix of great music and campus news, college radio is an invaluable student resource. There are plenty of great reasons to be tuning into the hottest college radio stations.
 
@@ -42,18 +42,18 @@ These are the hottest college radio stations I found thanks to reviews and ratin
 
 ## Related Posts
 
-- [how to save money as a highschool student](https://teen.allwomenstalk.com/reasons-to-save-money-in-high-school/)
-- [how to improve leadership skills as a student](https://teen.allwomenstalk.com/ways-to-develop-leadership-skills-in-high-school/)
-- [a heavy workload](https://teen.allwomenstalk.com/quick-tips-for-managing-a-heavy-workload-in-college/)
-- [benefits of public school](https://parenting.allwomenstalk.com/important-perks-of-public-schooling/)
 - [college freshman vs senior](https://funny.allwomenstalk.com/major-differences-between-freshman-and-seniors/)
+- [how to improve leadership skills as a student](https://teen.allwomenstalk.com/ways-to-develop-leadership-skills-in-high-school/)
 - [ivy league bound](https://teen.allwomenstalk.com/tips-for-ivy-league-bound-students/)
-- [how to get to ivy league](https://teen.allwomenstalk.com/tips-on-how-to-get-into-an-ivy-league-school/)
 - [collegekickstart](https://money.allwomenstalk.com/ways-to-kick-start-your-career-while-at-college/)
-- [infographic topics for college students](https://teen.allwomenstalk.com/incredibly-useful-infographic-for-students/)
+- [how to save money as a highschool student](https://teen.allwomenstalk.com/reasons-to-save-money-in-high-school/)
 - [best credit cards for students](https://money.allwomenstalk.com/of-the-best-credit-cards-for-students/)
-- [7 Reasons I Love College as an Adult ...](https://allwomenstalk.com/7-reasons-i-love-college-as-an-adult/)
-- [7 Reasons Girls like Rock Stars ...](https://allwomenstalk.com/7-reasons-girls-like-rock-stars/)
+- [how to get to ivy league](https://teen.allwomenstalk.com/tips-on-how-to-get-into-an-ivy-league-school/)
+- [infographic topics for college students](https://teen.allwomenstalk.com/incredibly-useful-infographic-for-students/)
+- [benefits of public school](https://parenting.allwomenstalk.com/important-perks-of-public-schooling/)
+- [a heavy workload](https://teen.allwomenstalk.com/quick-tips-for-managing-a-heavy-workload-in-college/)
+- [7 Reasons I Love College as an Adult](https://allwomenstalk.com/7-reasons-i-love-college-as-an-adult/)
+- [7 Reasons Girls like Rock Stars](https://allwomenstalk.com/7-reasons-girls-like-rock-stars/)
 
 ## Site Information
 

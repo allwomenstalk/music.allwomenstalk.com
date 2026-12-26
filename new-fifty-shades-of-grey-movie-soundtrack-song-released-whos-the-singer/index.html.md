@@ -1,9 +1,9 @@
 ---
 title: "NEW Fifty Shades of Grey Movie Soundtrack Song Released! Who's the Singer?"
-description: "As if the movie's steamy trailers weren't enough, a new song from the Fifty Shades of Grey soundtrack was released! \"Earned It,\" by The Weeknd, is everything…"
+description: "As if the movie's steamy trailers weren't enough, a new song from the Fifty Shades of Grey soundtrack was released!"
 url: "https://music.allwomenstalk.com/new-fifty-shades-of-grey-movie-soundtrack-song-released-whos-the-singer/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2014-12-26"
 ---
 
 # NEW Fifty Shades of Grey Movie Soundtrack Song Released! Who's the Singer?
@@ -18,14 +18,14 @@ Are you a fan of the new song? Will you be going to the theaters to watch FSOG?
 
 ## Related Posts
 
-- [ojly fans](https://fashion.allwomenstalk.com/kim-kardashian-for-vogue-australias-feb-cover/)
-- [This is What Kim Kardashian Would Print with a 3D ...](https://celebs.allwomenstalk.com/this-is-what-kim-kardashian-would-print-with-a-3d-printer/)
-- [gigi hadid step dad](https://celebs.allwomenstalk.com/facts-about-model-gigi-hadid-thatll-make-you-wish-you-were-bffs/)
-- [blank space mom parody](https://funny.allwomenstalk.com/taylor-swifts-blank-space-gets-mom-fied-in-hilarious-parody/)
-- [jlo 2014](https://celebs.allwomenstalk.com/killer-jennifer-lopez-looks-from/)
-- [victoria secret models no makeup](https://makeup.allwomenstalk.com/the-power-of-makeup-wait-til-you-see-these-victoria-secrets-models-au-naturel/)
 - [lance bass](https://celebs.allwomenstalk.com/which-nsync-band-member-performed-at-lance-bass-wedding-ceremony/)
+- [blank space mom parody](https://funny.allwomenstalk.com/taylor-swifts-blank-space-gets-mom-fied-in-hilarious-parody/)
+- [ojly fans](https://fashion.allwomenstalk.com/kim-kardashian-for-vogue-australias-feb-cover/)
+- [jlo 2014](https://celebs.allwomenstalk.com/killer-jennifer-lopez-looks-from/)
 - [helen mirren casual clothes](https://celebs.allwomenstalk.com/gorgeous-at-every-age-a-peek-inside-helen-mirrens-lookbook/)
+- [gigi hadid step dad](https://celebs.allwomenstalk.com/facts-about-model-gigi-hadid-thatll-make-you-wish-you-were-bffs/)
+- [victoria secret models no makeup](https://makeup.allwomenstalk.com/the-power-of-makeup-wait-til-you-see-these-victoria-secrets-models-au-naturel/)
+- [This is What Kim Kardashian Would Print with a 3D Printer](https://celebs.allwomenstalk.com/this-is-what-kim-kardashian-would-print-with-a-3d-printer/)
 - [stockholm victoria secret](https://travel.allwomenstalk.com/where-do-victorias-secret-models-go-on-holiday/)
 - [pencil shaving painting](https://lifestyle.allwomenstalk.com/a-new-take-on-shaving-introducing-the-art-of-meghan-maconochie/)
 - [Scissor Sisters - She's My Man - Video!](https://allwomenstalk.com/scissor-sisters-shes-my-man-video/)

@@ -1,12 +1,12 @@
 ---
-title: "Songs Turning 10 in 2018 ..."
-description: "Viva La Vida by Coldplay; Shadow of the Day by Linkin Park; So What by P!nk; Hot N Cold by Katy Perry; Single Ladies (Put a Ring on It) by Beyonce"
+title: "Songs Turning 10 in 2018"
+description: "There are lots of great songs turning 10 in 2018 . It has been said by experts that the strongest memory triggers for anyone is either smell or music."
 url: "https://music.allwomenstalk.com/songs-turning-in/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-22"
 ---
 
-# Songs Turning 10 in 2018 ...
+# Songs Turning 10 in 2018
 
 There are lots of great **songs turning 10 in 2018**. It has been said by experts that the strongest memory triggers for anyone is either smell or music. Since I can’t properly impact you readers with smells through the written word or the Internet, until they develop the technology to send smells through our electronics, I am sharing some songs that came out in 2008 that may trigger memories of being with friends, going to school, or riding in the car for a long trip. Some of these songs are still fresh in our minds so it might be a shock when realizing that they are a decade old now. Just wait until I list songs that are twenty in the next post. Here are some **songs turning 10 in 2018**.
 
@@ -54,18 +54,18 @@ Are any of these songs still fresh in your mind? Which one shocked you the most 
 
 ## Related Posts
 
-- [kelly camia lu](https://music.allwomenstalk.com/songs-to-help-you-get-over-and-stay-over-him/)
-- [20 Taylor Swift Most Popular Songs Ever …](https://music.allwomenstalk.com/taylor-swift-most-popular-songs/)
-- [12 Dua Lipa Most Popular Songs Ever ...](https://music.allwomenstalk.com/dua-lipa-top-hits/)
-- [subtle love songs](https://music.allwomenstalk.com/top-love-songs-relationship-motivation/)
-- [Why Dua Lipa Wrote 97 Songs Just to Pick the Best ...](https://allwomenstalk.com/dua-lipa-97-songs/)
+- [These Artists Should Be on Your Gym Playlist](https://music.allwomenstalk.com/artists-that-should-be-on-your-gym-playlist/)
 - [5ewz_azddm4 -site:youtube.com](https://music.allwomenstalk.com/favorite-fourth-albums-from-female-artists/)
-- [These Artists Should Be on Your Gym Playlist ...](https://music.allwomenstalk.com/artists-that-should-be-on-your-gym-playlist/)
-- [megan thee stallion songs](https://music.allwomenstalk.com/megan-thee-stallion-top-hits/)
+- [kelly camia lu](https://music.allwomenstalk.com/songs-to-help-you-get-over-and-stay-over-him/)
 - [only reminds of you](https://inspiration.allwomenstalk.com/only-reminds-me-of-you/)
-- [17 Outstanding Operas Everyone Should Hear at Leas...](https://music.allwomenstalk.com/essential-operas-everyone-should-hear/)
-- [10 Romantic Movies of 2010 ...](https://bilbr.com/romantic-movies-of/)
-- [Top 10 Songs of the 90's ...](https://lifestyle.allwomenstalk.com/top-songs-of-the-90s/)
+- [subtle love songs](https://music.allwomenstalk.com/top-love-songs-relationship-motivation/)
+- [17 Outstanding Operas Everyone Should Hear at Least Once in Their Lifetime](https://music.allwomenstalk.com/essential-operas-everyone-should-hear/)
+- [Why Dua Lipa Wrote 97 Songs Just to Pick the Best](https://allwomenstalk.com/dua-lipa-97-songs/)
+- [20 Taylor Swift Most Popular Songs Ever](https://music.allwomenstalk.com/taylor-swift-most-popular-songs/)
+- [12 Dua Lipa Most Popular Songs Ever](https://music.allwomenstalk.com/dua-lipa-top-hits/)
+- [megan thee stallion songs](https://music.allwomenstalk.com/megan-thee-stallion-top-hits/)
+- [10 Romantic Movies of 2010](https://bilbr.com/romantic-movies-of/)
+- [Top 10 Songs of the 90's](https://lifestyle.allwomenstalk.com/top-songs-of-the-90s/)
 
 ## Site Information
 

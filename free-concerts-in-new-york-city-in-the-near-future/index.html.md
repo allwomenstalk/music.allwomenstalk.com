@@ -1,12 +1,12 @@
 ---
-title: "7 Free Concerts in New York City in the near Future ..."
-description: "Maroon 5 - September 1, 2014; Ariana Grande - August 29, 2014; Lorde - September 14, 2014; Drake and Lil Wayne - August 19, 2014; Usher – September 5, 2014"
+title: "7 Free Concerts in New York City in the near Future"
+description: "One of the advantages of living in a city that never sleeps is that there are plenty of cool shows, festivals and even free concerts in New York at any…"
 url: "https://music.allwomenstalk.com/free-concerts-in-new-york-city-in-the-near-future/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Free Concerts in New York City in the near Future ...
+# 7 Free Concerts in New York City in the near Future
 
 One of the advantages of living in a city that never sleeps is that there are plenty of cool shows, festivals and even free concerts in New York at any time of the day or even year! There are truly so many opportunities to explore the city, meet new people and make memories offered to you that it makes your life hectic in the most positive and fun way possible. Plus once summer rolls around and the weather gets warmer, that’s when the most fun events begin happening! And speaking of fun events, here are some of the upcoming free concerts in New York that you can catch in the near future!
 
@@ -77,18 +77,18 @@ Already broke after having too much fun this summer? Well don’t worry because 
 
 ## Related Posts
 
-- [natural world wonders](https://travel.allwomenstalk.com/pink-natural-wonders-of-the-world/)
 - [literary places to visit in england](https://travel.allwomenstalk.com/destinations-for-book-nerds-in-the-uk/)
 - [night sky netflix](https://travel.allwomenstalk.com/outstanding-sights-in-the-summer-night-sky/)
-- [countries near luxembourg by train](https://travel.allwomenstalk.com/fabulous-countries-for-train-travel/)
 - [twenty three grand](https://travel.allwomenstalk.com/unusual-restaurants-in-nyc-you-must-experience/)
 - [aurora pic](https://travel.allwomenstalk.com/pictures-of-the-northern-lights-and-aurora-australis/)
-- [magicians in new york](https://travel.allwomenstalk.com/things-that-sum-up-the-magic-of-new-york/)
 - [nottingham places to visit](https://travel.allwomenstalk.com/attractions-of-nottingham-the-city-of-robin-hood/)
-- [ohio sightseeing](https://travel.allwomenstalk.com/must-see-ohio-attractions-that-you-will-love/)
 - [the sights of london](https://travel.allwomenstalk.com/iconic-sights-of-london-for-a-visitors-itinerary/)
-- [10 Free Entry Attractions in New York ...](https://travel.allwomenstalk.com/free-entry-attractions-in-new-york/)
-- [7 Top Museums You Have to Visit in NYC ...](https://travel.allwomenstalk.com/top-museums-you-have-to-visit-in-nyc/)
+- [natural world wonders](https://travel.allwomenstalk.com/pink-natural-wonders-of-the-world/)
+- [magicians in new york](https://travel.allwomenstalk.com/things-that-sum-up-the-magic-of-new-york/)
+- [countries near luxembourg by train](https://travel.allwomenstalk.com/fabulous-countries-for-train-travel/)
+- [ohio sightseeing](https://travel.allwomenstalk.com/must-see-ohio-attractions-that-you-will-love/)
+- [10 Free Entry Attractions in New York](https://travel.allwomenstalk.com/free-entry-attractions-in-new-york/)
+- [7 Top Museums You Have to Visit in NYC](https://travel.allwomenstalk.com/top-museums-you-have-to-visit-in-nyc/)
 
 ## Site Information
 

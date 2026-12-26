@@ -1,12 +1,12 @@
 ---
-title: "7 Songs to Listen to when You Need Some Serious Motivation ..."
-description: "Survival by Muse; You Gotta Want It by Jordin Sparks; Remember the Name by Fort Minor; Kick Me by Sleeping with Sirens; Won’t Back down by Tom Petty"
+title: "7 Songs to Listen to when You Need Some Serious Motivation"
+description: "You're capable of doing anything you set your mind to!"
 url: "https://music.allwomenstalk.com/songs-to-listen-to-when-you-need-some-serious-motivation/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Songs to Listen to when You Need Some Serious Motivation ...
+# 7 Songs to Listen to when You Need Some Serious Motivation
 
 You're capable of doing anything you set your mind to! It doesn't matter if you're trying to land a spot on The Voice or if you're trying to get promoted at McDonalds. Either way, you can fulfill your dreams, as long as you believe in your heart that you can do it. If you're feeling a little iffy about your capabilities, here are a few songs to listen to when you need some serious motivation:
 
@@ -42,18 +42,18 @@ These songs should get you thinking about how amazing you actually are. No matte
 
 ## Related Posts
 
-- [good songs for yoga](https://music.allwomenstalk.com/the-best-songs-to-do-yoga-and-meditate-to/)
-- [songs to post your boyfriend on instagram](https://music.allwomenstalk.com/dont-have-a-song-with-your-bf-yet-listen-to-these/)
-- [songs about a beach](https://music.allwomenstalk.com/dance-worthy-songs-you-need-on-your-beach-playlist/)
-- [songs that say fire](https://music.allwomenstalk.com/songs-that-will-fire-you-up-for-anything/)
-- [music wrist tattoos](https://beauty.allwomenstalk.com/tattoos-for-music-lovers-that-you-have-to-see-to-believe/)
-- [اغنيه بطمن عليك](https://music.allwomenstalk.com/songs-thatll-remind-you-itll-all-be-okay/)
 - [hottest singers right now](https://music.allwomenstalk.com/the-hottest-new-singers-you-need-to-hear-before-they-hit-it-big/)
+- [songs to post your boyfriend on instagram](https://music.allwomenstalk.com/dont-have-a-song-with-your-bf-yet-listen-to-these/)
 - [list of uk festivals](https://music.allwomenstalk.com/the-ultimate-list-of-music-festivals/)
+- [اغنيه بطمن عليك](https://music.allwomenstalk.com/songs-thatll-remind-you-itll-all-be-okay/)
 - [best workout music playlist](https://music.allwomenstalk.com/time-to-update-your-gym-playlist-with-the-best-ever-workout-songs/)
+- [good songs for yoga](https://music.allwomenstalk.com/the-best-songs-to-do-yoga-and-meditate-to/)
+- [songs that say fire](https://music.allwomenstalk.com/songs-that-will-fire-you-up-for-anything/)
+- [songs about a beach](https://music.allwomenstalk.com/dance-worthy-songs-you-need-on-your-beach-playlist/)
 - [best make out songs of all time](https://music.allwomenstalk.com/the-best-songs-to-make-out-to/)
-- [7 Excellent Motivational and up-Lifting Songs ...](https://lifestyle.allwomenstalk.com/motivational-up-lifting-songs/)
-- [7 Songs to Inspire a Happy Mood ...](https://allwomenstalk.com/7-songs-to-inspire-a-happy-mood/)
+- [music wrist tattoos](https://beauty.allwomenstalk.com/tattoos-for-music-lovers-that-you-have-to-see-to-believe/)
+- [7 Excellent Motivational and up-Lifting Songs](https://lifestyle.allwomenstalk.com/motivational-up-lifting-songs/)
+- [7 Songs to Inspire a Happy Mood](https://allwomenstalk.com/7-songs-to-inspire-a-happy-mood/)
 
 ## Site Information
 

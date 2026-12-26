@@ -1,12 +1,12 @@
 ---
-title: "Beauty and the Beast Soundtrack and Other Disney Hits to Jam out to No Matter Your Mood ..."
-description: "BE OUR GUEST – BEAUTY and the BEAST; Something There - Beauty and the Beast; Tale as Old as Time - Beauty and the Beast"
+title: "Beauty and the Beast Soundtrack and Other Disney Hits to Jam out to No Matter Your Mood"
+description: "I swear, sometimes when I want to revert back to my childhood, all I need to do is switch on all of my top Disney songs and instantly, I am transported…"
 url: "https://music.allwomenstalk.com/best-disney-songs-of-all-time/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-10-19"
 ---
 
-# Beauty and the Beast Soundtrack and Other Disney Hits to Jam out to No Matter Your Mood ...
+# Beauty and the Beast Soundtrack and Other Disney Hits to Jam out to No Matter Your Mood
 
 I swear, sometimes when I want to revert back to my childhood, all I need to do is switch on all of my top Disney songs and instantly, I am transported into my childhood! While these might be my favorite Disney songs, I know there are a few out there that I've missed, so don't forget to share some of your favorites in the comments! For now, let's take a look at my top Disney songs that I couldn't live without!
 
@@ -62,18 +62,18 @@ These are just a few of the songs that I absolutely love and that I can't live w
 
 ## Related Posts
 
-- [www hard core com](https://music.allwomenstalk.com/amazing-hardcore-rock-songs-to-get-you-motivated/)
 - [music for the 4th of july](https://music.allwomenstalk.com/songs-to-play-at-your-4th-of-july-barbecue/)
-- [funny wake up song lyrics](https://music.allwomenstalk.com/funny-songs-with-humorous-lyrics-that-will-make-you-laugh/)
-- [the best of the 80's](https://music.allwomenstalk.com/best-one-hit-wonders-of-the-80s-that-you-will-never-forget/)
-- [most popular indie bands](https://music.allwomenstalk.com/awesome-indie-bands-worth-listening-to-this-summer/)
 - [believe in yourself songs](https://music.allwomenstalk.com/inspirational-rap-songs-to-listen-to-when-youre-feeling-down/)
-- [songs to sing in birthday party](https://music.allwomenstalk.com/songs-to-play-at-your-next-birthday-party/)
-- [heavy metal wedding songs](https://music.allwomenstalk.com/heavy-metal-songs-that-will-have-you-rocking-out-to-your-next-workout/)
 - [songs about friend breakups](https://music.allwomenstalk.com/amazing-breakup-songs-that-know-just-how-you-feel/)
+- [www hard core com](https://music.allwomenstalk.com/amazing-hardcore-rock-songs-to-get-you-motivated/)
+- [funny wake up song lyrics](https://music.allwomenstalk.com/funny-songs-with-humorous-lyrics-that-will-make-you-laugh/)
+- [heavy metal wedding songs](https://music.allwomenstalk.com/heavy-metal-songs-that-will-have-you-rocking-out-to-your-next-workout/)
 - [uncommon lullabies](https://music.allwomenstalk.com/cool-alternative-lullabies-your-little-one-will-love/)
-- [9 Best and Extremely Charming Movie Soundtracks Th...](https://lifestyle.allwomenstalk.com/best-and-extremely-charming-movie-soundtracks-that-i-love/)
-- [10 Best Disney Princesses ...](https://allwomenstalk.com/7-best-disney-princesses/)
+- [songs to sing in birthday party](https://music.allwomenstalk.com/songs-to-play-at-your-next-birthday-party/)
+- [most popular indie bands](https://music.allwomenstalk.com/awesome-indie-bands-worth-listening-to-this-summer/)
+- [the best of the 80's](https://music.allwomenstalk.com/best-one-hit-wonders-of-the-80s-that-you-will-never-forget/)
+- [9 Best and Extremely Charming Movie Soundtracks That I Love](https://lifestyle.allwomenstalk.com/best-and-extremely-charming-movie-soundtracks-that-i-love/)
+- [10 Best Disney Princesses](https://allwomenstalk.com/7-best-disney-princesses/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing New Artists of 2013 That You've Got to Listen to ..."
-description: "Lorde; Kendrick Lamar; Kacey Musgraves; James Blake; Ed Sheeran"
+title: "7 Amazing New Artists of 2013 That You've Got to Listen to"
+description: "There was a handful of great new artists of 2013. Just about every genre had a break out artist this year."
 url: "https://music.allwomenstalk.com/amazing-new-artists-of-that-youve-got-to-listen-to/"
 category: "music"
-last_updated: "2026-12-20"
+last_updated: "2021-01-21"
 ---
 
-# 7 Amazing New Artists of 2013 That You've Got to Listen to ...
+# 7 Amazing New Artists of 2013 That You've Got to Listen to
 
 There was a handful of great new artists of 2013. Just about every genre had a break out artist this year. We had a lot of new music to digest. If you’re still listening to old stuff, it’s time to get on board! To get you started, here’s a list of seven new artists of 2013 that you’ve got to listen to.
 
@@ -56,18 +56,18 @@ These are the top new artists from 2013. Make sure you give them a chance and he
 
 ## Related Posts
 
+- [2014 artists](https://music.allwomenstalk.com/wonderful-artists-to-look-out-for-in/)
 - [best songs about nashville](https://music.allwomenstalk.com/awesome-songs-from-nashville-that-youre-going-to-love/)
+- [christina agulaira](https://music.allwomenstalk.com/amazing-songs-that-defined/)
+- [what song made tori kelly famous](https://music.allwomenstalk.com/amazing-covers-by-tori-kelly-thatll-make-you-a-fan/)
+- [call your girlfriend lennon and maisy](https://music.allwomenstalk.com/covers-by-lennon-and-maisy-stella-thatll-amaze-you/)
 - [bruno mars nails](https://music.allwomenstalk.com/performances-by-bruno-mars-that-amaze-me-every-time/)
 - [songs by cher lloyd](https://music.allwomenstalk.com/amazing-acoustic-performances-by-cher-lloyd/)
-- [what song made tori kelly famous](https://music.allwomenstalk.com/amazing-covers-by-tori-kelly-thatll-make-you-a-fan/)
-- [christina agulaira](https://music.allwomenstalk.com/amazing-songs-that-defined/)
-- [call your girlfriend lennon and maisy](https://music.allwomenstalk.com/covers-by-lennon-and-maisy-stella-thatll-amaze-you/)
 - [songs for life](https://music.allwomenstalk.com/inspiring-songs-to-help-you-through-every-stage-of-your-life/)
 - [contemporary artists to know](https://celebs.allwomenstalk.com/contemporary-artists-everyone-should-know/)
-- [2014 artists](https://music.allwomenstalk.com/wonderful-artists-to-look-out-for-in/)
 - [lovely tunes](https://music.allwomenstalk.com/lovely-tunes-that-are-perfect-for-valentines-day/)
-- [8 Modern Albums You Should Listen to ...](https://allwomenstalk.com/8-modern-albums-you-should-listen-to/)
-- [7 up and Coming Singers You Should Know about ...](https://lifestyle.allwomenstalk.com/up-and-coming-singers-you-should-know-about/)
+- [8 Modern Albums You Should Listen to](https://allwomenstalk.com/8-modern-albums-you-should-listen-to/)
+- [7 up and Coming Singers You Should Know about](https://lifestyle.allwomenstalk.com/up-and-coming-singers-you-should-know-about/)
 
 ## Site Information
 
